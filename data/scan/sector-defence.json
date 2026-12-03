@@ -1,0 +1,29 @@
+{
+ "source_id": "sector-defence",
+ "kind": "sector",
+ "sector": "defence",
+ "source_name": "Official career pages",
+ "scanned_at": "2026-12-03T12:30+05:30",
+ "employers_checked": [
+  "Bharat Electronics (BEL)",
+  "DRDO"
+ ],
+ "sources_checked": [
+  {
+   "name": "BEL job notifications",
+   "url": "https://bel-india.in/job-notifications/",
+   "status": "no-openings",
+   "openings_found": 0
+  },
+  {
+   "name": "DRDO vacancies",
+   "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+   "status": "no-openings",
+   "openings_found": 0
+  }
+ ],
+ "notes": [
+  "No open notices with future last dates on BEL or DRDO pages today."
+ ],
+ "opportunities": []
+}

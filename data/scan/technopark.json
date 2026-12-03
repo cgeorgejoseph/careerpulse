@@ -1,0 +1,19 @@
+{
+ "source_id": "technopark",
+ "kind": "cluster",
+ "cluster": "technopark",
+ "source_name": "Technopark job search",
+ "scanned_at": "2026-12-03T12:30+05:30",
+ "sources_checked": [
+  {
+   "name": "Technopark job search",
+   "url": "https://technopark.in/job-search",
+   "status": "js-only",
+   "openings_found": 0
+  }
+ ],
+ "notes": [
+  "Listings render with JavaScript and are not machine-readable yet; the site links to the portal."
+ ],
+ "opportunities": []
+}

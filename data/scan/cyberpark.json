@@ -1,0 +1,19 @@
+{
+ "source_id": "cyberpark",
+ "kind": "cluster",
+ "cluster": "cyberpark",
+ "source_name": "Cyberpark careers",
+ "scanned_at": "2026-12-03T12:30+05:30",
+ "sources_checked": [
+  {
+   "name": "Cyberpark careers",
+   "url": "https://cyberparks.in/careers",
+   "status": "js-only",
+   "openings_found": 0
+  }
+ ],
+ "notes": [
+  "Listings render with JavaScript and are not machine-readable yet; the site links to the portal."
+ ],
+ "opportunities": []
+}

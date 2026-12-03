@@ -1,0 +1,41 @@
+{
+ "updated": "2026-12-03",
+ "clusters": [
+  {
+   "id": "infopark",
+   "name": "Infopark",
+   "campuses": "Kochi (Kakkanad) · Koratty (Thrissur) · Cherthala",
+   "region": "Central Kerala",
+   "portal": "https://infopark.in/companies/job-search",
+   "feed": "live",
+   "blurb": "Kerala's largest IT park by job postings. Every listing links to the employer's notice on the official Infopark portal."
+  },
+  {
+   "id": "technopark",
+   "name": "Technopark",
+   "campuses": "Thiruvananthapuram (Phases I–IV, Technocity)",
+   "region": "South Kerala",
+   "portal": "https://technopark.in/job-search",
+   "feed": "link",
+   "blurb": "India's first IT park. Its job board loads with JavaScript, so CareerPulse links to it directly until a reliable feed is in place."
+  },
+  {
+   "id": "cyberpark",
+   "name": "Cyberpark",
+   "campuses": "Kozhikode",
+   "region": "North Kerala",
+   "portal": "https://cyberparks.in/careers",
+   "feed": "link",
+   "blurb": "Government IT park for Malabar. Listings load with JavaScript; open the official careers page for current roles."
+  },
+  {
+   "id": "ksum",
+   "name": "Kerala Startup Mission",
+   "campuses": "Startups across Kerala",
+   "region": "Statewide",
+   "portal": "https://startupmission.kerala.gov.in",
+   "feed": "planned",
+   "blurb": "Startup and incubator jobs. Feed planned for a later version."
+  }
+ ]
+}

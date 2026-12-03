@@ -1,0 +1,346 @@
+{
+ "generated_at": "2026-12-03T12:09+05:30",
+ "live_total": 198,
+ "expired_dropped": 0,
+ "sources": [
+  {
+   "source_id": "cyberpark",
+   "kind": "cluster",
+   "cluster": "cyberpark",
+   "sector": null,
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "Cyberpark careers",
+     "url": "https://cyberparks.in/careers",
+     "status": "js-only",
+     "openings_found": 0
+    }
+   ],
+   "employers_checked": [],
+   "listed": 0,
+   "live": 0,
+   "notes": [
+    "Listings render with JavaScript and are not machine-readable yet; the site links to the portal."
+   ]
+  },
+  {
+   "source_id": "infopark",
+   "kind": "cluster",
+   "cluster": "infopark",
+   "sector": null,
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "Infopark job portal (pages 1–12)",
+     "url": "https://infopark.in/companies/job-search",
+     "status": "ok",
+     "openings_found": 192
+    }
+   ],
+   "employers_checked": [],
+   "listed": 192,
+   "live": 192,
+   "notes": [
+    "Pages 1–12 of the portal read; older pages hold postings whose last dates have mostly passed."
+   ]
+  },
+  {
+   "source_id": "sector-aerospace",
+   "kind": "sector",
+   "cluster": null,
+   "sector": "aerospace",
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "HAL careers (via notification reports)",
+     "url": "https://hal-india.co.in",
+     "status": "ok",
+     "openings_found": 1
+    }
+   ],
+   "employers_checked": [
+    "Hindustan Aeronautics (HAL)"
+   ],
+   "listed": 1,
+   "live": 1,
+   "notes": [
+    "HAL notice confirmed through three independent job-notice sites; download the official form from hal-india.co.in."
+   ]
+  },
+  {
+   "source_id": "sector-defence",
+   "kind": "sector",
+   "cluster": null,
+   "sector": "defence",
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "BEL job notifications",
+     "url": "https://bel-india.in/job-notifications/",
+     "status": "no-openings",
+     "openings_found": 0
+    },
+    {
+     "name": "DRDO vacancies",
+     "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
+     "status": "no-openings",
+     "openings_found": 0
+    }
+   ],
+   "employers_checked": [
+    "Bharat Electronics (BEL)",
+    "DRDO"
+   ],
+   "listed": 0,
+   "live": 0,
+   "notes": [
+    "No open notices with future last dates on BEL or DRDO pages today."
+   ]
+  },
+  {
+   "source_id": "sector-maritime",
+   "kind": "sector",
+   "cluster": null,
+   "sector": "maritime",
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "Cochin Shipyard careers",
+     "url": "https://www.cochinshipyard.in/career/career_locations/1",
+     "status": "no-openings",
+     "openings_found": 0
+    }
+   ],
+   "employers_checked": [
+    "Cochin Shipyard",
+    "Mazagon Dock Shipbuilders",
+    "Garden Reach Shipbuilders (GRSE)",
+    "Goa Shipyard"
+   ],
+   "listed": 0,
+   "live": 0,
+   "notes": [
+    "No shipyard notices open as of today; GSL Advt 06/2026 closed on 2 Dec 2026."
+   ]
+  },
+  {
+   "source_id": "sector-rail-metro",
+   "kind": "sector",
+   "cluster": null,
+   "sector": "rail-metro",
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "KMRL Jobs",
+     "url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=jobs&company=KMRL",
+     "status": "ok",
+     "openings_found": 4
+    },
+    {
+     "name": "KMRL Training",
+     "url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=training&company=KMRL",
+     "status": "no-openings",
+     "openings_found": 0
+    },
+    {
+     "name": "RRC Northern Railway",
+     "url": "https://www.rrcnr.org",
+     "status": "ok",
+     "openings_found": 1
+    }
+   ],
+   "employers_checked": [
+    "Kochi Metro Rail (KMRL)",
+    "RRC Northern Railway"
+   ],
+   "listed": 5,
+   "live": 5,
+   "notes": []
+  },
+  {
+   "source_id": "sector-renewable",
+   "kind": "sector",
+   "cluster": null,
+   "sector": "renewable",
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "NGEL careers",
+     "url": "https://ngel.in/career",
+     "status": "no-openings",
+     "openings_found": 0
+    },
+    {
+     "name": "SJVN current jobs",
+     "url": "https://sjvn.nic.in/en/current-job",
+     "status": "no-openings",
+     "openings_found": 0
+    }
+   ],
+   "employers_checked": [
+    "NTPC Green Energy",
+    "SJVN"
+   ],
+   "listed": 0,
+   "live": 0,
+   "notes": [
+    "No renewable-energy PSU notices open as of today."
+   ]
+  },
+  {
+   "source_id": "sector-space",
+   "kind": "sector",
+   "cluster": null,
+   "sector": "space",
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "ISRO careers",
+     "url": "https://www.isro.gov.in/Careers.html",
+     "status": "no-openings",
+     "openings_found": 0
+    }
+   ],
+   "employers_checked": [
+    "ISRO"
+   ],
+   "listed": 0,
+   "live": 0,
+   "notes": [
+    "ISRO's latest notice (URSC:04:2026) closed on 20 Nov 2026."
+   ]
+  },
+  {
+   "source_id": "technopark",
+   "kind": "cluster",
+   "cluster": "technopark",
+   "sector": null,
+   "scanned_at": "2026-12-03T12:30+05:30",
+   "sources_checked": [
+    {
+     "name": "Technopark job search",
+     "url": "https://technopark.in/job-search",
+     "status": "js-only",
+     "openings_found": 0
+    }
+   ],
+   "employers_checked": [],
+   "listed": 0,
+   "live": 0,
+   "notes": [
+    "Listings render with JavaScript and are not machine-readable yet; the site links to the portal."
+   ]
+  }
+ ],
+ "sector_coverage": [
+  {
+   "sector": "defence",
+   "name": "Defence manufacturing",
+   "roster": 25,
+   "checked": 2,
+   "target": 25,
+   "live": 1,
+   "last_scanned": "2026-12-03T12:30+05:30"
+  },
+  {
+   "sector": "aerospace",
+   "name": "Aerospace & aviation",
+   "roster": 25,
+   "checked": 1,
+   "target": 25,
+   "live": 1,
+   "last_scanned": "2026-12-03T12:30+05:30"
+  },
+  {
+   "sector": "space",
+   "name": "Space technology",
+   "roster": 25,
+   "checked": 1,
+   "target": 25,
+   "live": 0,
+   "last_scanned": "2026-12-03T12:30+05:30"
+  },
+  {
+   "sector": "maritime",
+   "name": "Maritime & shipbuilding",
+   "roster": 25,
+   "checked": 4,
+   "target": 25,
+   "live": 0,
+   "last_scanned": "2026-12-03T12:30+05:30"
+  },
+  {
+   "sector": "semiconductors",
+   "name": "Semiconductors & electronics",
+   "roster": 25,
+   "checked": 0,
+   "target": 25,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "renewable",
+   "name": "Renewable energy",
+   "roster": 25,
+   "checked": 2,
+   "target": 25,
+   "live": 0,
+   "last_scanned": "2026-12-03T12:30+05:30"
+  },
+  {
+   "sector": "rail-metro",
+   "name": "Rail & metro",
+   "roster": 25,
+   "checked": 2,
+   "target": 25,
+   "live": 5,
+   "last_scanned": "2026-12-03T12:30+05:30"
+  },
+  {
+   "sector": "ev-batteries",
+   "name": "Electric mobility & batteries",
+   "roster": 25,
+   "checked": 0,
+   "target": 25,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "biotech-pharma",
+   "name": "Biotechnology & pharma",
+   "roster": 25,
+   "checked": 0,
+   "target": 25,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "logistics",
+   "name": "Logistics & supply chain",
+   "roster": 25,
+   "checked": 0,
+   "target": 25,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "gcc",
+   "name": "Global capability centres",
+   "roster": 25,
+   "checked": 0,
+   "target": 25,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "robotics",
+   "name": "Robotics & industrial automation",
+   "roster": 25,
+   "checked": 0,
+   "target": 25,
+   "live": 0,
+   "last_scanned": null
+  }
+ ]
+}

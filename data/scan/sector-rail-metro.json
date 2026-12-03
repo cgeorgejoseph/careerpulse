@@ -1,0 +1,106 @@
+{
+ "source_id": "sector-rail-metro",
+ "kind": "sector",
+ "sector": "rail-metro",
+ "source_name": "Official rail & metro career pages",
+ "scanned_at": "2026-12-03T12:30+05:30",
+ "employers_checked": [
+  "Kochi Metro Rail (KMRL)",
+  "RRC Northern Railway"
+ ],
+ "sources_checked": [
+  {
+   "name": "KMRL Jobs",
+   "url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=jobs&company=KMRL",
+   "status": "ok",
+   "openings_found": 4
+  },
+  {
+   "name": "KMRL Training",
+   "url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=training&company=KMRL",
+   "status": "no-openings",
+   "openings_found": 0
+  },
+  {
+   "name": "RRC Northern Railway",
+   "url": "https://www.rrcnr.org",
+   "status": "ok",
+   "openings_found": 1
+  }
+ ],
+ "notes": [],
+ "opportunities": [
+  {
+   "id": "kmrl-219",
+   "title": "General Manager (Projects)",
+   "employer": "Kochi Metro Rail (KMRL)",
+   "type": "job",
+   "level": "experienced",
+   "function": "Operations & Support",
+   "location": "Kochi, Kerala",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-18",
+   "source_url": "https://kochimetro.org/careers/site_media/notifications/219.pdf",
+   "apply_url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=jobs&company=KMRL",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "kmrl-220",
+   "title": "Assistant / Chief Assistant (Property Development & Contract Management)",
+   "employer": "Kochi Metro Rail (KMRL)",
+   "type": "job",
+   "function": "Finance, Legal & Admin",
+   "location": "Kochi, Kerala",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-18",
+   "source_url": "https://kochimetro.org/careers/site_media/notifications/220.pdf",
+   "apply_url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=jobs&company=KMRL",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "kmrl-221",
+   "title": "General Manager (Signalling & Telecom)",
+   "employer": "Kochi Metro Rail (KMRL)",
+   "type": "job",
+   "level": "experienced",
+   "function": "Engineering & IT",
+   "location": "Kochi, Kerala",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-18",
+   "source_url": "https://kochimetro.org/careers/site_media/notifications/221.pdf",
+   "apply_url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=jobs&company=KMRL",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "kmrl-222",
+   "title": "Deputy General Manager (IT)",
+   "employer": "Kochi Metro Rail (KMRL)",
+   "type": "job",
+   "level": "experienced",
+   "function": "Engineering & IT",
+   "location": "Kochi, Kerala",
+   "posted": "2026-12-01",
+   "deadline": "2026-12-18",
+   "source_url": "https://kochimetro.org/careers/site_media/notifications/222.pdf",
+   "apply_url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=jobs&company=KMRL",
+   "last_verified": "2026-12-03"
+  },
+  {
+   "id": "rrcnr-act-apprentice-2026",
+   "title": "Act Apprentice – ITI trades (4,651 training slots)",
+   "employer": "RRC Northern Railway",
+   "type": "apprenticeship",
+   "level": "fresher",
+   "function": "Engineering & IT",
+   "location": "Northern Railway units, North India",
+   "posted": "2026-11-11",
+   "deadline": "2026-12-11",
+   "qualification": "Class 10 + ITI; age 15–24",
+   "stipend": "As per Apprentices Act",
+   "notes": "Notification RRC/NR/03/2026/Act Apprentice (6 Nov 2026). Merit-based, no exam. Fee ₹100 (SC/ST/PwBD/women exempt).",
+   "source_url": "https://www.rrcnr.org",
+   "apply_url": "https://www.rrcnr.org",
+   "last_verified": "2026-12-03"
+  }
+ ]
+}

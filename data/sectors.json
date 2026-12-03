@@ -1,0 +1,2191 @@
+{
+ "updated": "2026-12-03",
+ "min_employers_per_sector": 25,
+ "note": "Employer websites are official homepages. The daily scan records each employer's careers page as it verifies it.",
+ "sectors": [
+  {
+   "id": "defence",
+   "name": "Defence manufacturing",
+   "blurb": "Missiles, electronics, vehicles, munitions and the DRDO labs.",
+   "employers": [
+    {
+     "name": "Bharat Electronics (BEL)",
+     "url": "https://bel-india.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bharat Dynamics (BDL)",
+     "url": "https://bdl-india.in",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "BEML",
+     "url": "https://www.bemlindia.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Mishra Dhatu Nigam (MIDHANI)",
+     "url": "https://midhani-india.in",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "DRDO",
+     "url": "https://www.drdo.gov.in",
+     "base": "Labs across India incl. NPOL Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Munitions India",
+     "url": "https://munitionsindia.in",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Armoured Vehicles Nigam (AVNL)",
+     "url": "https://avnl.co.in",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Advanced Weapons & Equipment India (AWEIL)",
+     "url": "https://aweil.in",
+     "base": "Kanpur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Yantra India",
+     "url": "https://yantraindia.co.in",
+     "base": "Nagpur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Tata Advanced Systems",
+     "url": "https://www.tataadvancedsystems.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Larsen & Toubro (Defence)",
+     "url": "https://www.larsentoubro.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bharat Forge (Kalyani Defence)",
+     "url": "https://www.bharatforge.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Adani Defence & Aerospace",
+     "url": "https://www.adanidefence.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Data Patterns",
+     "url": "https://www.datapatternsindia.com",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Paras Defence & Space",
+     "url": "https://www.parasdefence.com",
+     "base": "Navi Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Astra Microwave",
+     "url": "https://www.astramwp.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Zen Technologies",
+     "url": "https://www.zentechnologies.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Solar Industries (Defence)",
+     "url": "https://www.solargroup.com",
+     "base": "Nagpur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Keltron",
+     "url": "https://www.keltron.org",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Alpha Design Technologies",
+     "url": "https://www.adtl.co.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "ideaForge",
+     "url": "https://ideaforgetech.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Tonbo Imaging",
+     "url": "https://www.tonboimaging.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "MKU",
+     "url": "https://www.mku.com",
+     "base": "Kanpur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Apollo Micro Systems",
+     "url": "https://www.apollo-micro.in",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Ashok Leyland (Defence)",
+     "url": "https://www.ashokleyland.com",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "aerospace",
+   "name": "Aerospace & aviation",
+   "blurb": "Aircraft, engines, MRO, airports and aero-engineering services.",
+   "employers": [
+    {
+     "name": "Hindustan Aeronautics (HAL)",
+     "url": "https://hal-india.co.in",
+     "base": "Bengaluru + divisions",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "CSIR-National Aerospace Laboratories",
+     "url": "https://www.nal.res.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Aeronautical Development Agency",
+     "url": "https://www.ada.gov.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Airports Authority of India",
+     "url": "https://www.aai.aero",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Cochin International Airport (CIAL)",
+     "url": "https://www.cial.aero",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "AI Engineering Services (AIESL)",
+     "url": "https://www.aiesl.in",
+     "base": "Mumbai / Thiruvananthapuram MRO",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "GMR Aero Technic",
+     "url": "https://www.gmraerotechnic.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Air Works",
+     "url": "https://www.airworks.in",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Airbus India",
+     "url": "https://www.airbus.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Boeing India",
+     "url": "https://www.boeing.co.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Safran India",
+     "url": "https://www.safran-group.com",
+     "base": "Hyderabad / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Rolls-Royce India",
+     "url": "https://www.rolls-royce.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "GE Aerospace India",
+     "url": "https://www.geaerospace.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Honeywell Aerospace India",
+     "url": "https://www.honeywell.com",
+     "base": "Bengaluru / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Collins Aerospace India",
+     "url": "https://www.collinsaerospace.com",
+     "base": "Bengaluru / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Pratt & Whitney India",
+     "url": "https://www.prattwhitney.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Dynamatic Technologies",
+     "url": "https://www.dynamatics.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Aequs",
+     "url": "https://www.aequs.com",
+     "base": "Belagavi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Taneja Aerospace & Aviation",
+     "url": "https://www.taneja-aerospace.com",
+     "base": "Hosur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Cyient",
+     "url": "https://www.cyient.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "QuEST Global",
+     "url": "https://www.quest-global.com",
+     "base": "Bengaluru / Technopark",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Thales India",
+     "url": "https://www.thalesgroup.com",
+     "base": "Gurugram / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Lockheed Martin India",
+     "url": "https://www.lockheedmartin.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "SASMOS HET Technologies",
+     "url": "https://www.sasmos.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Garuda Aerospace",
+     "url": "https://www.garudaaerospace.com",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "space",
+   "name": "Space technology",
+   "blurb": "ISRO centres, the space-PSU layer and India's new private launch and satellite firms.",
+   "employers": [
+    {
+     "name": "ISRO",
+     "url": "https://www.isro.gov.in",
+     "base": "Bengaluru (HQ)",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Vikram Sarabhai Space Centre (VSSC)",
+     "url": "https://www.vssc.gov.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Liquid Propulsion Systems Centre (LPSC)",
+     "url": "https://www.lpsc.gov.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Indian Institute of Space Science & Technology",
+     "url": "https://www.iist.ac.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "U R Rao Satellite Centre (URSC)",
+     "url": "https://www.ursc.gov.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Space Applications Centre (SAC)",
+     "url": "https://www.sac.gov.in",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Satish Dhawan Space Centre SHAR",
+     "url": "https://www.shar.gov.in",
+     "base": "Sriharikota",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "National Remote Sensing Centre",
+     "url": "https://www.nrsc.gov.in",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "ISRO Propulsion Complex (IPRC)",
+     "url": "https://www.iprc.gov.in",
+     "base": "Mahendragiri",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "NewSpace India Ltd (NSIL)",
+     "url": "https://www.nsilindia.co.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "IN-SPACe",
+     "url": "https://www.inspace.gov.in",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Physical Research Laboratory",
+     "url": "https://www.prl.res.in",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Skyroot Aerospace",
+     "url": "https://skyroot.in",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Agnikul Cosmos",
+     "url": "https://agnikul.in",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Pixxel",
+     "url": "https://www.pixxel.space",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Dhruva Space",
+     "url": "https://www.dhruvaspace.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Digantara",
+     "url": "https://www.digantara.co.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bellatrix Aerospace",
+     "url": "https://www.bellatrix.aero",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Ananth Technologies",
+     "url": "https://www.ananthtech.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Centum Electronics",
+     "url": "https://www.centumelectronics.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "MTAR Technologies",
+     "url": "https://www.mtar.in",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Godrej Aerospace",
+     "url": "https://www.godrej.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "SatSure",
+     "url": "https://www.satsure.co",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "GalaxEye",
+     "url": "https://www.galaxeye.space",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Walchandnagar Industries",
+     "url": "https://www.walchand.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "maritime",
+   "name": "Maritime & shipbuilding",
+   "blurb": "Shipyards, ports, ship management and inland water transport.",
+   "employers": [
+    {
+     "name": "Cochin Shipyard",
+     "url": "https://cochinshipyard.in",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Mazagon Dock Shipbuilders",
+     "url": "https://mazagondock.in",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Garden Reach Shipbuilders (GRSE)",
+     "url": "https://www.grse.in",
+     "base": "Kolkata",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Goa Shipyard",
+     "url": "https://goashipyard.in",
+     "base": "Vasco da Gama",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Hindustan Shipyard",
+     "url": "https://www.hslvizag.in",
+     "base": "Visakhapatnam",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "L&T Shipbuilding",
+     "url": "https://www.larsentoubro.com",
+     "base": "Kattupalli / Hazira",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Cochin Port Authority",
+     "url": "https://www.cochinport.gov.in",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Vizhinjam International Seaport",
+     "url": "https://www.vizhinjamport.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Adani Ports & SEZ",
+     "url": "https://www.adaniports.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "DP World India (ICTT Vallarpadam)",
+     "url": "https://www.dpworld.com",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Kochi Water Metro",
+     "url": "https://watermetro.co.in",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Shipping Corporation of India",
+     "url": "https://www.shipindia.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Indian Register of Shipping",
+     "url": "https://www.irclass.org",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Indian Maritime University",
+     "url": "https://www.imu.edu.in",
+     "base": "Chennai / Kochi campus",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Synergy Marine Group",
+     "url": "https://www.synergymarinegroup.com",
+     "base": "Chennai / Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Anglo-Eastern Ship Management",
+     "url": "https://www.angloeastern.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Fleet Management Ltd",
+     "url": "https://www.fleetship.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bernhard Schulte Shipmanagement",
+     "url": "https://www.bs-shipmanagement.com",
+     "base": "Mumbai / Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "V.Group (V.Ships)",
+     "url": "https://vgrouplimited.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Wilhelmsen Ship Management",
+     "url": "https://www.wilhelmsen.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Great Eastern Shipping",
+     "url": "https://www.greatship.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Jawaharlal Nehru Port Authority",
+     "url": "https://www.jnport.gov.in",
+     "base": "Navi Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "V.O. Chidambaranar Port",
+     "url": "https://www.vocport.gov.in",
+     "base": "Thoothukudi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Dredging Corporation of India",
+     "url": "https://www.dredge-india.com",
+     "base": "Visakhapatnam",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Inland Waterways Authority of India",
+     "url": "https://iwai.nic.in",
+     "base": "Noida / Kochi office",
+     "kerala": true,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "semiconductors",
+   "name": "Semiconductors & electronics",
+   "blurb": "Chip design, fabs, OSAT, EDA and electronics manufacturing.",
+   "employers": [
+    {
+     "name": "Tata Electronics",
+     "url": "https://www.tataelectronics.com",
+     "base": "Dholera / Hosur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Micron India",
+     "url": "https://www.micron.com",
+     "base": "Sanand / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Intel India",
+     "url": "https://www.intel.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Texas Instruments India",
+     "url": "https://www.ti.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Qualcomm India",
+     "url": "https://www.qualcomm.com",
+     "base": "Hyderabad / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "NXP India",
+     "url": "https://www.nxp.com",
+     "base": "Noida / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Analog Devices India",
+     "url": "https://www.analog.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Infineon India",
+     "url": "https://www.infineon.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Renesas India",
+     "url": "https://www.renesas.com",
+     "base": "Bengaluru / Noida",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "MediaTek India",
+     "url": "https://www.mediatek.com",
+     "base": "Bengaluru / Noida",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "AMD India",
+     "url": "https://www.amd.com",
+     "base": "Bengaluru / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "NVIDIA India",
+     "url": "https://www.nvidia.com",
+     "base": "Bengaluru / Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Applied Materials India",
+     "url": "https://www.appliedmaterials.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Lam Research India",
+     "url": "https://www.lamresearch.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Synopsys India",
+     "url": "https://www.synopsys.com",
+     "base": "Bengaluru / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Cadence India",
+     "url": "https://www.cadence.com",
+     "base": "Noida / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Tessolve",
+     "url": "https://www.tessolve.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "MosChip",
+     "url": "https://moschip.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Semi-Conductor Laboratory (SCL)",
+     "url": "https://www.scl.gov.in",
+     "base": "Mohali",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "CG Power (CG Semi)",
+     "url": "https://www.cgglobal.com",
+     "base": "Mumbai / Sanand",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Kaynes Technology",
+     "url": "https://www.kaynestechnology.co.in",
+     "base": "Mysuru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "NeST Group (SFO Technologies)",
+     "url": "https://www.nestgroup.net",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "VVDN Technologies",
+     "url": "https://www.vvdntech.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Dixon Technologies",
+     "url": "https://www.dixoninfo.com",
+     "base": "Noida",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "C-DAC",
+     "url": "https://www.cdac.in",
+     "base": "Pune / Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "renewable",
+   "name": "Renewable energy",
+   "blurb": "Solar, wind, storage, green hydrogen and power utilities.",
+   "employers": [
+    {
+     "name": "NTPC Green Energy",
+     "url": "https://ngel.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Solar Energy Corporation of India (SECI)",
+     "url": "https://www.seci.co.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "NHPC",
+     "url": "https://www.nhpcindia.com",
+     "base": "Faridabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "SJVN",
+     "url": "https://sjvn.nic.in",
+     "base": "Shimla",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "IREDA",
+     "url": "https://www.ireda.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Adani Green Energy",
+     "url": "https://www.adanigreenenergy.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "ReNew",
+     "url": "https://www.renew.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Tata Power Renewable Energy",
+     "url": "https://www.tatapower.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Suzlon Energy",
+     "url": "https://www.suzlon.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Inox Wind",
+     "url": "https://www.inoxwind.com",
+     "base": "Noida",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Waaree Energies",
+     "url": "https://www.waaree.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Premier Energies",
+     "url": "https://www.premierenergies.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Vikram Solar",
+     "url": "https://www.vikramsolar.com",
+     "base": "Kolkata",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Avaada Energy",
+     "url": "https://avaada.com",
+     "base": "Noida",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "JSW Energy",
+     "url": "https://www.jsw.in",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Torrent Power",
+     "url": "https://www.torrentpower.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Greenko",
+     "url": "https://www.greenkogroup.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "ACME Group",
+     "url": "https://www.acme.in",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Sterling and Wilson Renewable Energy",
+     "url": "https://www.sterlingandwilsonre.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "CleanMax",
+     "url": "https://www.cleanmax.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Fourth Partner Energy",
+     "url": "https://www.fourthpartner.co",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Azure Power",
+     "url": "https://www.azurepower.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Hero Future Energies",
+     "url": "https://www.herofutureenergies.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "ANERT (Agency for New & Renewable Energy, Kerala)",
+     "url": "https://www.anert.gov.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Kerala State Electricity Board (KSEB)",
+     "url": "https://www.kseb.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "rail-metro",
+   "name": "Rail & metro",
+   "blurb": "Metro corporations, rail PSUs, high-speed and rolling-stock makers.",
+   "employers": [
+    {
+     "name": "Kochi Metro Rail (KMRL)",
+     "url": "https://kochimetro.org",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Delhi Metro Rail Corporation",
+     "url": "https://www.delhimetrorail.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bangalore Metro Rail (BMRCL)",
+     "url": "https://www.bmrc.co.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Chennai Metro Rail",
+     "url": "https://chennaimetrorail.org",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "L&T Metro Rail Hyderabad",
+     "url": "https://www.ltmetro.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Mumbai Metro Rail Corporation",
+     "url": "https://www.mmrcl.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Maharashtra Metro (Maha-Metro)",
+     "url": "https://www.mahametro.org",
+     "base": "Nagpur / Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "NCRTC (Namo Bharat)",
+     "url": "https://ncrtc.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "NHSRCL (High-speed rail)",
+     "url": "https://www.nhsrcl.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Rail Vikas Nigam (RVNL)",
+     "url": "https://rvnl.org",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "IRCON International",
+     "url": "https://www.ircon.org",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "RITES",
+     "url": "https://www.rites.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Dedicated Freight Corridor (DFCCIL)",
+     "url": "https://dfccil.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Centre for Railway Information Systems (CRIS)",
+     "url": "https://cris.org.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "RailTel",
+     "url": "https://www.railtel.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Konkan Railway",
+     "url": "https://konkanrailway.com",
+     "base": "Navi Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "RRC Northern Railway",
+     "url": "https://www.rrcnr.org",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Southern Railway",
+     "url": "https://sr.indianrailways.gov.in",
+     "base": "Chennai / Kerala divisions",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Kerala Rail Development Corporation (K-Rail)",
+     "url": "https://keralarail.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Alstom India",
+     "url": "https://www.alstom.com",
+     "base": "Bengaluru / Sri City",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Siemens Mobility India",
+     "url": "https://www.siemens.com",
+     "base": "Mumbai / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Hitachi Rail India",
+     "url": "https://www.hitachirail.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Titagarh Rail Systems",
+     "url": "https://titagarh.in",
+     "base": "Kolkata",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Jupiter Wagons",
+     "url": "https://www.jupiterwagons.com",
+     "base": "Kolkata",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Medha Servo Drives",
+     "url": "https://www.medha.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "ev-batteries",
+   "name": "Electric mobility & batteries",
+   "blurb": "EV makers, battery cells and packs, swapping and charging.",
+   "employers": [
+    {
+     "name": "Tata Passenger Electric Mobility",
+     "url": "https://www.tatamotors.com",
+     "base": "Pune / Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Mahindra Electric Automobile",
+     "url": "https://www.mahindra.com",
+     "base": "Mumbai / Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Ola Electric",
+     "url": "https://www.olaelectric.com",
+     "base": "Bengaluru / Krishnagiri",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Ather Energy",
+     "url": "https://www.atherenergy.com",
+     "base": "Bengaluru / Hosur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "TVS Motor",
+     "url": "https://www.tvsmotor.com",
+     "base": "Chennai / Hosur",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bajaj Auto",
+     "url": "https://www.bajajauto.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Hero MotoCorp (Vida)",
+     "url": "https://www.heromotocorp.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Greaves Cotton (Ampere)",
+     "url": "https://www.greavescotton.com",
+     "base": "Mumbai / Ranipet",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Simple Energy",
+     "url": "https://www.simpleenergy.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Exide Industries (Exide Energy)",
+     "url": "https://www.exideindustries.com",
+     "base": "Kolkata / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Amara Raja Energy & Mobility",
+     "url": "https://www.amararaja.com",
+     "base": "Tirupati / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Log9 Materials",
+     "url": "https://www.log9materials.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Exponent Energy",
+     "url": "https://www.exponent.energy",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Euler Motors",
+     "url": "https://www.eulermotors.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Altigreen",
+     "url": "https://www.altigreen.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Kinetic Green",
+     "url": "https://www.kineticgreen.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Olectra Greentech",
+     "url": "https://www.olectra.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "JBM Group (JBM Electric)",
+     "url": "https://www.jbmgroup.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Switch Mobility",
+     "url": "https://www.switchmobilityev.com",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Lohum",
+     "url": "https://lohum.com",
+     "base": "Noida",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Battery Smart",
+     "url": "https://www.batterysmart.in",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "SUN Mobility",
+     "url": "https://www.sunmobility.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Statiq",
+     "url": "https://www.statiq.in",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Tata AutoComp",
+     "url": "https://www.tataautocomp.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Uno Minda",
+     "url": "https://www.unominda.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "biotech-pharma",
+   "name": "Biotechnology & pharma",
+   "blurb": "Biologics, vaccines, generics, CROs, diagnostics and life-science research.",
+   "employers": [
+    {
+     "name": "Biocon",
+     "url": "https://www.biocon.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Syngene International",
+     "url": "https://www.syngeneintl.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Serum Institute of India",
+     "url": "https://www.seruminstitute.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bharat Biotech",
+     "url": "https://www.bharatbiotech.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Dr. Reddy's Laboratories",
+     "url": "https://www.drreddys.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Sun Pharma",
+     "url": "https://sunpharma.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Cipla",
+     "url": "https://www.cipla.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Lupin",
+     "url": "https://www.lupin.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Zydus Lifesciences",
+     "url": "https://www.zyduslife.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Aurobindo Pharma",
+     "url": "https://www.aurobindo.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Glenmark",
+     "url": "https://www.glenmarkpharma.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Biological E",
+     "url": "https://www.biologicale.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Intas Pharmaceuticals",
+     "url": "https://www.intaspharma.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Divi's Laboratories",
+     "url": "https://www.divislabs.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Laurus Labs",
+     "url": "https://www.lauruslabs.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Piramal Pharma",
+     "url": "https://www.piramalpharma.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Strides Pharma",
+     "url": "https://www.strides.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Mankind Pharma",
+     "url": "https://www.mankindpharma.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Torrent Pharmaceuticals",
+     "url": "https://www.torrentpharma.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Alkem Laboratories",
+     "url": "https://www.alkemlabs.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "HLL Lifecare",
+     "url": "https://www.lifecarehll.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Agappe Diagnostics",
+     "url": "https://www.agappe.com",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Rajiv Gandhi Centre for Biotechnology",
+     "url": "https://rgcb.res.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Sree Chitra Tirunal Institute (SCTIMST)",
+     "url": "https://www.sctimst.ac.in",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "BIRAC",
+     "url": "https://birac.nic.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "logistics",
+   "name": "Logistics & supply chain",
+   "blurb": "Express, freight forwarding, warehousing, rail logistics and e-commerce fulfilment.",
+   "employers": [
+    {
+     "name": "Delhivery",
+     "url": "https://www.delhivery.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Blue Dart",
+     "url": "https://www.bluedart.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "DHL India",
+     "url": "https://www.dhl.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "A.P. Moller-Maersk India",
+     "url": "https://www.maersk.com",
+     "base": "Mumbai / Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Container Corporation of India (CONCOR)",
+     "url": "https://concorindia.co.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Allcargo Logistics",
+     "url": "https://www.allcargologistics.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Transport Corporation of India",
+     "url": "https://www.tcil.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Gati",
+     "url": "https://www.gati.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Mahindra Logistics",
+     "url": "https://mahindralogistics.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "TVS Supply Chain Solutions",
+     "url": "https://www.tvsscs.com",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "FedEx India",
+     "url": "https://www.fedex.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Ecom Express",
+     "url": "https://www.ecomexpress.in",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Shadowfax",
+     "url": "https://www.shadowfax.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Safexpress",
+     "url": "https://www.safexpress.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Amazon India Operations",
+     "url": "https://www.amazon.jobs",
+     "base": "Pan-India",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Flipkart Supply Chain",
+     "url": "https://www.flipkartcareers.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Kuehne+Nagel India",
+     "url": "https://www.kuehne-nagel.com",
+     "base": "Mumbai / Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "DB Schenker India",
+     "url": "https://www.dbschenker.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Expeditors India",
+     "url": "https://www.expeditors.com",
+     "base": "Chennai / Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "CEVA Logistics India",
+     "url": "https://www.cevalogistics.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Rhenus Logistics India",
+     "url": "https://www.rhenus.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Snowman Logistics",
+     "url": "https://www.snowman.in",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Central Warehousing Corporation",
+     "url": "https://cewacor.nic.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "India Post",
+     "url": "https://www.indiapost.gov.in",
+     "base": "Pan-India",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Porter",
+     "url": "https://porter.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "gcc",
+   "name": "Global capability centres",
+   "blurb": "Global firms' in-house technology, analytics and operations centres in India.",
+   "employers": [
+    {
+     "name": "EY Global Delivery Services",
+     "url": "https://www.ey.com",
+     "base": "Kochi / Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Allianz Services India",
+     "url": "https://www.allianz.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Nissan Digital India",
+     "url": "https://www.nissan-global.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "H&R Block India",
+     "url": "https://www.hrblock.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Equifax India",
+     "url": "https://www.equifax.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Guidehouse India",
+     "url": "https://guidehouse.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Walmart Global Tech India",
+     "url": "https://careers.walmart.com",
+     "base": "Bengaluru / Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Target in India",
+     "url": "https://corporate.target.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Lowe's India",
+     "url": "https://corporate.lowes.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "JPMorgan Chase India",
+     "url": "https://www.jpmorganchase.com",
+     "base": "Mumbai / Bengaluru / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Goldman Sachs India",
+     "url": "https://www.goldmansachs.com",
+     "base": "Bengaluru / Hyderabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Morgan Stanley India",
+     "url": "https://www.morganstanley.com",
+     "base": "Mumbai / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Wells Fargo India",
+     "url": "https://www.wellsfargo.com",
+     "base": "Hyderabad / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Deutsche Bank India",
+     "url": "https://www.db.com",
+     "base": "Pune / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Shell India",
+     "url": "https://www.shell.in",
+     "base": "Bengaluru / Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bosch India (Global Software)",
+     "url": "https://www.bosch.in",
+     "base": "Bengaluru / Coimbatore",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Mercedes-Benz R&D India",
+     "url": "https://www.mercedes-benz.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Continental India",
+     "url": "https://www.continental.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Siemens Healthineers India",
+     "url": "https://www.siemens-healthineers.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Philips Innovation Campus",
+     "url": "https://www.philips.co.in",
+     "base": "Bengaluru / Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "GE HealthCare India",
+     "url": "https://www.gehealthcare.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Caterpillar India",
+     "url": "https://www.caterpillar.com",
+     "base": "Chennai / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "John Deere India",
+     "url": "https://www.deere.co.in",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Experian India",
+     "url": "https://www.experian.in",
+     "base": "Hyderabad / Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Tesco Business Solutions",
+     "url": "https://www.tescoplc.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "robotics",
+   "name": "Robotics & industrial automation",
+   "blurb": "Robots, PLC/drives, warehouse automation and industrial AI.",
+   "employers": [
+    {
+     "name": "Genrobotic Innovations",
+     "url": "https://www.genrobotics.com",
+     "base": "Thiruvananthapuram (Technopark)",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Asimov Robotics",
+     "url": "https://www.asimovrobotics.com",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "Sastra Robotics",
+     "url": "https://www.sastrarobotics.com",
+     "base": "Kochi",
+     "kerala": true,
+     "careers_url": null
+    },
+    {
+     "name": "ABB India",
+     "url": "https://www.abb.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Siemens India (Digital Industries)",
+     "url": "https://www.siemens.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Rockwell Automation India",
+     "url": "https://www.rockwellautomation.com",
+     "base": "Noida / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Schneider Electric India",
+     "url": "https://www.se.com",
+     "base": "Gurugram / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Honeywell Automation India",
+     "url": "https://www.honeywell.com",
+     "base": "Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "FANUC India",
+     "url": "https://www.fanucindia.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Yaskawa India",
+     "url": "https://www.yaskawa-global.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "KUKA India",
+     "url": "https://www.kuka.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Bosch Rexroth India",
+     "url": "https://www.boschrexroth.com",
+     "base": "Ahmedabad / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Emerson India",
+     "url": "https://www.emerson.com",
+     "base": "Pune / Chennai",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Mitsubishi Electric India",
+     "url": "https://www.mitsubishielectric.in",
+     "base": "Gurugram / Pune",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "GreyOrange",
+     "url": "https://www.greyorange.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Addverb",
+     "url": "https://addverb.com",
+     "base": "Noida",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Ati Motors",
+     "url": "https://atimotors.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "CynLr",
+     "url": "https://www.cynlr.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Gridbots",
+     "url": "https://www.gridbots.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Phoenix Contact India",
+     "url": "https://www.phoenixcontact.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Festo India",
+     "url": "https://www.festo.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Omron India",
+     "url": "https://www.omron.com",
+     "base": "Mumbai / Bengaluru",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Lakshmi Machine Works",
+     "url": "https://www.lmwglobal.com",
+     "base": "Coimbatore",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Endress+Hauser India",
+     "url": "https://www.endress.com",
+     "base": "Aurangabad",
+     "kerala": false,
+     "careers_url": null
+    },
+    {
+     "name": "Danfoss India",
+     "url": "https://www.danfoss.com",
+     "base": "Chennai",
+     "kerala": false,
+     "careers_url": null
+    }
+   ]
+  }
+ ]
+}

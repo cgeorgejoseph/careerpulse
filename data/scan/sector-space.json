@@ -1,0 +1,22 @@
+{
+ "source_id": "sector-space",
+ "kind": "sector",
+ "sector": "space",
+ "source_name": "Official career pages",
+ "scanned_at": "2026-12-03T12:30+05:30",
+ "employers_checked": [
+  "ISRO"
+ ],
+ "sources_checked": [
+  {
+   "name": "ISRO careers",
+   "url": "https://www.isro.gov.in/Careers.html",
+   "status": "no-openings",
+   "openings_found": 0
+  }
+ ],
+ "notes": [
+  "ISRO's latest notice (URSC:04:2026) closed on 20 Nov 2026."
+ ],
+ "opportunities": []
+}

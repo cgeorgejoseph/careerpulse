@@ -1,0 +1,25 @@
+{
+ "source_id": "sector-maritime",
+ "kind": "sector",
+ "sector": "maritime",
+ "source_name": "Official career pages",
+ "scanned_at": "2026-12-03T12:30+05:30",
+ "employers_checked": [
+  "Cochin Shipyard",
+  "Mazagon Dock Shipbuilders",
+  "Garden Reach Shipbuilders (GRSE)",
+  "Goa Shipyard"
+ ],
+ "sources_checked": [
+  {
+   "name": "Cochin Shipyard careers",
+   "url": "https://www.cochinshipyard.in/career/career_locations/1",
+   "status": "no-openings",
+   "openings_found": 0
+  }
+ ],
+ "notes": [
+  "No shipyard notices open as of today; GSL Advt 06/2026 closed on 2 Dec 2026."
+ ],
+ "opportunities": []
+}

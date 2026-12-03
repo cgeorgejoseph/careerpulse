@@ -1,0 +1,43 @@
+{
+ "source_id": "sector-aerospace",
+ "kind": "sector",
+ "sector": "aerospace",
+ "source_name": "HAL careers",
+ "scanned_at": "2026-12-03T12:30+05:30",
+ "employers_checked": [
+  "Hindustan Aeronautics (HAL)"
+ ],
+ "sources_checked": [
+  {
+   "name": "HAL careers (via notification reports)",
+   "url": "https://hal-india.co.in",
+   "status": "ok",
+   "openings_found": 1
+  }
+ ],
+ "notes": [
+  "HAL notice confirmed through three independent job-notice sites; download the official form from hal-india.co.in."
+ ],
+ "opportunities": [
+  {
+   "id": "hal-tad-kanpur-apprentice-2026",
+   "title": "Graduate & Diploma Apprentices 2026-27 – Transport Aircraft Division, Kanpur",
+   "employer": "Hindustan Aeronautics (HAL)",
+   "type": "apprenticeship",
+   "level": "fresher",
+   "function": "Engineering & IT",
+   "sectors": [
+    "aerospace",
+    "defence"
+   ],
+   "location": "Kanpur, Uttar Pradesh",
+   "posted": "2026-11-17",
+   "deadline": "2026-12-07",
+   "qualification": "BE/BTech, Diploma, or B.Com/BBA/B.Sc (non-engineering graduate)",
+   "notes": "Application by post must reach TTI, HAL Kanpur by 4:40 PM on 7 Dec 2026. Register on NATS first.",
+   "source_url": "https://hal-india.co.in",
+   "apply_url": "https://hal-india.co.in",
+   "last_verified": "2026-12-03"
+  }
+ ]
+}
