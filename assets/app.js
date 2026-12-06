@@ -7,6 +7,8 @@
   const FUNCTIONS = ["Engineering & IT", "Sales & Business Development", "Marketing & Content", "Product & Analysis",
     "Design & Media", "HR & Recruitment", "Finance, Legal & Admin", "Operations & Support"];
   const TYPE_LABEL = { job: "Job", internship: "Internship", apprenticeship: "Apprenticeship" };
+  const FEED_LABEL = { live: "Live feed", link: "Portal link", site: "Park website", planned: "Coming soon" };
+  const EMP_TYPE = { listed: "Listed", govt: "Govt / PSU", foreign: "Foreign parent", private: "Private", startup: "Startup" };
   const S = { opps: [], clusters: [], sectors: [], log: null, generated: null, saved: new Set(), shown: PAGE };
 
   // ---------- utilities ----------
@@ -144,7 +146,7 @@
 
   function clusterTile(c) {
     const n = live().filter((o) => o.cluster === c.id).length;
-    const feed = { live: "Live feed", link: "Portal link", planned: "Coming soon" }[c.feed] || c.feed;
+    const feed = FEED_LABEL[c.feed] || c.feed;
     return `<a class="tile" href="#/cluster/${esc(c.id)}">
       <span class="feed ${esc(c.feed)}">${feed}</span>
       <h3>${esc(c.name)}</h3>
@@ -241,7 +243,7 @@
       <div class="page-head"><h1>Clusters</h1><p>Geographic employment ecosystems — Kerala's IT parks and startup network. Choose where you want to work.</p></div>
       <div class="tiles">${S.clusters.map((c) => `
         <a class="tile" href="#/cluster/${esc(c.id)}">
-          <span class="feed ${esc(c.feed)}">${{ live: "Live feed", link: "Portal link", planned: "Coming soon" }[c.feed]}</span>
+          <span class="feed ${esc(c.feed)}">${FEED_LABEL[c.feed] || esc(c.feed)}</span>
           <h3>${esc(c.name)}</h3><div class="sub">${esc(c.campuses)} · ${esc(c.region)}</div>
           <p class="blurb">${esc(c.blurb)}</p>
           <div class="count"><span><b>${c.feed === "live" ? live().filter((o) => o.cluster === c.id).length : "—"}</b>open listings</span></div>
@@ -253,10 +255,14 @@
     if (!c) return notFound();
     const crumb = `<a class="crumb" href="#/clusters">← All clusters</a>`;
     if (c.feed !== "live") {
+      const head = { link: "Open the official portal", site: "Look up the companies here", planned: "Feed coming soon" }[c.feed] || "";
+      const btn = c.portal
+        ? `<a class="btn" href="${esc(c.portal)}" target="_blank" rel="noopener">Go to ${esc(c.name)} jobs ↗</a>`
+        : c.website ? `<a class="btn" href="${esc(c.website)}" target="_blank" rel="noopener">Visit ${esc(c.name)} website ↗</a>` : "";
       main.innerHTML = `<div class="page-head">${crumb}<h1>${esc(c.name)}</h1><p>${esc(c.campuses)} · ${esc(c.region)}</p></div>
-        <div class="empty"><h3>${c.feed === "link" ? "Open the official portal" : "Feed coming soon"}</h3>
+        <div class="empty"><h3>${head}</h3>
         <p>${esc(c.blurb)}</p>
-        <p><a class="btn" href="${esc(c.portal)}" target="_blank" rel="noopener">Go to ${esc(c.name)} jobs ↗</a></p></div>`;
+        ${btn ? `<p>${btn}</p>` : ""}</div>`;
       return;
     }
     viewList({ base: `cluster/${id}`, title: c.name, crumb, lockCluster: id,
@@ -279,15 +285,21 @@
       intro: `${esc(s.blurb)}${cov ? ` Last scan checked ${cov.checked} of ${cov.roster} employers.` : ""}` });
     const dir = document.createElement("section");
     dir.className = "section";
+    const listed = s.employers.filter((e) => e.type === "listed").length;
+    const listing = (e) => e.type === "listed" ? e.listing : `${EMP_TYPE[e.type] || ""}${/abroad/.test(e.listing || "") ? ` · ${e.listing.replace(/^Parent listed abroad \(/, "").replace(/\)$/, "")}` : ""}`;
+    const link = (e) => (e.careers_url || e.url)
+      ? `<a href="${esc(e.careers_url || e.url)}" target="_blank" rel="noopener">${e.careers_url ? "Careers page" : "Website"} ↗</a>`
+      : `<span class="nolink" title="${esc(e.note || "")}">Not found</span>`;
     dir.innerHTML = `
-      <div class="section-head"><h2>Employer directory</h2><p>${s.employers.length} employers · official websites</p></div>
+      <div class="section-head"><h2>Employer directory</h2><p>${s.employers.length} employers${listed ? ` · ${listed} listed on NSE/BSE` : ""} · official websites</p></div>
       <div class="tablewrap"><table class="dir">
-        <thead><tr><th class="num">#</th><th>Employer</th><th>Base</th><th>Careers</th></tr></thead>
+        <thead><tr><th class="num">#</th><th>Employer</th><th>Listing</th><th>Base</th><th>Careers</th></tr></thead>
         <tbody>${s.employers.map((e, i) => `<tr>
           <td class="num">${i + 1}</td>
           <td>${esc(e.name)}${e.kerala ? `<span class="kl">Kerala</span>` : ""}</td>
+          <td class="lst">${esc(listing(e))}</td>
           <td>${esc(e.base)}</td>
-          <td><a href="${esc(e.careers_url || e.url)}" target="_blank" rel="noopener">${e.careers_url ? "Careers page" : "Website"} ↗</a></td>
+          <td>${link(e)}</td>
         </tr>`).join("")}</tbody>
       </table></div>`;
     main.appendChild(dir);

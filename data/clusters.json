@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-06",
  "clusters": [
   {
    "id": "infopark",
@@ -8,7 +8,38 @@
    "region": "Central Kerala",
    "portal": "https://infopark.in/companies/job-search",
    "feed": "live",
-   "blurb": "Kerala's largest IT park by job postings. Every listing links to the employer's notice on the official Infopark portal."
+   "blurb": "Kerala's largest IT park by job postings. Every listing links to the employer's notice on the official Infopark portal.",
+   "website": "https://infopark.in"
+  },
+  {
+   "id": "smartcity-kochi",
+   "name": "SmartCity Kochi",
+   "campuses": "Kakkanad, Kochi",
+   "region": "Central Kerala",
+   "portal": "",
+   "website": "https://smartcity-kochi.in",
+   "feed": "site",
+   "blurb": "IT township in Kakkanad, next to Infopark. It has no shared job board: companies here hire through their own careers pages."
+  },
+  {
+   "id": "csez",
+   "name": "Cochin Special Economic Zone",
+   "campuses": "Kakkanad, Kochi",
+   "region": "Central Kerala",
+   "portal": "",
+   "website": "https://csez.com",
+   "feed": "site",
+   "blurb": "Government of India special economic zone with electronics, engineering, IT/ITES and food-processing units. No shared job board: units hire directly."
+  },
+  {
+   "id": "kinfra",
+   "name": "KINFRA industrial parks",
+   "campuses": "Hi-Tech Park, Kalamassery · Export Promotion Industrial Park, Kakkanad · parks statewide",
+   "region": "Statewide",
+   "portal": "",
+   "website": "https://kinfra.org",
+   "feed": "site",
+   "blurb": "Kerala's industrial-park agency: electronics, food, apparel and general industrial parks. No shared job board: companies in the parks hire directly."
   },
   {
    "id": "technopark",
@@ -17,7 +48,18 @@
    "region": "South Kerala",
    "portal": "https://technopark.in/job-search",
    "feed": "link",
-   "blurb": "India's first IT park. Its job board loads with JavaScript, so CareerPulse links to it directly until a reliable feed is in place."
+   "blurb": "India's first IT park. Its job board loads with JavaScript, so CareerPulse links to it directly until a reliable feed is in place.",
+   "website": "https://technopark.in"
+  },
+  {
+   "id": "digital-science-park",
+   "name": "Digital Science Park",
+   "campuses": "Technocity, Thiruvananthapuram",
+   "region": "South Kerala",
+   "portal": "",
+   "website": "https://duk.ac.in",
+   "feed": "site",
+   "blurb": "Research park for AI, electronics and Industry 4.0, run with Digital University Kerala. Projects, fellowships and openings are posted on the university's website."
   },
   {
    "id": "cyberpark",
@@ -26,7 +68,18 @@
    "region": "North Kerala",
    "portal": "https://cyberparks.in/careers",
    "feed": "link",
-   "blurb": "Government IT park for Malabar. Listings load with JavaScript; open the official careers page for current roles."
+   "blurb": "Government IT park for Malabar. Listings load with JavaScript; open the official careers page for current roles.",
+   "website": "https://cyberparks.in"
+  },
+  {
+   "id": "ul-cyberpark",
+   "name": "UL Cyberpark",
+   "campuses": "Nellikode, Kozhikode",
+   "region": "North Kerala",
+   "portal": "",
+   "website": "https://ulcyberpark.com",
+   "feed": "site",
+   "blurb": "IT/ITES special economic zone built by the Uralungal Labour Contract Co-operative Society (ULCCS). No shared job board: companies here hire directly."
   },
   {
    "id": "ksum",
@@ -35,7 +88,8 @@
    "region": "Statewide",
    "portal": "https://startupmission.kerala.gov.in",
    "feed": "planned",
-   "blurb": "Startup and incubator jobs. Feed planned for a later version."
+   "blurb": "Startup and incubator jobs. Feed planned for a later version.",
+   "website": "https://startupmission.kerala.gov.in"
   }
  ]
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-03T12:09+05:30",
- "live_total": 198,
- "expired_dropped": 0,
+ "generated_at": "2026-12-06T08:33+05:30",
+ "live_total": 145,
+ "expired_dropped": 53,
  "sources": [
   {
    "source_id": "cyberpark",
@@ -40,7 +40,7 @@
    ],
    "employers_checked": [],
    "listed": 192,
-   "live": 192,
+   "live": 139,
    "notes": [
     "Pages 1–12 of the portal read; older pages hold postings whose last dates have mostly passed."
    ]
@@ -90,7 +90,7 @@
    ],
    "employers_checked": [
     "Bharat Electronics (BEL)",
-    "DRDO"
+    "DRDO (labs incl. NPOL Kochi)"
    ],
    "listed": 0,
    "live": 0,
@@ -115,7 +115,7 @@
    "employers_checked": [
     "Cochin Shipyard",
     "Mazagon Dock Shipbuilders",
-    "Garden Reach Shipbuilders (GRSE)",
+    "Garden Reach Shipbuilders & Engineers (GRSE)",
     "Goa Shipyard"
    ],
    "listed": 0,
@@ -237,7 +237,7 @@
   {
    "sector": "defence",
    "name": "Defence manufacturing",
-   "roster": 25,
+   "roster": 27,
    "checked": 2,
    "target": 25,
    "live": 1,
@@ -246,7 +246,7 @@
   {
    "sector": "aerospace",
    "name": "Aerospace & aviation",
-   "roster": 25,
+   "roster": 26,
    "checked": 1,
    "target": 25,
    "live": 1,
@@ -255,7 +255,7 @@
   {
    "sector": "space",
    "name": "Space technology",
-   "roster": 25,
+   "roster": 29,
    "checked": 1,
    "target": 25,
    "live": 0,
@@ -264,7 +264,7 @@
   {
    "sector": "maritime",
    "name": "Maritime & shipbuilding",
-   "roster": 25,
+   "roster": 26,
    "checked": 4,
    "target": 25,
    "live": 0,
@@ -273,7 +273,7 @@
   {
    "sector": "semiconductors",
    "name": "Semiconductors & electronics",
-   "roster": 25,
+   "roster": 26,
    "checked": 0,
    "target": 25,
    "live": 0,
@@ -282,7 +282,7 @@
   {
    "sector": "renewable",
    "name": "Renewable energy",
-   "roster": 25,
+   "roster": 27,
    "checked": 2,
    "target": 25,
    "live": 0,
@@ -291,8 +291,8 @@
   {
    "sector": "rail-metro",
    "name": "Rail & metro",
-   "roster": 25,
-   "checked": 2,
+   "roster": 28,
+   "checked": 1,
    "target": 25,
    "live": 5,
    "last_scanned": "2026-12-03T12:30+05:30"
@@ -300,7 +300,7 @@
   {
    "sector": "ev-batteries",
    "name": "Electric mobility & batteries",
-   "roster": 25,
+   "roster": 27,
    "checked": 0,
    "target": 25,
    "live": 0,
@@ -309,7 +309,7 @@
   {
    "sector": "biotech-pharma",
    "name": "Biotechnology & pharma",
-   "roster": 25,
+   "roster": 29,
    "checked": 0,
    "target": 25,
    "live": 0,
@@ -318,7 +318,7 @@
   {
    "sector": "logistics",
    "name": "Logistics & supply chain",
-   "roster": 25,
+   "roster": 26,
    "checked": 0,
    "target": 25,
    "live": 0,

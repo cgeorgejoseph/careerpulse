@@ -215,7 +215,9 @@ def main() -> int:
     sector_cov = []
     for sid, sec in roster_by_sector.items():
         logs = [l for l in source_log if l["sector"] == sid]
-        checked = sorted({e for l in logs for e in l["employers_checked"]})
+        # Count only employers still on the roster, so a roster change can't inflate coverage.
+        names = {e["name"] for e in sec["employers"]}
+        checked = sorted({e for l in logs for e in l["employers_checked"] if e in names})
         sector_cov.append({
             "sector": sid,
             "name": sec["name"],
