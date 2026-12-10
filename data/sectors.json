@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-10",
  "min_employers_per_sector": 25,
- "note": "Roster updated 10 Dec 2026: nine Cluster D sectors added (10 to 15 firms each); government employers (PSUs, ISRO, DRDO, labs, railways, port authorities) removed and replaced with private and listed firms. Listed firms first; NSE symbols checked against NSE's equity list; websites checked. The daily scan records each employer's careers page as it verifies it.",
+ "note": "Roster updated 10 Dec 2026: nine Cluster D sectors added (10 to 15 firms each); government employers (PSUs, ISRO, DRDO, labs, railways, port authorities) removed and replaced with private and listed firms. Listed firms first; NSE symbols checked against NSE's equity list; websites checked. The daily scan records each employer's careers page as it verifies it. Careers pages found for most employers on 10 Dec 2026 (crawl of each website, checked to load).",
  "sectors": [
   {
    "id": "defence",
@@ -24,7 +24,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BHARATFORG",
-     "careers_url": null
+     "careers_url": "https://www.bharatforge.com/careers/careers"
     },
     {
      "name": "Data Patterns (India)",
@@ -33,7 +33,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DATAPATTNS",
-     "careers_url": null
+     "careers_url": "https://www.datapatternsindia.com/careers/careers.php"
     },
     {
      "name": "Astra Microwave Products",
@@ -42,7 +42,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ASTRAMICRO",
-     "careers_url": null
+     "careers_url": "https://astramwp.com/our-culture/careers/"
     },
     {
      "name": "Paras Defence & Space Technologies",
@@ -51,7 +51,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PARAS",
-     "careers_url": null
+     "careers_url": "https://parasdefence.com/career"
     },
     {
      "name": "Zen Technologies",
@@ -60,7 +60,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ZENTEC",
-     "careers_url": null
+     "careers_url": "https://www.zentechnologies.com/careers"
     },
     {
      "name": "DCX Systems",
@@ -69,7 +69,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DCXINDIA",
-     "careers_url": null
+     "careers_url": "https://dcxindia.com/careers/"
     },
     {
      "name": "Apollo Micro Systems",
@@ -78,7 +78,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: APOLLO",
-     "careers_url": null
+     "careers_url": "https://www.apollo-micro.com/careers.html"
     },
     {
      "name": "Cyient DLM",
@@ -87,7 +87,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CYIENTDLM",
-     "careers_url": null
+     "careers_url": "https://careers.cyientdlm.com/jobs/Careers"
     },
     {
      "name": "ideaForge Technology",
@@ -96,7 +96,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: IDEAFORGE",
-     "careers_url": null
+     "careers_url": "https://ideaforgetech.com/career"
     },
     {
      "name": "Larsen & Toubro (L&T Defence)",
@@ -105,7 +105,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: LT",
-     "careers_url": null
+     "careers_url": "https://www.larsentoubro.com/careers"
     },
     {
      "name": "Avantel",
@@ -114,7 +114,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AVANTEL",
-     "careers_url": null
+     "careers_url": "https://www.avantel.in/careers"
     },
     {
      "name": "Premier Explosives",
@@ -132,7 +132,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HBLENGINE",
-     "careers_url": null
+     "careers_url": "https://hbl.in/Careers.html"
     },
     {
      "name": "PTC Industries",
@@ -141,7 +141,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PTCIL",
-     "careers_url": null
+     "careers_url": "https://ptcil.darwinbox.in/ms/candidate/careers"
     },
     {
      "name": "Ashok Leyland (Defence)",
@@ -150,7 +150,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ASHOKLEY",
-     "careers_url": null
+     "careers_url": "https://www.ashokleyland.com/in/careers"
     },
     {
      "name": "Krishna Defence & Allied Industries",
@@ -168,7 +168,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TONBO",
-     "careers_url": null
+     "careers_url": "https://tonboimaging.com/main/careers/india/"
     },
     {
      "name": "NIBE",
@@ -196,7 +196,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.tataadvancedsystems.com/careers"
     },
     {
      "name": "Adani Defence & Aerospace",
@@ -205,7 +205,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://careers.adani.com/"
     },
     {
      "name": "Mistral Solutions",
@@ -214,7 +214,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://mistralsolutions.com/career/"
     },
     {
      "name": "MKU",
@@ -223,7 +223,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.mku.com/en-gb/career"
     },
     {
      "name": "Sagar Defence Engineering",
@@ -232,7 +232,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.sagardefence.com/careers"
     }
    ]
   },
@@ -248,7 +248,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AZAD",
-     "careers_url": null
+     "careers_url": "https://azad.in/careers/"
     },
     {
      "name": "Unimech Aerospace & Manufacturing",
@@ -257,7 +257,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: UNIMECH",
-     "careers_url": null
+     "careers_url": "https://www.unimechaerospace.com/careers"
     },
     {
      "name": "Dynamatic Technologies",
@@ -266,7 +266,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DYNAMATECH",
-     "careers_url": null
+     "careers_url": "https://www.dynamatics.com/career"
     },
     {
      "name": "Cyient",
@@ -275,7 +275,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CYIENT",
-     "careers_url": null
+     "careers_url": "https://www.cyient.com/careers"
     },
     {
      "name": "Rossell Techsys",
@@ -284,7 +284,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ROSSTECH",
-     "careers_url": null
+     "careers_url": "https://rosselltechsys.com/careers/"
     },
     {
      "name": "InterGlobe Aviation (IndiGo)",
@@ -293,7 +293,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: INDIGO",
-     "careers_url": null
+     "careers_url": "https://www.goindigo.in/careers.html"
     },
     {
      "name": "SpiceJet",
@@ -320,7 +320,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SANSERA",
-     "careers_url": null
+     "careers_url": "https://careers.sansera.in/sansera/"
     },
     {
      "name": "Global Vectra Helicorp",
@@ -329,7 +329,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GLOBALVECT",
-     "careers_url": null
+     "careers_url": "https://globalhelicorp.com/home/careers"
     },
     {
      "name": "Aequs",
@@ -338,7 +338,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AEQUS",
-     "careers_url": null
+     "careers_url": "https://www.aequs.com/careers/"
     },
     {
      "name": "Taneja Aerospace & Aviation",
@@ -347,7 +347,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TANAA",
-     "careers_url": null
+     "careers_url": "https://taal.co.in/careers/"
     },
     {
      "name": "Airbus India",
@@ -356,7 +356,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Euronext: AIR)",
-     "careers_url": null
+     "careers_url": "https://www.airbus.com/en/careers"
     },
     {
      "name": "Boeing India",
@@ -365,7 +365,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: BA)",
-     "careers_url": null
+     "careers_url": "https://jobs.boeing.com/boeing-in-india"
     },
     {
      "name": "Safran India",
@@ -383,7 +383,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: GE)",
-     "careers_url": null
+     "careers_url": "https://careers.geaerospace.com/global/en/home"
     },
     {
      "name": "Rolls-Royce India",
@@ -392,7 +392,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (LSE: RR.)",
-     "careers_url": null
+     "careers_url": "https://careers.rolls-royce.com/"
     },
     {
      "name": "Collins Aerospace India",
@@ -401,7 +401,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: RTX)",
-     "careers_url": null
+     "careers_url": "https://careers.rtx.com/global/en"
     },
     {
      "name": "Thales India",
@@ -410,7 +410,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Euronext: HO)",
-     "careers_url": null
+     "careers_url": "https://careers.thalesgroup.com/global/en"
     },
     {
      "name": "Cochin International Airport (CIAL)",
@@ -419,7 +419,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://career.cial.aero/"
     },
     {
      "name": "Air India",
@@ -428,7 +428,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://careers.airindia.com/"
     },
     {
      "name": "QuEST Global",
@@ -437,7 +437,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://careers.quest-global.com/global/en"
     },
     {
      "name": "Air Works",
@@ -455,7 +455,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.akasaair.com/careers-at-akasa-air/now-hiring"
     },
     {
      "name": "Adani Airport Holdings (runs Thiruvananthapuram airport)",
@@ -464,7 +464,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null,
+     "careers_url": "https://www.adaniairports.com/careers",
      "note": "Subsidiary of Adani Enterprises (NSE: ADANIENT)"
     }
    ]
@@ -481,7 +481,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: MTARTECH",
-     "careers_url": null
+     "careers_url": "https://mtar.in/career/"
     },
     {
      "name": "Centum Electronics",
@@ -499,7 +499,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: WALCHANNAG",
-     "careers_url": null
+     "careers_url": "https://walchand.com/career/"
     },
     {
      "name": "Inox India (INOXCVA)",
@@ -526,7 +526,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "BSE: 504176",
-     "careers_url": null,
+     "careers_url": "https://www.highenergy.co.in/careers/",
      "note": "Defence and space batteries (launch vehicles, torpedoes)"
     },
     {
@@ -536,7 +536,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SIKA",
-     "careers_url": null
+     "careers_url": "https://www.sikaglobal.com/careers.html"
     },
     {
      "name": "Godrej Enterprises (Aerospace)",
@@ -545,7 +545,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.godrej.com/careers"
     },
     {
      "name": "Ananth Technologies",
@@ -554,7 +554,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.ananthtech.com/careers/"
     },
     {
      "name": "Azista Industries (Azista BST Aerospace)",
@@ -563,7 +563,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.azistaindustries.com/careers"
     },
     {
      "name": "Alpha Design Technologies",
@@ -572,7 +572,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.adtl.co.in/careers"
     },
     {
      "name": "Skyroot Aerospace",
@@ -581,7 +581,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.skyroot.in/careers"
     },
     {
      "name": "Agnikul Cosmos",
@@ -590,7 +590,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://agnikul.in/careers/"
     },
     {
      "name": "Pixxel",
@@ -599,7 +599,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.pixxel.space/careers"
     },
     {
      "name": "Dhruva Space",
@@ -608,7 +608,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.dhruvaspace.com/careers"
     },
     {
      "name": "Digantara",
@@ -617,7 +617,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.digantara.co.in/careers"
     },
     {
      "name": "Bellatrix Aerospace",
@@ -635,7 +635,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.satsure.co/careers/"
     },
     {
      "name": "GalaxEye",
@@ -644,7 +644,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.galaxeye.space/job-portal"
     },
     {
      "name": "Hex20",
@@ -653,7 +653,7 @@
      "kerala": true,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://hex20.space/careers"
     },
     {
      "name": "Kawa Space",
@@ -671,7 +671,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://astrome.co/career/"
     },
     {
      "name": "Manastu Space",
@@ -680,7 +680,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://manastuspace.com/careers"
     },
     {
      "name": "TakeMe2Space",
@@ -698,7 +698,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://piersight.space/company/careers"
     },
     {
      "name": "Sisir Radar",
@@ -723,7 +723,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SWANDEF",
-     "careers_url": null
+     "careers_url": "https://sdhi.co.in/careers/"
     },
     {
      "name": "Great Eastern Shipping",
@@ -732,7 +732,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GESHIP",
-     "careers_url": null
+     "careers_url": "https://greatship.com/careers.html"
     },
     {
      "name": "Adani Ports & SEZ (operates Vizhinjam)",
@@ -741,7 +741,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: ADANIPORTS",
-     "careers_url": null
+     "careers_url": "https://careers.adani.com/"
     },
     {
      "name": "JSW Infrastructure",
@@ -750,7 +750,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: JSWINFRA",
-     "careers_url": null
+     "careers_url": "https://www.jswinfrastructure.in/careers"
     },
     {
      "name": "Gujarat Pipavav Port",
@@ -759,7 +759,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GPPL",
-     "careers_url": null
+     "careers_url": "https://www.apmterminals.com/en/careers/careers"
     },
     {
      "name": "SEAMEC",
@@ -768,7 +768,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SEAMECLTD",
-     "careers_url": null
+     "careers_url": "https://seamec.in/career.html"
     },
     {
      "name": "Knowledge Marine & Engineering Works",
@@ -777,7 +777,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: KMEW",
-     "careers_url": null
+     "careers_url": "https://www.kmew.in/careers.html"
     },
     {
      "name": "Dolphin Offshore Enterprises",
@@ -795,7 +795,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AEGISVOPAK",
-     "careers_url": null
+     "careers_url": "https://www.aegisvopak.com/careers"
     },
     {
      "name": "Aegis Logistics",
@@ -804,7 +804,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AEGISLOG",
-     "careers_url": null
+     "careers_url": "https://aegisindia.com/career/"
     },
     {
      "name": "Jindal Drilling & Industries",
@@ -822,7 +822,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: MARINE",
-     "careers_url": null
+     "careers_url": "https://www.marineelectricals.com/career/"
     },
     {
      "name": "Transworld Shipping Lines (formerly Shreyas Shipping)",
@@ -831,7 +831,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TRANSWORLD",
-     "careers_url": null
+     "careers_url": "https://www.transworld.com/careers/"
     },
     {
      "name": "Shreeji Shipping Global",
@@ -840,7 +840,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SHREEJISPG",
-     "careers_url": null
+     "careers_url": "https://www.shreejishipping.in/career.html"
     },
     {
      "name": "ABS Marine Services",
@@ -858,7 +858,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: LT",
-     "careers_url": null
+     "careers_url": "https://www.larsentoubro.com/careers"
     },
     {
      "name": "Wilhelmsen Ship Management",
@@ -867,7 +867,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Oslo: WWI)",
-     "careers_url": null
+     "careers_url": "https://www.wilhelmsen.com/careers/"
     },
     {
      "name": "Indian Register of Shipping",
@@ -876,7 +876,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.irclass.org/careers/"
     },
     {
      "name": "DP World (ICTT Vallarpadam)",
@@ -885,7 +885,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed) — Nasdaq Dubai: delisted (Dubai govt-owned)",
-     "careers_url": null
+     "careers_url": "https://www.dpworld.com/en/careers"
     },
     {
      "name": "Bernhard Schulte Shipmanagement",
@@ -894,7 +894,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.bs-shipmanagement.com/careers-on-shore/"
     },
     {
      "name": "Synergy Marine Group",
@@ -903,7 +903,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.synergymarinegroup.com/careers/"
     },
     {
      "name": "Anglo-Eastern Ship Management",
@@ -912,7 +912,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.angloeastern.com/careers/"
     },
     {
      "name": "Fleet Management Ltd",
@@ -921,7 +921,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.fleetship.com/careers"
     },
     {
      "name": "Chowgule & Company (shipyard)",
@@ -939,7 +939,7 @@
      "kerala": true,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null,
+     "careers_url": "https://navaltboats.com/career",
      "note": "Builds solar ferries for the Kerala State Water Transport Department"
     }
    ]
@@ -965,7 +965,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SYRMA",
-     "careers_url": null
+     "careers_url": "https://syrmasgs.com/career-locations/"
     },
     {
      "name": "Dixon Technologies",
@@ -974,7 +974,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DIXON",
-     "careers_url": null
+     "careers_url": "https://www.dixoninfo.com/job-openings"
     },
     {
      "name": "Amber Enterprises",
@@ -983,7 +983,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AMBER",
-     "careers_url": null
+     "careers_url": "https://www.ambergroupindia.com/careers/"
     },
     {
      "name": "Avalon Technologies",
@@ -992,7 +992,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AVALON",
-     "careers_url": null
+     "careers_url": "https://www.avalontec.com/careers/"
     },
     {
      "name": "CG Power & Industrial Solutions (CG Semi)",
@@ -1001,7 +1001,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CGPOWER",
-     "careers_url": null
+     "careers_url": "https://www.cgglobal.com/career"
     },
     {
      "name": "SPEL Semiconductor",
@@ -1020,7 +1020,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: MOSCHIP",
-     "careers_url": null
+     "careers_url": "https://moschip.com/careers/"
     },
     {
      "name": "ASM Technologies",
@@ -1029,7 +1029,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "BSE: 526433",
-     "careers_url": null
+     "careers_url": "https://asmltd.com/careers/"
     },
     {
      "name": "Elin Electronics",
@@ -1038,7 +1038,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ELIN",
-     "careers_url": null
+     "careers_url": "https://www.elinindia.com/careers/"
     },
     {
      "name": "PG Electroplast",
@@ -1047,7 +1047,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PGEL",
-     "careers_url": null
+     "careers_url": "https://pgel.in/careers.html"
     },
     {
      "name": "Tejas Networks",
@@ -1056,7 +1056,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TEJASNET",
-     "careers_url": null
+     "careers_url": "https://www.tejasnetworks.com/careers/"
     },
     {
      "name": "HFCL",
@@ -1065,7 +1065,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HFCL",
-     "careers_url": null
+     "careers_url": "https://www.hfcl.com/company/careers"
     },
     {
      "name": "Sasken Technologies",
@@ -1074,7 +1074,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SASKEN",
-     "careers_url": null
+     "careers_url": "https://www.sasken.com/careers"
     },
     {
      "name": "Tata Elxsi",
@@ -1083,7 +1083,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: TATAELXSI",
-     "careers_url": null
+     "careers_url": "https://www.tataelxsi.com/careers/job-openings"
     },
     {
      "name": "HCLTech (semiconductor services)",
@@ -1092,7 +1092,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HCLTECH",
-     "careers_url": null
+     "careers_url": "https://careers.hcltech.com/"
     },
     {
      "name": "Micron India",
@@ -1101,7 +1101,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: MU)",
-     "careers_url": null
+     "careers_url": "https://www.micron.com/about/careers"
     },
     {
      "name": "Texas Instruments India",
@@ -1110,7 +1110,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: TXN)",
-     "careers_url": null
+     "careers_url": "https://careers.ti.com/en/sites/CX"
     },
     {
      "name": "Qualcomm India",
@@ -1119,7 +1119,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: QCOM)",
-     "careers_url": null
+     "careers_url": "https://www.qualcomm.com/company/careers"
     },
     {
      "name": "NXP India",
@@ -1128,7 +1128,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: NXPI)",
-     "careers_url": null
+     "careers_url": "https://www.nxp.com/company/about-nxp/careers:CAREERS"
     },
     {
      "name": "Applied Materials India",
@@ -1137,7 +1137,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: AMAT)",
-     "careers_url": null
+     "careers_url": "https://careers.appliedmaterials.com/"
     },
     {
      "name": "Synopsys India",
@@ -1146,7 +1146,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: SNPS)",
-     "careers_url": null
+     "careers_url": "https://careers.synopsys.com/"
     },
     {
      "name": "Tata Electronics",
@@ -1155,7 +1155,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.tataelectronics.com/careers"
     },
     {
      "name": "NeST Group (SFO Technologies)",
@@ -1173,7 +1173,7 @@
      "kerala": true,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.netrasemi.com/career"
     },
     {
      "name": "Mindgrove Technologies",
@@ -1182,7 +1182,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://mindgrovetech.zohorecruit.in/jobs/Careers"
     }
    ]
   },
@@ -1198,7 +1198,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ADANIGREEN",
-     "careers_url": null
+     "careers_url": "https://www.adanigreenenergy.com/careers"
     },
     {
      "name": "Tata Power (Tata Power Renewables)",
@@ -1207,7 +1207,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TATAPOWER",
-     "careers_url": null
+     "careers_url": "https://careers.tatapower.com/"
     },
     {
      "name": "Suzlon Energy",
@@ -1216,7 +1216,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SUZLON",
-     "careers_url": null
+     "careers_url": "https://www.suzlon.com/careers/"
     },
     {
      "name": "Inox Wind",
@@ -1225,7 +1225,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: INOXWIND",
-     "careers_url": null
+     "careers_url": "https://inoxwind.com/Career"
     },
     {
      "name": "Inox Green Energy Services",
@@ -1243,7 +1243,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: WAAREEENER",
-     "careers_url": null
+     "careers_url": "https://www.waaree.com/careers/"
     },
     {
      "name": "Waaree Renewable Technologies",
@@ -1252,7 +1252,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: WAAREERTL",
-     "careers_url": null
+     "careers_url": "https://waareertl.com/careers"
     },
     {
      "name": "Premier Energies",
@@ -1261,7 +1261,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PREMIERENE",
-     "careers_url": null
+     "careers_url": "https://premierenergiescareers.peoplestrong.com/"
     },
     {
      "name": "JSW Energy",
@@ -1270,7 +1270,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: JSWENERGY",
-     "careers_url": null
+     "careers_url": "https://www.jswenergy.in/careers"
     },
     {
      "name": "Torrent Power",
@@ -1279,7 +1279,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TORNTPOWER",
-     "careers_url": null
+     "careers_url": "http://careers.torrentpower.com/"
     },
     {
      "name": "ACME Solar Holdings",
@@ -1288,7 +1288,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ACMESOLAR",
-     "careers_url": null
+     "careers_url": "https://www.acmesolar.in/career"
     },
     {
      "name": "Sterling and Wilson Renewable Energy",
@@ -1297,7 +1297,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SWSOLAR",
-     "careers_url": null
+     "careers_url": "https://www.sterlingandwilsonre.com/careers"
     },
     {
      "name": "KPI Green Energy",
@@ -1315,7 +1315,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BORORENEW",
-     "careers_url": null
+     "careers_url": "https://borosilrenewables.com/careers"
     },
     {
      "name": "Websol Energy System",
@@ -1342,7 +1342,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: VIKRAMSOLR",
-     "careers_url": null
+     "careers_url": "https://iabqiz.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
     },
     {
      "name": "Emmvee Photovoltaic Power",
@@ -1360,7 +1360,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SAATVIKGL",
-     "careers_url": null
+     "careers_url": "https://www.saatvikgroup.com/careers"
     },
     {
      "name": "Clean Max Enviro Energy Solutions",
@@ -1369,7 +1369,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CLEANMAX",
-     "careers_url": null
+     "careers_url": "https://cleanmax.keka.com/careers/"
     },
     {
      "name": "Shakti Pumps (India)",
@@ -1378,7 +1378,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SHAKTIPUMP",
-     "careers_url": null
+     "careers_url": "https://shaktipumps.com/careers/current-openings.php"
     },
     {
      "name": "Insolation Energy",
@@ -1387,7 +1387,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: INA",
-     "careers_url": null
+     "careers_url": "https://insolationenergy.in/careers"
     },
     {
      "name": "Oriana Power",
@@ -1396,7 +1396,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE SME: ORIANA",
-     "careers_url": null
+     "careers_url": "https://orianapower.com/career/"
     },
     {
      "name": "Avaada Energy",
@@ -1405,7 +1405,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.avaada.com/careers/"
     },
     {
      "name": "Greenko",
@@ -1414,7 +1414,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://greenkogroup.darwinbox.in/ms/candidatev2/main/careers/allJobs"
     },
     {
      "name": "Hero Future Energies",
@@ -1423,7 +1423,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.herofutureenergies.com/career"
     }
    ]
   },
@@ -1457,7 +1457,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TEXRAIL",
-     "careers_url": null
+     "careers_url": "https://www.texmaco.in/career/"
     },
     {
      "name": "Kernex Microsystems (Kavach)",
@@ -1466,7 +1466,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: KERNEX",
-     "careers_url": null
+     "careers_url": "https://www.kernex.in/careers/"
     },
     {
      "name": "Ramkrishna Forgings (rail wheels)",
@@ -1475,7 +1475,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: RKFORGE",
-     "careers_url": null
+     "careers_url": "https://ramkrishnaforgings.com/career-opportunity/"
     },
     {
      "name": "Quadrant Future Tek (Kavach)",
@@ -1493,7 +1493,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AFCONS",
-     "careers_url": null
+     "careers_url": "https://careers.afcons.com/"
     },
     {
      "name": "J. Kumar Infraprojects",
@@ -1502,7 +1502,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: JKIL",
-     "careers_url": null
+     "careers_url": "https://www.jkumar.com/careers"
     },
     {
      "name": "KEC International",
@@ -1511,7 +1511,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: KEC",
-     "careers_url": null
+     "careers_url": "https://career8.successfactors.com/career?company=C0014469929P&site=VjItRngrdzZQcGtQK3dQbjdXbHJXd29HUT09"
     },
     {
      "name": "Kalpataru Projects International",
@@ -1520,7 +1520,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: KPIL",
-     "careers_url": null
+     "careers_url": "https://www.kalpataruprojects.com/career"
     },
     {
      "name": "H.G. Infra Engineering",
@@ -1529,7 +1529,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HGINFRA",
-     "careers_url": null
+     "careers_url": "https://www.hginfra.com/career"
     },
     {
      "name": "GPT Infraprojects",
@@ -1538,7 +1538,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GPTINFRA",
-     "careers_url": null
+     "careers_url": "https://www.gptinfra.in/career"
     },
     {
      "name": "Dilip Buildcon",
@@ -1547,7 +1547,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DBL",
-     "careers_url": null
+     "careers_url": "https://careers.dilipbuildcon.com/"
     },
     {
      "name": "Patel Engineering",
@@ -1565,7 +1565,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ORIRAIL",
-     "careers_url": null
+     "careers_url": "https://www.orientalrail.com/careers.php"
     },
     {
      "name": "Siemens Ltd (Mobility)",
@@ -1574,7 +1574,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SIEMENS",
-     "careers_url": null
+     "careers_url": "https://www.siemens.com/en-gb/company/jobs/"
     },
     {
      "name": "NCC",
@@ -1592,7 +1592,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HIRECT",
-     "careers_url": null
+     "careers_url": "https://hirect.com/job-openings/"
     },
     {
      "name": "Concord Control Systems",
@@ -1601,7 +1601,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "BSE: 543619",
-     "careers_url": null,
+     "careers_url": "https://www.concordgroup.in/careers",
      "note": "BSE SME platform"
     },
     {
@@ -1611,7 +1611,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Euronext: ALO)",
-     "careers_url": null
+     "careers_url": "https://www.alstom.com/careers"
     },
     {
      "name": "Hitachi Rail India",
@@ -1620,7 +1620,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Tokyo: 6501)",
-     "careers_url": null
+     "careers_url": "https://www.hitachirail.com/careers/"
     },
     {
      "name": "Wabtec India",
@@ -1629,7 +1629,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: WAB)",
-     "careers_url": null
+     "careers_url": "https://careers.wabtec.com/"
     },
     {
      "name": "Knorr-Bremse India",
@@ -1638,7 +1638,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Xetra: KBX)",
-     "careers_url": null
+     "careers_url": "https://careers.knorr-bremse.com/?locale=en_US"
     },
     {
      "name": "Medha Servo Drives",
@@ -1656,7 +1656,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://tataprojects.com/careers"
     }
    ]
   },
@@ -1672,7 +1672,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TMPV",
-     "careers_url": null
+     "careers_url": "https://www.tatamotors.com/careers/openings/"
     },
     {
      "name": "Tata Motors (commercial vehicles, e-buses)",
@@ -1681,7 +1681,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TMCV",
-     "careers_url": null
+     "careers_url": "https://www.tatamotors.com/careers/"
     },
     {
      "name": "Mahindra & Mahindra (Mahindra Electric)",
@@ -1690,7 +1690,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: M&M",
-     "careers_url": null
+     "careers_url": "https://jobs.mahindracareers.com/"
     },
     {
      "name": "Ola Electric Mobility",
@@ -1699,7 +1699,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: OLAELEC",
-     "careers_url": null
+     "careers_url": "https://www.olaelectric.com/careers"
     },
     {
      "name": "Ather Energy",
@@ -1708,7 +1708,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ATHERENERG",
-     "careers_url": null
+     "careers_url": "https://careers.atherenergy.com/"
     },
     {
      "name": "TVS Motor",
@@ -1717,7 +1717,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TVSMOTOR",
-     "careers_url": null
+     "careers_url": "https://www.tvsmotor.com/about-us/careers/overview"
     },
     {
      "name": "Bajaj Auto",
@@ -1726,7 +1726,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BAJAJ-AUTO",
-     "careers_url": null
+     "careers_url": "https://www.bajajauto.com/careers/why-us"
     },
     {
      "name": "Hero MotoCorp (Vida)",
@@ -1735,7 +1735,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HEROMOTOCO",
-     "careers_url": null
+     "careers_url": "https://jobs.heromotocorp.com/viewalljobs"
     },
     {
      "name": "Greaves Cotton (Ampere EVs)",
@@ -1753,7 +1753,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: EXIDEIND",
-     "careers_url": null
+     "careers_url": "https://careers.exideindustries.com/"
     },
     {
      "name": "Amara Raja Energy & Mobility",
@@ -1762,7 +1762,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ARE&M",
-     "careers_url": null
+     "careers_url": "https://amararaja.com/careers/"
     },
     {
      "name": "Olectra Greentech",
@@ -1771,7 +1771,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: OLECTRA",
-     "careers_url": null
+     "careers_url": "https://www.olectra.com/career"
     },
     {
      "name": "JBM Auto (JBM Electric)",
@@ -1798,7 +1798,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: UNOMINDA",
-     "careers_url": null
+     "careers_url": "https://www.unominda.com/career"
     },
     {
      "name": "KPIT Technologies",
@@ -1807,7 +1807,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: KPITTECH",
-     "careers_url": null
+     "careers_url": "https://www.kpit.com/careers-overview/"
     },
     {
      "name": "Servotech Renewable Power (EV chargers)",
@@ -1825,7 +1825,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HYUNDAI",
-     "careers_url": null
+     "careers_url": "https://www.hyundai.com/in/en/hyundai-story/career/overview"
     },
     {
      "name": "Maruti Suzuki India",
@@ -1834,7 +1834,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: MARUTI",
-     "careers_url": null
+     "careers_url": "https://www.marutisuzuki.com/corporate/careers"
     },
     {
      "name": "Log9 Materials",
@@ -1852,7 +1852,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://lohum.com/careers"
     },
     {
      "name": "Euler Motors",
@@ -1870,7 +1870,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.exponent.energy/careers"
     },
     {
      "name": "SUN Mobility",
@@ -1879,7 +1879,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.sunmobility.com/career/"
     },
     {
      "name": "Statiq",
@@ -1906,7 +1906,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.batterysmart.in/careers"
     }
    ]
   },
@@ -1922,7 +1922,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BIOCON",
-     "careers_url": null
+     "careers_url": "https://careers.biocon.com/"
     },
     {
      "name": "Syngene International",
@@ -1931,7 +1931,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SYNGENE",
-     "careers_url": null
+     "careers_url": "https://www.syngeneintl.com/careers/"
     },
     {
      "name": "Dr. Reddy's Laboratories",
@@ -1940,7 +1940,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DRREDDY",
-     "careers_url": null
+     "careers_url": "https://careers.drreddys.com/"
     },
     {
      "name": "Sun Pharmaceutical Industries",
@@ -1949,7 +1949,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SUNPHARMA",
-     "careers_url": null
+     "careers_url": "https://sunpharma.com/careers/"
     },
     {
      "name": "Cipla",
@@ -1958,7 +1958,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CIPLA",
-     "careers_url": null
+     "careers_url": "https://www.cipla.com/careers"
     },
     {
      "name": "Lupin",
@@ -1967,7 +1967,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: LUPIN",
-     "careers_url": null
+     "careers_url": "https://careers.lupin.com/"
     },
     {
      "name": "Zydus Lifesciences",
@@ -1985,7 +1985,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AUROPHARMA",
-     "careers_url": null
+     "careers_url": "https://www.aurobindo.com/careers"
     },
     {
      "name": "Glenmark Pharmaceuticals",
@@ -1994,7 +1994,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GLENMARK",
-     "careers_url": null
+     "careers_url": "https://career.glenmarkpharma.com/"
     },
     {
      "name": "Divi's Laboratories",
@@ -2003,7 +2003,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DIVISLAB",
-     "careers_url": null
+     "careers_url": "https://www.divislabs.com/api-manufacturing-company/employees/#tab-careers"
     },
     {
      "name": "Laurus Labs",
@@ -2012,7 +2012,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: LAURUSLABS",
-     "careers_url": null
+     "careers_url": "https://www.lauruslabs.com/careers.html"
     },
     {
      "name": "Piramal Pharma",
@@ -2021,7 +2021,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PPLPHARMA",
-     "careers_url": null
+     "careers_url": "https://www.piramalpharma.com/careers"
     },
     {
      "name": "Strides Pharma Science",
@@ -2030,7 +2030,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: STAR",
-     "careers_url": null
+     "careers_url": "https://www.strides.com/careers"
     },
     {
      "name": "Mankind Pharma",
@@ -2039,7 +2039,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: MANKIND",
-     "careers_url": null
+     "careers_url": "https://www.mankindpharma.com/career/"
     },
     {
      "name": "Torrent Pharmaceuticals",
@@ -2048,7 +2048,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TORNTPHARM",
-     "careers_url": null
+     "careers_url": "https://www.torrentpharma.com/careers/join-us/"
     },
     {
      "name": "Alkem Laboratories",
@@ -2057,7 +2057,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ALKEM",
-     "careers_url": null
+     "careers_url": "https://www.alkemlabs.com/career"
     },
     {
      "name": "Gland Pharma",
@@ -2075,7 +2075,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SAILIFE",
-     "careers_url": null
+     "careers_url": "https://sailife.com/careers/"
     },
     {
      "name": "Neuland Laboratories",
@@ -2084,7 +2084,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: NEULANDLAB",
-     "careers_url": null
+     "careers_url": "https://www.neulandlabs.com/en/careers/people"
     },
     {
      "name": "Concord Biotech",
@@ -2093,7 +2093,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CONCORDBIO",
-     "careers_url": null
+     "careers_url": "https://concordbiotech.com/career"
     },
     {
      "name": "Emcure Pharmaceuticals",
@@ -2111,7 +2111,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: IPCALAB",
-     "careers_url": null
+     "careers_url": "https://ipca.com/careers-culture/"
     },
     {
      "name": "Natco Pharma",
@@ -2120,7 +2120,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: NATCOPHARM",
-     "careers_url": null
+     "careers_url": "https://www.natcopharma.co.in/about-us/careers"
     },
     {
      "name": "Granules India",
@@ -2129,7 +2129,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GRANULES",
-     "careers_url": null
+     "careers_url": "https://www.granulesindia.com/careers"
     },
     {
      "name": "Agappe Diagnostics",
@@ -2138,7 +2138,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.agappe.com/careers"
     },
     {
      "name": "Bharat Biotech",
@@ -2163,7 +2163,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: DELHIVERY",
-     "careers_url": null
+     "careers_url": "https://www.delhivery.com/careers"
     },
     {
      "name": "Blue Dart Express",
@@ -2172,7 +2172,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BLUEDART",
-     "careers_url": null
+     "careers_url": "https://careers.dhl.com/global/en/blue-dart-jobs"
     },
     {
      "name": "Allcargo Logistics",
@@ -2181,7 +2181,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ALLCARGO",
-     "careers_url": null
+     "careers_url": "https://www.allcargologistics.com/about-us/careers"
     },
     {
      "name": "Allcargo Terminals",
@@ -2190,7 +2190,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ATL",
-     "careers_url": null
+     "careers_url": "https://www.allcargoterminals.com/career/"
     },
     {
      "name": "Transport Corporation of India",
@@ -2199,7 +2199,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TCI",
-     "careers_url": null
+     "careers_url": "https://tcil.com/careers/"
     },
     {
      "name": "TCI Express",
@@ -2208,7 +2208,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TCIEXP",
-     "careers_url": null
+     "careers_url": "https://www.tciexpress.in/career"
     },
     {
      "name": "Mahindra Logistics",
@@ -2217,7 +2217,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: MAHLOG",
-     "careers_url": null
+     "careers_url": "https://mahindralogistics.com/work-with-us/"
     },
     {
      "name": "TVS Supply Chain Solutions",
@@ -2226,7 +2226,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: TVSSCS",
-     "careers_url": null
+     "careers_url": "https://www.tvsscs.com/careers"
     },
     {
      "name": "VRL Logistics",
@@ -2235,7 +2235,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: VRLLOG",
-     "careers_url": null
+     "careers_url": "https://www.vrlgroup.in/Careers"
     },
     {
      "name": "Snowman Logistics",
@@ -2244,7 +2244,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SNOWMAN",
-     "careers_url": null
+     "careers_url": "https://www.snowman.in/careers"
     },
     {
      "name": "Gateway Distriparks",
@@ -2253,7 +2253,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GATEWAY",
-     "careers_url": null
+     "careers_url": "https://www.gatewaydistriparks.com/career"
     },
     {
      "name": "Western Carriers (India)",
@@ -2289,7 +2289,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: RITCO",
-     "careers_url": null
+     "careers_url": "https://www.ritcologistics.com/career"
     },
     {
      "name": "Shadowfax Technologies",
@@ -2298,7 +2298,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SHADOWFAX",
-     "careers_url": null
+     "careers_url": "https://www.shadowfax.in/careers"
     },
     {
      "name": "Navkar Corporation",
@@ -2307,7 +2307,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: NAVKARCORP",
-     "careers_url": null
+     "careers_url": "https://www.navkarcorp.com/careers"
     },
     {
      "name": "DHL (India)",
@@ -2316,7 +2316,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Xetra: DHL)",
-     "careers_url": null
+     "careers_url": "https://careers.dhl.com/global/en"
     },
     {
      "name": "A.P. Moller-Maersk (India)",
@@ -2325,7 +2325,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Copenhagen: MAERSK B)",
-     "careers_url": null
+     "careers_url": "https://www.maersk.com/careers"
     },
     {
      "name": "FedEx (India)",
@@ -2334,7 +2334,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: FDX)",
-     "careers_url": null
+     "careers_url": "https://careers.fedex.com/"
     },
     {
      "name": "Kuehne+Nagel India",
@@ -2343,7 +2343,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (SIX: KNIN)",
-     "careers_url": null
+     "careers_url": "https://jobs.kuehne-nagel.com/global/en"
     },
     {
      "name": "Amazon India Operations",
@@ -2352,7 +2352,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: AMZN)",
-     "careers_url": null
+     "careers_url": "https://www.amazon.jobs/en/"
     },
     {
      "name": "DSV India",
@@ -2361,7 +2361,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Copenhagen: DSV)",
-     "careers_url": null
+     "careers_url": "https://www.dsv.com/en/careers/job-openings"
     },
     {
      "name": "Flipkart (supply chain)",
@@ -2370,7 +2370,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://flipkart.turbohire.co/careerpage/4d757ba0-3d57-448a-b82c-238ed87ac90f"
     },
     {
      "name": "Safexpress",
@@ -2379,7 +2379,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.safexpress.com/careers"
     },
     {
      "name": "Porter",
@@ -2388,7 +2388,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://porter.in/careers"
     }
    ]
   },
@@ -2404,7 +2404,7 @@
      "kerala": true,
      "type": "foreign",
      "listing": "Parent listed abroad (Xetra: ALV)",
-     "careers_url": null
+     "careers_url": "https://careers.allianz.com/global/en"
     },
     {
      "name": "Nissan Digital India",
@@ -2413,7 +2413,7 @@
      "kerala": true,
      "type": "foreign",
      "listing": "Parent listed abroad (Tokyo: 7201)",
-     "careers_url": null
+     "careers_url": "https://www.nissanmotor.jobs/"
     },
     {
      "name": "H&R Block India",
@@ -2422,7 +2422,7 @@
      "kerala": true,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: HRB)",
-     "careers_url": null
+     "careers_url": "https://careers.hrblock.com/careers-home"
     },
     {
      "name": "Equifax India",
@@ -2431,7 +2431,7 @@
      "kerala": true,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: EFX)",
-     "careers_url": null
+     "careers_url": "https://www.equifax.com/about-equifax/culture-careers/"
     },
     {
      "name": "Walmart Global Tech India",
@@ -2440,7 +2440,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: WMT)",
-     "careers_url": null
+     "careers_url": "https://tech.walmart.com/content/walmart-global-tech/en_us/careers.html"
     },
     {
      "name": "Target in India",
@@ -2449,7 +2449,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: TGT)",
-     "careers_url": null
+     "careers_url": "https://corporate.target.com/careers/job-search"
     },
     {
      "name": "Lowe's India",
@@ -2458,7 +2458,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: LOW)",
-     "careers_url": null
+     "careers_url": "https://corporate.lowes.com/careers"
     },
     {
      "name": "JPMorgan Chase India",
@@ -2467,7 +2467,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: JPM)",
-     "careers_url": null
+     "careers_url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/jobs"
     },
     {
      "name": "Goldman Sachs India",
@@ -2476,7 +2476,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: GS)",
-     "careers_url": null
+     "careers_url": "https://www.goldmansachs.com/careers"
     },
     {
      "name": "Morgan Stanley India",
@@ -2485,7 +2485,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: MS)",
-     "careers_url": null
+     "careers_url": "https://www.morganstanley.com/careers/career-opportunities-search"
     },
     {
      "name": "Wells Fargo India",
@@ -2494,7 +2494,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: WFC)",
-     "careers_url": null
+     "careers_url": "https://www.wellsfargojobs.com/"
     },
     {
      "name": "Deutsche Bank India",
@@ -2503,7 +2503,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Xetra: DBK)",
-     "careers_url": null
+     "careers_url": "https://careers.db.com/"
     },
     {
      "name": "Shell India",
@@ -2512,7 +2512,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (LSE: SHEL)",
-     "careers_url": null
+     "careers_url": "https://www.shell.in/about-us/careers.html"
     },
     {
      "name": "Mercedes-Benz R&D India",
@@ -2521,7 +2521,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Xetra: MBG)",
-     "careers_url": null
+     "careers_url": "https://group.mercedes-benz.com/careers/"
     },
     {
      "name": "Continental India",
@@ -2530,7 +2530,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Xetra: CON)",
-     "careers_url": null
+     "careers_url": "https://www.continental.com/en/career/"
     },
     {
      "name": "Siemens Healthineers India",
@@ -2539,7 +2539,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Xetra: SHL)",
-     "careers_url": null
+     "careers_url": "https://www.siemens-healthineers.com/careers"
     },
     {
      "name": "Philips Innovation Campus",
@@ -2548,7 +2548,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Euronext: PHIA)",
-     "careers_url": null
+     "careers_url": "https://www.careers.philips.com/"
     },
     {
      "name": "GE HealthCare India",
@@ -2557,7 +2557,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: GEHC)",
-     "careers_url": null
+     "careers_url": "https://careers.gehealthcare.com/global/en"
     },
     {
      "name": "Caterpillar India",
@@ -2566,7 +2566,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: CAT)",
-     "careers_url": null
+     "careers_url": "https://careers.caterpillar.com/en/"
     },
     {
      "name": "John Deere India",
@@ -2575,7 +2575,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: DE)",
-     "careers_url": null
+     "careers_url": "https://www.deere.co.in/en-in/our-company/careers"
     },
     {
      "name": "Experian India",
@@ -2584,7 +2584,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (LSE: EXPN)",
-     "careers_url": null
+     "careers_url": "https://www.experian.in/careers"
     },
     {
      "name": "Tesco Business Solutions",
@@ -2593,7 +2593,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (LSE: TSCO)",
-     "careers_url": null
+     "careers_url": "https://www.tescoplc.com/careers"
     },
     {
      "name": "Oracle India",
@@ -2602,7 +2602,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: ORCL)",
-     "careers_url": null
+     "careers_url": "https://www.oracle.com/careers/"
     },
     {
      "name": "EY Global Delivery Services",
@@ -2611,7 +2611,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed) — Partnership (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.ey.com/en_us/careers/job-search"
     },
     {
      "name": "Guidehouse India",
@@ -2620,7 +2620,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://guidehouse.com/careers"
     }
    ]
   },
@@ -2636,7 +2636,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ABB",
-     "careers_url": null
+     "careers_url": "https://careers.abb/us/en"
     },
     {
      "name": "Siemens Ltd (Digital Industries)",
@@ -2645,7 +2645,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SIEMENS",
-     "careers_url": null
+     "careers_url": "https://www.siemens.com/en-gb/company/jobs/"
     },
     {
      "name": "Honeywell Automation India",
@@ -2654,7 +2654,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: HONAUT",
-     "careers_url": null
+     "careers_url": "https://www.honeywell.com/us/en/careers"
     },
     {
      "name": "Schneider Electric Infrastructure",
@@ -2663,7 +2663,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SCHNEIDER",
-     "careers_url": null
+     "careers_url": "https://www.se.com/ww/en/about-us/careers/overview/"
     },
     {
      "name": "Bosch Ltd",
@@ -2672,7 +2672,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BOSCHLTD",
-     "careers_url": null
+     "careers_url": "https://www.bosch.in/careers/job-offers/"
     },
     {
      "name": "Jyoti CNC Automation",
@@ -2681,7 +2681,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: JYOTICNC",
-     "careers_url": null
+     "careers_url": "https://jyoti.co.in/career/"
     },
     {
      "name": "LMW (Lakshmi Machine Works)",
@@ -2690,7 +2690,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: LMW",
-     "careers_url": null
+     "careers_url": "https://lmwanubhav.darwinbox.in/ms/candidate/careers"
     },
     {
      "name": "Elecon Engineering",
@@ -2699,7 +2699,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ELECON",
-     "careers_url": null
+     "careers_url": "https://www.elecon.com/careers"
     },
     {
      "name": "ESAB India",
@@ -2708,7 +2708,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ESABINDIA",
-     "careers_url": null
+     "careers_url": "https://esabcorporation.com/careers/"
     },
     {
      "name": "Ador Welding",
@@ -2717,7 +2717,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ADOR",
-     "careers_url": null
+     "careers_url": "https://adorwelding.com/careers/"
     },
     {
      "name": "L&T Technology Services",
@@ -2726,7 +2726,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: LTTS",
-     "careers_url": null
+     "careers_url": "https://www.ltts.com/careers"
     },
     {
      "name": "Rishabh Instruments",
@@ -2735,7 +2735,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: RISHABH",
-     "careers_url": null
+     "careers_url": "https://rishabh.co.in/careers"
     },
     {
      "name": "Rockwell Automation India",
@@ -2753,7 +2753,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (NYSE: EMR)",
-     "careers_url": null
+     "careers_url": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/jobs"
     },
     {
      "name": "FANUC India",
@@ -2762,7 +2762,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Tokyo: 6954)",
-     "careers_url": null
+     "careers_url": "https://www.fanucindia.com/careers"
     },
     {
      "name": "Yaskawa India",
@@ -2780,7 +2780,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Tokyo: 6503)",
-     "careers_url": null
+     "careers_url": "https://www.mitsubishielectric.in/careers"
     },
     {
      "name": "KUKA India",
@@ -2789,7 +2789,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Midea group (Shenzhen: 000333))",
-     "careers_url": null
+     "careers_url": "https://www.kuka.com/en-us/company/careers"
     },
     {
      "name": "Addverb Technologies",
@@ -2798,7 +2798,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://careers.addverb.com/"
     },
     {
      "name": "Genrobotic Innovations",
@@ -2807,7 +2807,7 @@
      "kerala": true,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.genrobotics.com/careers"
     },
     {
      "name": "Asimov Robotics",
@@ -2816,7 +2816,7 @@
      "kerala": true,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.asimovrobotics.com/careers"
     },
     {
      "name": "Sastra Robotics",
@@ -2825,7 +2825,7 @@
      "kerala": true,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://sgbi.us/career/"
     },
     {
      "name": "GreyOrange",
@@ -2834,7 +2834,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.greyorange.com/company/careers/"
     },
     {
      "name": "Ati Motors",
@@ -2843,7 +2843,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.atirobotics.ai/company/careers/"
     },
     {
      "name": "CynLr",
@@ -2852,7 +2852,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.cynlr.com/careers"
     }
    ]
   },
@@ -2880,7 +2880,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.axilor.com/jobs/"
     },
     {
      "name": "Venture Catalysts",
@@ -2898,7 +2898,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://careers.antler.co/jobs"
     },
     {
      "name": "Villgro Innovations Foundation",
@@ -2907,7 +2907,7 @@
      "kerala": false,
      "type": "nonprofit",
      "listing": "Non-profit / co-op (not listed)",
-     "careers_url": null
+     "careers_url": "https://villgro.org/careers/"
     },
     {
      "name": "Social Alpha",
@@ -2916,7 +2916,7 @@
      "kerala": false,
      "type": "nonprofit",
      "listing": "Non-profit / co-op (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.socialalpha.org/careers/"
     },
     {
      "name": "Upekkha",
@@ -2925,7 +2925,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://jobs.upekkha.io/"
     },
     {
      "name": "Brigade REAP",
@@ -2934,7 +2934,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null,
+     "careers_url": "https://brigadereap.com/jobs",
      "note": "Brigade Group (NSE: BRIGADE) accelerator"
     },
     {
@@ -2944,7 +2944,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://jobs.pnptc.com/jobs"
     },
     {
      "name": "Huddle",
@@ -2971,7 +2971,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://iangroup.vc/careers/"
     },
     {
      "name": "Mumbai Angels",
@@ -2998,7 +2998,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://ipventures.in/careers/"
     },
     {
      "name": "Blume Ventures",
@@ -3007,7 +3007,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://blume.vc/work-with-us"
     },
     {
      "name": "Accel India",
@@ -3016,7 +3016,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://jobs.accel.com/"
     },
     {
      "name": "Elevation Capital",
@@ -3034,7 +3034,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://careers.peakxv.com/jobs"
     },
     {
      "name": "Nexus Venture Partners",
@@ -3052,7 +3052,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://chiratae.com/careers/"
     },
     {
      "name": "Kalaari Capital",
@@ -3070,7 +3070,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://jobs.3one4capital.com/"
     },
     {
      "name": "Speciale Invest",
@@ -3088,7 +3088,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: NAUKRI",
-     "careers_url": null,
+     "careers_url": "https://careers.infoedge.com/infoedge/",
      "note": "Venture arm of Info Edge (Naukri)"
     }
    ]
@@ -3107,7 +3107,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: ESAFSFB",
-     "careers_url": null
+     "careers_url": "https://www.esaf.bank.in/careers/"
     },
     {
      "name": "Uralungal Labour Contract Co-operative Society (ULCCS)",
@@ -3126,7 +3126,7 @@
      "kerala": true,
      "type": "nonprofit",
      "listing": "Non-profit / co-op (not listed)",
-     "careers_url": null
+     "careers_url": "https://palliumindia.org/category/career"
     },
     {
      "name": "SELCO India",
@@ -3135,7 +3135,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://selco-india.com/careers/"
     },
     {
      "name": "Aravind Eye Care System",
@@ -3144,7 +3144,7 @@
      "kerala": false,
      "type": "nonprofit",
      "listing": "Non-profit / co-op (not listed)",
-     "careers_url": null
+     "careers_url": "https://aravind.org/careers/"
     },
     {
      "name": "Jaipur Rugs",
@@ -3153,7 +3153,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://careers.jaipurrugs.com/"
     },
     {
      "name": "Goonj",
@@ -3162,7 +3162,7 @@
      "kerala": false,
      "type": "nonprofit",
      "listing": "Non-profit / co-op (not listed)",
-     "careers_url": null
+     "careers_url": "https://goonj.org/career/"
     },
     {
      "name": "Rang De",
@@ -3180,7 +3180,7 @@
      "kerala": false,
      "type": "nonprofit",
      "listing": "Non-profit / co-op (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.industree.org.in/careers"
     },
     {
      "name": "Milaap",
@@ -3189,7 +3189,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://pages.milaap.org/careers-page/"
     },
     {
      "name": "Haqdarshak",
@@ -3216,7 +3216,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CREDITACC",
-     "careers_url": null
+     "careers_url": "https://www.creditaccessgrameen.in/join-us/careers-cagl/"
     }
    ]
   },
@@ -3234,7 +3234,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://toonzmediagroup.com/careers/"
     },
     {
      "name": "Webandcrafts",
@@ -3243,7 +3243,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://webandcrafts.com/careers"
     },
     {
      "name": "Nazara Technologies",
@@ -3279,7 +3279,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PFOCUS",
-     "careers_url": null
+     "careers_url": "https://www.dneg.com/join-us"
     },
     {
      "name": "Basilic Fly Studio",
@@ -3288,7 +3288,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE SME: BASILIC",
-     "careers_url": null
+     "careers_url": "https://basilicflystudio.com/careers/"
     },
     {
      "name": "Digikore Studios",
@@ -3297,7 +3297,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE SME: DIGIKORE",
-     "careers_url": null
+     "careers_url": "https://digikorevfx.com/careers/"
     },
     {
      "name": "Affle 3i",
@@ -3315,7 +3315,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ZEEL",
-     "careers_url": null
+     "careers_url": "https://www.zee.com/careers/"
     },
     {
      "name": "Balaji Telefilms",
@@ -3324,7 +3324,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BALAJITELE",
-     "careers_url": null
+     "careers_url": "https://www.balajitelefilms.com/career-opportunity.php"
     },
     {
      "name": "Shemaroo Entertainment",
@@ -3369,7 +3369,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.xylem.live/careers"
     },
     {
      "name": "Brototype",
@@ -3378,7 +3378,7 @@
      "kerala": true,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.brototype.com/careers/"
     },
     {
      "name": "PhysicsWallah",
@@ -3387,7 +3387,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PWL",
-     "careers_url": null
+     "careers_url": "https://pwhr.darwinbox.in/ms/candidatev2/a62d7a6e288992/careers/home"
     },
     {
      "name": "NIIT Learning Systems",
@@ -3396,7 +3396,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: NIITMTS",
-     "careers_url": null
+     "careers_url": "https://www.niit.com/en/learning-outsourcing/careers/working-at-niit/"
     },
     {
      "name": "Aptech",
@@ -3405,7 +3405,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: APTECHT",
-     "careers_url": null
+     "careers_url": "https://www.aptech-worldwide.com/careers-with-aptech/"
     },
     {
      "name": "Veranda Learning Solutions",
@@ -3414,7 +3414,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: VERANDA",
-     "careers_url": null
+     "careers_url": "https://www.verandalearning.com/web/index.php/careers"
     },
     {
      "name": "CL Educate",
@@ -3423,7 +3423,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CLEDUCATE",
-     "careers_url": null
+     "careers_url": "https://www.cleducate.com/careers.html"
     },
     {
      "name": "MPS",
@@ -3441,7 +3441,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.upgrad.com/careers/"
     },
     {
      "name": "Simplilearn",
@@ -3450,7 +3450,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.simplilearn.com/careers"
     },
     {
      "name": "Great Learning",
@@ -3459,7 +3459,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.mygreatlearning.com/careers"
     }
    ]
   },
@@ -3486,7 +3486,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: AWHCL",
-     "careers_url": null
+     "careers_url": "https://www.antony-waste.com/people-and-culture/career/"
     },
     {
      "name": "Gravita India",
@@ -3495,7 +3495,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: GRAVITA",
-     "careers_url": null
+     "careers_url": "https://www.gravitaindia.com/careers"
     },
     {
      "name": "Ion Exchange (India)",
@@ -3513,7 +3513,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: WABAG",
-     "careers_url": null
+     "careers_url": "https://www.wabag.com/careers/"
     },
     {
      "name": "Thermax",
@@ -3522,7 +3522,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: THERMAX",
-     "careers_url": null
+     "careers_url": "https://www.thermaxglobal.com/people/careers"
     },
     {
      "name": "Enviro Infra Engineers",
@@ -3531,7 +3531,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: EIEL",
-     "careers_url": null
+     "careers_url": "https://www.eiel.in/career"
     },
     {
      "name": "Concord Enviro Systems",
@@ -3540,7 +3540,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CEWATER",
-     "careers_url": null
+     "careers_url": "https://www.concordenviro.in/careers.php"
     },
     {
      "name": "Recykal",
@@ -3549,7 +3549,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.recykal.com/work-with-us"
     },
     {
      "name": "Attero Recycling",
@@ -3558,7 +3558,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.attero.in/people-and-culture"
     },
     {
      "name": "Saahas Zero Waste",
@@ -3567,7 +3567,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://saahas.zohorecruit.com/recruit/Portal.na?digest=j@GbK5pmYRXio5XkM29UDHGAUnkE7bVo.a85bxdBEmQ-&iframe=false&mode=home&embedsource=CareerSite"
     },
     {
      "name": "Banyan Nation",
@@ -3576,7 +3576,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.banyannation.com/careers/"
     }
    ]
   },
@@ -3594,7 +3594,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: VGUARD",
-     "careers_url": null,
+     "careers_url": "https://www.vguard.in/careers/message-from-the-hr-desk",
      "note": "Chittilappilly family"
     },
     {
@@ -3604,7 +3604,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: MUTHOOTFIN",
-     "careers_url": null,
+     "careers_url": "https://www.muthootfinance.com/careers",
      "note": "Muthoot family"
     },
     {
@@ -3614,7 +3614,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: MANAPPURAM",
-     "careers_url": null
+     "careers_url": "https://www.manappuram.com/careers"
     },
     {
      "name": "Kalyan Jewellers",
@@ -3623,7 +3623,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: KALYANKJIL",
-     "careers_url": null
+     "careers_url": "https://careers.kalyanjewellers.company/explore"
     },
     {
      "name": "Kitex Garments",
@@ -3632,16 +3632,16 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: KITEX",
-     "careers_url": null
+     "careers_url": "http://job.kitexgarments.com/Vacancies.aspx"
     },
     {
      "name": "Popular Vehicles & Services",
-     "url": "https://www.popularvehicles.com",
+     "url": "https://www.popularvehicles.in",
      "base": "Kochi",
      "kerala": true,
      "type": "listed",
      "listing": "NSE: PVSL",
-     "careers_url": null
+     "careers_url": "https://www.popularvehicles.in/careers"
     },
     {
      "name": "Jyothy Labs",
@@ -3650,7 +3650,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: JYOTHYLAB",
-     "careers_url": null
+     "careers_url": "https://jyothylabs-careers.peoplestrong.com"
     },
     {
      "name": "MRF",
@@ -3659,7 +3659,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: MRF",
-     "careers_url": null,
+     "careers_url": "https://mrfconnect.mrfindia.net",
      "note": "Mammen family"
     },
     {
@@ -3669,7 +3669,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: APOLLOTYRE",
-     "careers_url": null,
+     "careers_url": "https://corporate.apollotyres.com/careers/",
      "note": "Kanwar family"
     },
     {
@@ -3679,7 +3679,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SOBHA",
-     "careers_url": null
+     "careers_url": "https://www.sobha.com/careers/"
     },
     {
      "name": "Synthite Industries",
@@ -3688,7 +3688,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.synthite.com/careers/"
     },
     {
      "name": "Malabar Gold & Diamonds",
@@ -3697,7 +3697,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.malabargroup.com/careers/"
     },
     {
      "name": "Joyalukkas",
@@ -3706,7 +3706,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.joyalukkas.in/careers"
     }
    ]
   },
@@ -3724,7 +3724,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: WONDERLA",
-     "careers_url": null
+     "careers_url": "https://www.wonderla.com/careers"
     },
     {
      "name": "Thomas Cook (India)",
@@ -3733,7 +3733,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: THOMASCOOK",
-     "careers_url": null
+     "careers_url": "https://www.thomascook.in/mycareer/career"
     },
     {
      "name": "Easy Trip Planners (EaseMyTrip)",
@@ -3742,7 +3742,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: EASEMYTRIP",
-     "careers_url": null
+     "careers_url": "https://www.easemytrip.com/career.html"
     },
     {
      "name": "Yatra Online",
@@ -3760,7 +3760,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: IXIGO",
-     "careers_url": null
+     "careers_url": "https://careers.ixigo.com/"
     },
     {
      "name": "MakeMyTrip",
@@ -3769,7 +3769,7 @@
      "kerala": false,
      "type": "foreign",
      "listing": "Parent listed abroad (Nasdaq: MMYT)",
-     "careers_url": null
+     "careers_url": "https://careers.makemytrip.com/"
     },
     {
      "name": "Imagicaaworld Entertainment",
@@ -3778,7 +3778,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: IMAGICAA",
-     "careers_url": null
+     "careers_url": "https://www.imagicaaworld.com/careers/"
     },
     {
      "name": "Intersight Tours & Travels",
@@ -3805,7 +3805,7 @@
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.veenaworld.com/careers"
     },
     {
      "name": "Pickyourtrail",
@@ -3814,7 +3814,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://pickyourtrail.com/careers"
     },
     {
      "name": "Thrillophilia",
@@ -3823,7 +3823,7 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.thrillophilia.com/careers"
     }
    ]
   },
@@ -3841,7 +3841,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.cghearth.com/careers"
     },
     {
      "name": "Abad Hotels & Resorts",
@@ -3859,7 +3859,7 @@
      "kerala": true,
      "type": "private",
      "listing": "Private (not listed)",
-     "careers_url": null
+     "careers_url": "https://www.theraviz.com/careers/"
     },
     {
      "name": "Indian Hotels Company (Taj)",
@@ -3868,7 +3868,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: INDHOTEL",
-     "careers_url": null
+     "careers_url": "https://careers.ihcltata.com/"
     },
     {
      "name": "EIH (Oberoi Hotels)",
@@ -3877,7 +3877,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: EIHOTEL",
-     "careers_url": null
+     "careers_url": "https://www.oberoigroup.com/"
     },
     {
      "name": "ITC Hotels",
@@ -3895,7 +3895,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: LEMONTREE",
-     "careers_url": null
+     "careers_url": "https://careers.lemontreehotels.com/"
     },
     {
      "name": "Chalet Hotels",
@@ -3904,7 +3904,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: CHALET",
-     "careers_url": null
+     "careers_url": "https://www.chalethotels.com/careers/"
     },
     {
      "name": "Mahindra Holidays & Resorts (Club Mahindra)",
@@ -3913,7 +3913,7 @@
      "kerala": true,
      "type": "listed",
      "listing": "NSE: MHRIL",
-     "careers_url": null
+     "careers_url": "https://www.clubmahindra.com/careers"
     },
     {
      "name": "Juniper Hotels",
@@ -3949,7 +3949,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: ROHLTD",
-     "careers_url": null
+     "careers_url": "https://careers.rekrutek.ai/royal-orchid-hotels/"
     },
     {
      "name": "Leela Palaces Hotels & Resorts",
@@ -3958,7 +3958,7 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: THELEELA",
-     "careers_url": null
+     "careers_url": "https://www.theleela.com/careers"
     },
     {
      "name": "Apeejay Surrendra Park Hotels",
