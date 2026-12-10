@@ -1,7 +1,7 @@
 {
  "updated": "2026-12-10",
  "min_employers_per_sector": 25,
- "note": "Roster updated 10 Dec 2026: government employers (PSUs, ISRO, DRDO, labs, railways, port authorities) removed and replaced with private and listed firms. Listed firms first; NSE symbols checked against NSE's equity list; websites checked. The daily scan records each employer's careers page as it verifies it.",
+ "note": "Roster updated 10 Dec 2026: nine Cluster D sectors added (10 to 15 firms each); government employers (PSUs, ISRO, DRDO, labs, railways, port authorities) removed and replaced with private and listed firms. Listed firms first; NSE symbols checked against NSE's equity list; websites checked. The daily scan records each employer's careers page as it verifies it.",
  "sectors": [
   {
    "id": "defence",
@@ -2852,6 +2852,1121 @@
      "kerala": false,
      "type": "startup",
      "listing": "Startup (not listed)",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "incubators",
+   "name": "Incubators & accelerators",
+   "blurb": "Private incubators and accelerators: programme, platform and startup-support roles.",
+   "group": "Cluster D",
+   "target": 10,
+   "employers": [
+    {
+     "name": "TiE Kerala",
+     "url": "https://kerala.tie.org",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null,
+     "note": "Chapter of The Indus Entrepreneurs (non-profit)"
+    },
+    {
+     "name": "Axilor Ventures",
+     "url": "https://www.axilor.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Venture Catalysts",
+     "url": "https://www.venturecatalysts.in",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Antler India",
+     "url": "https://india.antler.co",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Villgro Innovations Foundation",
+     "url": "https://villgro.org",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Social Alpha",
+     "url": "https://www.socialalpha.org",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Upekkha",
+     "url": "https://www.upekkha.io",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Brigade REAP",
+     "url": "https://www.brigadereap.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null,
+     "note": "Brigade Group (NSE: BRIGADE) accelerator"
+    },
+    {
+     "name": "Plug and Play India",
+     "url": "https://www.plugandplaytechcenter.com/india/",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Huddle",
+     "url": "https://www.huddle.work",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "vc-angel",
+   "name": "Venture capital & angel networks",
+   "blurb": "Venture funds and angel networks: analyst, platform and investment roles.",
+   "group": "Cluster D",
+   "target": 14,
+   "employers": [
+    {
+     "name": "Indian Angel Network (IAN Group)",
+     "url": "https://iangroup.vc",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Mumbai Angels",
+     "url": "https://www.mumbaiangels.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "LVX (formerly LetsVenture)",
+     "url": "https://lvxventures.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Inflection Point Ventures",
+     "url": "https://www.ipventures.in",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Blume Ventures",
+     "url": "https://blume.vc",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Accel India",
+     "url": "https://www.accel.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Elevation Capital",
+     "url": "https://elevationcapital.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Peak XV Partners",
+     "url": "https://www.peakxv.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Nexus Venture Partners",
+     "url": "https://nexusvp.com",
+     "base": "Mumbai / Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Chiratae Ventures",
+     "url": "https://www.chiratae.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Kalaari Capital",
+     "url": "https://www.kalaari.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "3one4 Capital",
+     "url": "https://3one4capital.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Speciale Invest",
+     "url": "https://www.specialeinvest.com",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Info Edge Ventures (Info Edge India)",
+     "url": "https://www.infoedgeventures.in",
+     "base": "Noida",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: NAUKRI",
+     "careers_url": null,
+     "note": "Venture arm of Info Edge (Naukri)"
+    }
+   ]
+  },
+  {
+   "id": "social-enterprise",
+   "name": "Social enterprises",
+   "blurb": "Businesses, co-operatives and non-profits built around a social mission.",
+   "group": "Cluster D",
+   "target": 13,
+   "employers": [
+    {
+     "name": "ESAF Small Finance Bank",
+     "url": "https://www.esaf.bank.in",
+     "base": "Thrissur",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: ESAFSFB",
+     "careers_url": null
+    },
+    {
+     "name": "Uralungal Labour Contract Co-operative Society (ULCCS)",
+     "url": "https://www.ulccsltd.com",
+     "base": "Vadakara, Kozhikode",
+     "kerala": true,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null,
+     "note": "Workers co-operative"
+    },
+    {
+     "name": "Pallium India",
+     "url": "https://palliumindia.org",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "SELCO India",
+     "url": "https://www.selco-india.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Aravind Eye Care System",
+     "url": "https://aravind.org",
+     "base": "Madurai",
+     "kerala": false,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Jaipur Rugs",
+     "url": "https://www.jaipurrugs.com",
+     "base": "Jaipur",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Goonj",
+     "url": "https://goonj.org",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Rang De",
+     "url": "https://rangde.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Industree Foundation",
+     "url": "https://www.industree.org.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Milaap",
+     "url": "https://milaap.org",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Haqdarshak",
+     "url": "https://haqdarshak.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Barefoot College",
+     "url": "https://www.barefootcollege.org",
+     "base": "Tilonia, Rajasthan",
+     "kerala": false,
+     "type": "nonprofit",
+     "listing": "Non-profit / co-op (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "CreditAccess Grameen",
+     "url": "https://www.creditaccessgrameen.in",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: CREDITACC",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "digital-creative",
+   "name": "Digital & creative enterprises",
+   "blurb": "Gaming, music, film and TV, VFX, animation, audio and digital agencies.",
+   "group": "Cluster D",
+   "target": 13,
+   "employers": [
+    {
+     "name": "Toonz Media Group",
+     "url": "https://toonzmediagroup.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Webandcrafts",
+     "url": "https://www.webandcrafts.com",
+     "base": "Thrissur",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Nazara Technologies",
+     "url": "https://www.nazara.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: NAZARA",
+     "careers_url": null
+    },
+    {
+     "name": "Saregama India",
+     "url": "https://www.saregama.com",
+     "base": "Kolkata / Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: SAREGAMA",
+     "careers_url": null
+    },
+    {
+     "name": "Tips Music",
+     "url": "https://www.tips.in",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: TIPSMUSIC",
+     "careers_url": null
+    },
+    {
+     "name": "Prime Focus",
+     "url": "https://www.primefocus.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: PFOCUS",
+     "careers_url": null
+    },
+    {
+     "name": "Basilic Fly Studio",
+     "url": "https://basilicflystudio.com",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE SME: BASILIC",
+     "careers_url": null
+    },
+    {
+     "name": "Digikore Studios",
+     "url": "https://www.digikorevfx.com",
+     "base": "Pune",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE SME: DIGIKORE",
+     "careers_url": null
+    },
+    {
+     "name": "Affle 3i",
+     "url": "https://www.affle.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: AFFLE",
+     "careers_url": null
+    },
+    {
+     "name": "Zee Entertainment Enterprises",
+     "url": "https://www.zee.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: ZEEL",
+     "careers_url": null
+    },
+    {
+     "name": "Balaji Telefilms",
+     "url": "https://www.balajitelefilms.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: BALAJITELE",
+     "careers_url": null
+    },
+    {
+     "name": "Shemaroo Entertainment",
+     "url": "https://www.shemaroo.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: SHEMAROO",
+     "careers_url": null
+    },
+    {
+     "name": "Pocket FM",
+     "url": "https://www.pocketfm.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "edtech",
+   "name": "EdTech",
+   "blurb": "Online learning, test prep, skilling and education-content companies.",
+   "group": "Cluster D",
+   "target": 12,
+   "employers": [
+    {
+     "name": "Entri",
+     "url": "https://entri.app",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Xylem Learning",
+     "url": "https://www.xylem.live",
+     "base": "Kozhikode",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Brototype",
+     "url": "https://www.brototype.com",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "PhysicsWallah",
+     "url": "https://www.pw.live",
+     "base": "Noida",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: PWL",
+     "careers_url": null
+    },
+    {
+     "name": "NIIT Learning Systems",
+     "url": "https://www.niit.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: NIITMTS",
+     "careers_url": null
+    },
+    {
+     "name": "Aptech",
+     "url": "https://www.aptech-worldwide.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: APTECHT",
+     "careers_url": null
+    },
+    {
+     "name": "Veranda Learning Solutions",
+     "url": "https://www.verandalearning.com",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: VERANDA",
+     "careers_url": null
+    },
+    {
+     "name": "CL Educate",
+     "url": "https://www.cleducate.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: CLEDUCATE",
+     "careers_url": null
+    },
+    {
+     "name": "MPS",
+     "url": "https://www.mpslimited.com",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: MPSLTD",
+     "careers_url": null
+    },
+    {
+     "name": "upGrad",
+     "url": "https://www.upgrad.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Simplilearn",
+     "url": "https://www.simplilearn.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Great Learning",
+     "url": "https://www.mygreatlearning.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "sustainability-esg",
+   "name": "Sustainability & ESG ventures",
+   "blurb": "Waste, recycling, water and clean-technology companies.",
+   "group": "Cluster D",
+   "target": 12,
+   "employers": [
+    {
+     "name": "Green Worms",
+     "url": "https://www.greenworms.org",
+     "base": "Kozhikode",
+     "kerala": true,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Antony Waste Handling Cell",
+     "url": "https://www.antony-waste.com",
+     "base": "Thane",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: AWHCL",
+     "careers_url": null
+    },
+    {
+     "name": "Gravita India",
+     "url": "https://www.gravitaindia.com",
+     "base": "Jaipur",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: GRAVITA",
+     "careers_url": null
+    },
+    {
+     "name": "Ion Exchange (India)",
+     "url": "https://www.ionindia.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: IONEXCHANG",
+     "careers_url": null
+    },
+    {
+     "name": "VA Tech Wabag",
+     "url": "https://www.wabag.com",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: WABAG",
+     "careers_url": null
+    },
+    {
+     "name": "Thermax",
+     "url": "https://www.thermaxglobal.com",
+     "base": "Pune",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: THERMAX",
+     "careers_url": null
+    },
+    {
+     "name": "Enviro Infra Engineers",
+     "url": "https://www.eiel.in",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: EIEL",
+     "careers_url": null
+    },
+    {
+     "name": "Concord Enviro Systems",
+     "url": "https://www.concordenviro.in",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: CEWATER",
+     "careers_url": null
+    },
+    {
+     "name": "Recykal",
+     "url": "https://recykal.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Attero Recycling",
+     "url": "https://attero.in",
+     "base": "Noida",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Saahas Zero Waste",
+     "url": "https://saahaszerowaste.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Banyan Nation",
+     "url": "https://www.banyannation.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "family-business",
+   "name": "Family business",
+   "blurb": "Family-run companies, many of them from Kerala.",
+   "group": "Cluster D",
+   "target": 13,
+   "employers": [
+    {
+     "name": "V-Guard Industries",
+     "url": "https://www.vguard.in",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: VGUARD",
+     "careers_url": null,
+     "note": "Chittilappilly family"
+    },
+    {
+     "name": "Muthoot Finance",
+     "url": "https://www.muthootfinance.com",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: MUTHOOTFIN",
+     "careers_url": null,
+     "note": "Muthoot family"
+    },
+    {
+     "name": "Manappuram Finance",
+     "url": "https://www.manappuram.com",
+     "base": "Thrissur",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: MANAPPURAM",
+     "careers_url": null
+    },
+    {
+     "name": "Kalyan Jewellers",
+     "url": "https://www.kalyanjewellers.net",
+     "base": "Thrissur",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: KALYANKJIL",
+     "careers_url": null
+    },
+    {
+     "name": "Kitex Garments",
+     "url": "https://www.kitexgarments.com",
+     "base": "Kizhakkambalam, Ernakulam",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: KITEX",
+     "careers_url": null
+    },
+    {
+     "name": "Popular Vehicles & Services",
+     "url": "https://www.popularvehicles.com",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: PVSL",
+     "careers_url": null
+    },
+    {
+     "name": "Jyothy Labs",
+     "url": "https://www.jyothylabs.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: JYOTHYLAB",
+     "careers_url": null
+    },
+    {
+     "name": "MRF",
+     "url": "https://www.mrftyres.com",
+     "base": "Chennai; plant at Kottayam",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: MRF",
+     "careers_url": null,
+     "note": "Mammen family"
+    },
+    {
+     "name": "Apollo Tyres",
+     "url": "https://corporate.apollotyres.com",
+     "base": "Gurugram; plants in Kerala",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: APOLLOTYRE",
+     "careers_url": null,
+     "note": "Kanwar family"
+    },
+    {
+     "name": "Sobha",
+     "url": "https://www.sobha.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: SOBHA",
+     "careers_url": null
+    },
+    {
+     "name": "Synthite Industries",
+     "url": "https://www.synthite.com",
+     "base": "Kolenchery, Ernakulam",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Malabar Gold & Diamonds",
+     "url": "https://www.malabargoldanddiamonds.com",
+     "base": "Kozhikode",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Joyalukkas",
+     "url": "https://www.joyalukkas.in",
+     "base": "Thrissur",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "tourism",
+   "name": "Tourism",
+   "blurb": "Tour operators, online travel platforms and theme parks.",
+   "group": "Cluster D",
+   "target": 12,
+   "employers": [
+    {
+     "name": "Wonderla Holidays",
+     "url": "https://www.wonderla.com",
+     "base": "Bengaluru; park in Kochi",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: WONDERLA",
+     "careers_url": null
+    },
+    {
+     "name": "Thomas Cook (India)",
+     "url": "https://www.thomascook.in",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: THOMASCOOK",
+     "careers_url": null
+    },
+    {
+     "name": "Easy Trip Planners (EaseMyTrip)",
+     "url": "https://www.easemytrip.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: EASEMYTRIP",
+     "careers_url": null
+    },
+    {
+     "name": "Yatra Online",
+     "url": "https://www.yatra.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: YATRA",
+     "careers_url": null
+    },
+    {
+     "name": "Le Travenues Technology (ixigo)",
+     "url": "https://www.ixigo.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: IXIGO",
+     "careers_url": null
+    },
+    {
+     "name": "MakeMyTrip",
+     "url": "https://www.makemytrip.com",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "foreign",
+     "listing": "Parent listed abroad (Nasdaq: MMYT)",
+     "careers_url": null
+    },
+    {
+     "name": "Imagicaaworld Entertainment",
+     "url": "https://www.imagicaaworld.com",
+     "base": "Khopoli, Maharashtra",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: IMAGICAA",
+     "careers_url": null
+    },
+    {
+     "name": "Intersight Tours & Travels",
+     "url": "https://www.intersightholidays.com",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Pioneer Personalized Holidays",
+     "url": "https://www.pner.com",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Veena World",
+     "url": "https://www.veenaworld.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Pickyourtrail",
+     "url": "https://pickyourtrail.com",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Thrillophilia",
+     "url": "https://www.thrillophilia.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    }
+   ]
+  },
+  {
+   "id": "hospitality",
+   "name": "Hospitality",
+   "blurb": "Hotel and resort companies, from Kerala groups to national chains.",
+   "group": "Cluster D",
+   "target": 15,
+   "employers": [
+    {
+     "name": "CGH Earth",
+     "url": "https://www.cghearth.com",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Abad Hotels & Resorts",
+     "url": "https://www.abadhotels.com",
+     "base": "Kochi",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "The Raviz Hotels & Resorts",
+     "url": "https://www.theraviz.com",
+     "base": "Kollam",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Indian Hotels Company (Taj)",
+     "url": "https://www.ihcltata.com",
+     "base": "Mumbai",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: INDHOTEL",
+     "careers_url": null
+    },
+    {
+     "name": "EIH (Oberoi Hotels)",
+     "url": "https://www.eihltd.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: EIHOTEL",
+     "careers_url": null
+    },
+    {
+     "name": "ITC Hotels",
+     "url": "https://www.itchotels.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: ITCHOTELS",
+     "careers_url": null
+    },
+    {
+     "name": "Lemon Tree Hotels",
+     "url": "https://www.lemontreehotels.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: LEMONTREE",
+     "careers_url": null
+    },
+    {
+     "name": "Chalet Hotels",
+     "url": "https://www.chalethotels.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: CHALET",
+     "careers_url": null
+    },
+    {
+     "name": "Mahindra Holidays & Resorts (Club Mahindra)",
+     "url": "https://www.clubmahindra.com",
+     "base": "Mumbai",
+     "kerala": true,
+     "type": "listed",
+     "listing": "NSE: MHRIL",
+     "careers_url": null
+    },
+    {
+     "name": "Juniper Hotels",
+     "url": "https://www.juniperhotels.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: JUNIPER",
+     "careers_url": null
+    },
+    {
+     "name": "SAMHI Hotels",
+     "url": "https://www.samhi.co.in",
+     "base": "Gurugram",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: SAMHI",
+     "careers_url": null
+    },
+    {
+     "name": "Ventive Hospitality",
+     "url": "https://www.ventivehospitality.com",
+     "base": "Pune",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: VENTIVE",
+     "careers_url": null
+    },
+    {
+     "name": "Royal Orchid Hotels",
+     "url": "https://www.royalorchidhotels.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: ROHLTD",
+     "careers_url": null
+    },
+    {
+     "name": "Leela Palaces Hotels & Resorts",
+     "url": "https://www.theleela.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: THELEELA",
+     "careers_url": null
+    },
+    {
+     "name": "Apeejay Surrendra Park Hotels",
+     "url": "https://www.theparkhotels.com",
+     "base": "Kolkata",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: PARKHOTELS",
      "careers_url": null
     }
    ]

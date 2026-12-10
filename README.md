@@ -9,7 +9,7 @@ Live site: https://cgeorgejoseph.github.io/careerpulse/
 | Engine | Coverage |
 |---|---|
 | **Clusters** (where to work) | Infopark (Kochi · Koratty · Cherthala) live feed; Technopark and Cyberpark via portal links; Kerala Startup Mission planned |
-| **Specialist sectors** (what industry) | Defence, aerospace, space, maritime, semiconductors, renewables, rail & metro, EV & batteries, biotech & pharma, logistics, global capability centres, robotics — 25 to 27 employers each, 307 in total, private and listed firms only (no government employers) |
+| **Specialist sectors** (what industry) | Defence, aerospace, space, maritime, semiconductors, renewables, rail & metro, EV & batteries, biotech & pharma, logistics, global capability centres, robotics — 25 to 27 employers each; plus nine Cluster D sectors (incubators, VC and angel networks, social enterprises, digital and creative, EdTech, sustainability and ESG, family business, tourism, hospitality) with 10 to 15 each; 421 employers in total, no government employers |
 
 ## How it stays current
 
@@ -24,7 +24,7 @@ assets/app.js
 data/opportunities.json merged, live listings (generated)
 data/scan-log.json      what the last scan checked (generated)
 data/clusters.json      cluster portals
-data/sectors.json       307-employer roster (listing, base, Kerala presence)
+data/sectors.json       421-employer roster (listing, base, Kerala presence)
 data/scan/*.json        raw per-source scan results
 scripts/merge_scan.py   merge + validate
 ```

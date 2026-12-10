@@ -8,7 +8,7 @@
     "Design & Media", "HR & Recruitment", "Finance, Legal & Admin", "Operations & Support"];
   const TYPE_LABEL = { job: "Job", internship: "Internship", apprenticeship: "Apprenticeship" };
   const FEED_LABEL = { live: "Live feed", link: "Portal link", site: "Park website", planned: "Coming soon" };
-  const EMP_TYPE = { listed: "Listed", govt: "Govt / PSU", foreign: "Foreign parent", private: "Private", startup: "Startup" };
+  const EMP_TYPE = { listed: "Listed", govt: "Govt / PSU", foreign: "Foreign parent", private: "Private", startup: "Startup", nonprofit: "Non-profit / co-op" };
   const S = { opps: [], clusters: [], sectors: [], log: null, generated: null, saved: new Set(), shown: PAGE };
 
   // ---------- utilities ----------
@@ -272,7 +272,7 @@
   function viewSectors() {
     const roster = S.sectors.reduce((n, s) => n + s.employers.length, 0);
     main.innerHTML = `
-      <div class="page-head"><h1>Specialist sectors</h1><p>Industrial ecosystems that conventional job portals under-serve. Each sector tracks at least ${S.log?.sector_coverage?.[0]?.target || 25} employers — ${roster} in total — and lists openings found on their official career pages.</p></div>
+      <div class="page-head"><h1>Specialist sectors</h1><p>Industrial ecosystems that conventional job portals under-serve. Each sector tracks ${Math.min(...S.sectors.map((s) => s.employers.length))} to ${Math.max(...S.sectors.map((s) => s.employers.length))} employers — ${roster} in total — and lists openings found on their official career pages.</p></div>
       <div class="tiles">${S.sectors.map(sectorTile).join("")}</div>`;
   }
 
@@ -325,7 +325,7 @@
         <div class="stat"><div class="n" style="font-size:18px;line-height:1.3">${esc(fmtStamp(log.generated_at))}</div><div class="l">last refresh</div></div>
       </div>
       <section class="section">
-        <div class="section-head"><h2>Sector coverage</h2><p>Target: ${log.sector_coverage[0]?.target || 25} employers per sector, every day</p></div>
+        <div class="section-head"><h2>Sector coverage</h2><p>Target: every listed employer, every day</p></div>
         <div class="tablewrap"><table class="dir"><thead><tr><th>Sector</th><th>Employers checked</th><th></th><th>Open now</th></tr></thead><tbody>
         ${log.sector_coverage.map((c) => {
           const pct = Math.min(100, Math.round((c.checked / c.target) * 100));
@@ -355,7 +355,7 @@
         <p>CareerPulse is a free employment-opportunity search engine for organised industrial ecosystems. It brings together two kinds of discovery:</p>
         <ul>
           <li><strong>Clusters</strong> — where you want to work: Infopark, Technopark, Cyberpark and Kerala's startup network.</li>
-          <li><strong>Specialist sectors</strong> — which industry you want: defence, aerospace, space, maritime, semiconductors, renewables, rail and metro, electric mobility, biotech, logistics, global capability centres and robotics, with at least 25 employers tracked in each.</li>
+          <li><strong>Specialist sectors</strong> — which industry you want: defence, aerospace, space, maritime, semiconductors, renewables, rail and metro, electric mobility, biotech, logistics, global capability centres, robotics, incubators and accelerators, venture capital, social enterprises, digital and creative firms, EdTech, sustainability, family business, tourism and hospitality, with 10 to 27 employers tracked in each.</li>
         </ul>
         <h2>Ground rules</h2>
         <ul>

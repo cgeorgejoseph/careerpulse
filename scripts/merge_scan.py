@@ -223,7 +223,7 @@ def main() -> int:
             "name": sec["name"],
             "roster": len(sec["employers"]),
             "checked": len(checked),
-            "target": sectors.get("min_employers_per_sector", 25),
+            "target": sec.get("target", sectors.get("min_employers_per_sector", 25)),
             "live": sum(1 for o in items if sid in o["sectors"]),
             "last_scanned": max((l["scanned_at"] or "" for l in logs), default=None) or None,
         })

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T08:57+05:30",
+ "generated_at": "2026-12-10T09:10+05:30",
  "live_total": 128,
  "expired_dropped": 64,
  "sources": [
@@ -257,6 +257,87 @@
    "roster": 25,
    "checked": 0,
    "target": 25,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "incubators",
+   "name": "Incubators & accelerators",
+   "roster": 10,
+   "checked": 0,
+   "target": 10,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "vc-angel",
+   "name": "Venture capital & angel networks",
+   "roster": 14,
+   "checked": 0,
+   "target": 14,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "social-enterprise",
+   "name": "Social enterprises",
+   "roster": 13,
+   "checked": 0,
+   "target": 13,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "digital-creative",
+   "name": "Digital & creative enterprises",
+   "roster": 13,
+   "checked": 0,
+   "target": 13,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "edtech",
+   "name": "EdTech",
+   "roster": 12,
+   "checked": 0,
+   "target": 12,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "sustainability-esg",
+   "name": "Sustainability & ESG ventures",
+   "roster": 12,
+   "checked": 0,
+   "target": 12,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "family-business",
+   "name": "Family business",
+   "roster": 13,
+   "checked": 0,
+   "target": 13,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "tourism",
+   "name": "Tourism",
+   "roster": 12,
+   "checked": 0,
+   "target": 12,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "hospitality",
+   "name": "Hospitality",
+   "roster": 15,
+   "checked": 0,
+   "target": 15,
    "live": 0,
    "last_scanned": null
   }
