@@ -4,26 +4,11 @@
  "sector": "defence",
  "source_name": "Official career pages",
  "scanned_at": "2026-12-03T12:30+05:30",
- "employers_checked": [
-  "Bharat Electronics (BEL)",
-  "DRDO (labs incl. NPOL Kochi)"
- ],
- "sources_checked": [
-  {
-   "name": "BEL job notifications",
-   "url": "https://bel-india.in/job-notifications/",
-   "status": "no-openings",
-   "openings_found": 0
-  },
-  {
-   "name": "DRDO vacancies",
-   "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
-   "status": "no-openings",
-   "openings_found": 0
-  }
- ],
+ "employers_checked": [],
+ "sources_checked": [],
  "notes": [
-  "No open notices with future last dates on BEL or DRDO pages today."
+  "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
  ],
- "opportunities": []
+ "opportunities": [],
+ "careers_urls": []
 }

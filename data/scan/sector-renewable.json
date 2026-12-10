@@ -4,26 +4,11 @@
  "sector": "renewable",
  "source_name": "Official career pages",
  "scanned_at": "2026-12-03T12:30+05:30",
- "employers_checked": [
-  "NTPC Green Energy",
-  "SJVN"
- ],
- "sources_checked": [
-  {
-   "name": "NGEL careers",
-   "url": "https://ngel.in/career",
-   "status": "no-openings",
-   "openings_found": 0
-  },
-  {
-   "name": "SJVN current jobs",
-   "url": "https://sjvn.nic.in/en/current-job",
-   "status": "no-openings",
-   "openings_found": 0
-  }
- ],
+ "employers_checked": [],
+ "sources_checked": [],
  "notes": [
-  "No renewable-energy PSU notices open as of today."
+  "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
  ],
- "opportunities": []
+ "opportunities": [],
+ "careers_urls": []
 }

@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-06T08:33+05:30",
- "live_total": 145,
- "expired_dropped": 53,
+ "generated_at": "2026-12-10T08:57+05:30",
+ "live_total": 128,
+ "expired_dropped": 64,
  "sources": [
   {
    "source_id": "cyberpark",
@@ -40,7 +40,7 @@
    ],
    "employers_checked": [],
    "listed": 192,
-   "live": 139,
+   "live": 128,
    "notes": [
     "Pages 1–12 of the portal read; older pages hold postings whose last dates have mostly passed."
    ]
@@ -51,21 +51,12 @@
    "cluster": null,
    "sector": "aerospace",
    "scanned_at": "2026-12-03T12:30+05:30",
-   "sources_checked": [
-    {
-     "name": "HAL careers (via notification reports)",
-     "url": "https://hal-india.co.in",
-     "status": "ok",
-     "openings_found": 1
-    }
-   ],
-   "employers_checked": [
-    "Hindustan Aeronautics (HAL)"
-   ],
-   "listed": 1,
-   "live": 1,
+   "sources_checked": [],
+   "employers_checked": [],
+   "listed": 0,
+   "live": 0,
    "notes": [
-    "HAL notice confirmed through three independent job-notice sites; download the official form from hal-india.co.in."
+    "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
    ]
   },
   {
@@ -74,28 +65,12 @@
    "cluster": null,
    "sector": "defence",
    "scanned_at": "2026-12-03T12:30+05:30",
-   "sources_checked": [
-    {
-     "name": "BEL job notifications",
-     "url": "https://bel-india.in/job-notifications/",
-     "status": "no-openings",
-     "openings_found": 0
-    },
-    {
-     "name": "DRDO vacancies",
-     "url": "https://www.drdo.gov.in/drdo/en/offerings/vacancies",
-     "status": "no-openings",
-     "openings_found": 0
-    }
-   ],
-   "employers_checked": [
-    "Bharat Electronics (BEL)",
-    "DRDO (labs incl. NPOL Kochi)"
-   ],
+   "sources_checked": [],
+   "employers_checked": [],
    "listed": 0,
    "live": 0,
    "notes": [
-    "No open notices with future last dates on BEL or DRDO pages today."
+    "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
    ]
   },
   {
@@ -104,24 +79,12 @@
    "cluster": null,
    "sector": "maritime",
    "scanned_at": "2026-12-03T12:30+05:30",
-   "sources_checked": [
-    {
-     "name": "Cochin Shipyard careers",
-     "url": "https://www.cochinshipyard.in/career/career_locations/1",
-     "status": "no-openings",
-     "openings_found": 0
-    }
-   ],
-   "employers_checked": [
-    "Cochin Shipyard",
-    "Mazagon Dock Shipbuilders",
-    "Garden Reach Shipbuilders & Engineers (GRSE)",
-    "Goa Shipyard"
-   ],
+   "sources_checked": [],
+   "employers_checked": [],
    "listed": 0,
    "live": 0,
    "notes": [
-    "No shipyard notices open as of today; GSL Advt 06/2026 closed on 2 Dec 2026."
+    "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
    ]
   },
   {
@@ -130,33 +93,13 @@
    "cluster": null,
    "sector": "rail-metro",
    "scanned_at": "2026-12-03T12:30+05:30",
-   "sources_checked": [
-    {
-     "name": "KMRL Jobs",
-     "url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=jobs&company=KMRL",
-     "status": "ok",
-     "openings_found": 4
-    },
-    {
-     "name": "KMRL Training",
-     "url": "https://kochimetro.org/careers/kmrl_vacancy.php?vac_type=training&company=KMRL",
-     "status": "no-openings",
-     "openings_found": 0
-    },
-    {
-     "name": "RRC Northern Railway",
-     "url": "https://www.rrcnr.org",
-     "status": "ok",
-     "openings_found": 1
-    }
-   ],
-   "employers_checked": [
-    "Kochi Metro Rail (KMRL)",
-    "RRC Northern Railway"
-   ],
-   "listed": 5,
-   "live": 5,
-   "notes": []
+   "sources_checked": [],
+   "employers_checked": [],
+   "listed": 0,
+   "live": 0,
+   "notes": [
+    "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
+   ]
   },
   {
    "source_id": "sector-renewable",
@@ -164,28 +107,12 @@
    "cluster": null,
    "sector": "renewable",
    "scanned_at": "2026-12-03T12:30+05:30",
-   "sources_checked": [
-    {
-     "name": "NGEL careers",
-     "url": "https://ngel.in/career",
-     "status": "no-openings",
-     "openings_found": 0
-    },
-    {
-     "name": "SJVN current jobs",
-     "url": "https://sjvn.nic.in/en/current-job",
-     "status": "no-openings",
-     "openings_found": 0
-    }
-   ],
-   "employers_checked": [
-    "NTPC Green Energy",
-    "SJVN"
-   ],
+   "sources_checked": [],
+   "employers_checked": [],
    "listed": 0,
    "live": 0,
    "notes": [
-    "No renewable-energy PSU notices open as of today."
+    "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
    ]
   },
   {
@@ -194,21 +121,12 @@
    "cluster": null,
    "sector": "space",
    "scanned_at": "2026-12-03T12:30+05:30",
-   "sources_checked": [
-    {
-     "name": "ISRO careers",
-     "url": "https://www.isro.gov.in/Careers.html",
-     "status": "no-openings",
-     "openings_found": 0
-    }
-   ],
-   "employers_checked": [
-    "ISRO"
-   ],
+   "sources_checked": [],
+   "employers_checked": [],
    "listed": 0,
    "live": 0,
    "notes": [
-    "ISRO's latest notice (URSC:04:2026) closed on 20 Nov 2026."
+    "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
    ]
   },
   {
@@ -237,26 +155,26 @@
   {
    "sector": "defence",
    "name": "Defence manufacturing",
-   "roster": 27,
-   "checked": 2,
+   "roster": 25,
+   "checked": 0,
    "target": 25,
-   "live": 1,
+   "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "aerospace",
    "name": "Aerospace & aviation",
-   "roster": 26,
-   "checked": 1,
+   "roster": 25,
+   "checked": 0,
    "target": 25,
-   "live": 1,
+   "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "space",
    "name": "Space technology",
-   "roster": 29,
-   "checked": 1,
+   "roster": 26,
+   "checked": 0,
    "target": 25,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
@@ -264,8 +182,8 @@
   {
    "sector": "maritime",
    "name": "Maritime & shipbuilding",
-   "roster": 26,
-   "checked": 4,
+   "roster": 25,
+   "checked": 0,
    "target": 25,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
@@ -282,8 +200,8 @@
   {
    "sector": "renewable",
    "name": "Renewable energy",
-   "roster": 27,
-   "checked": 2,
+   "roster": 26,
+   "checked": 0,
    "target": 25,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
@@ -291,10 +209,10 @@
   {
    "sector": "rail-metro",
    "name": "Rail & metro",
-   "roster": 28,
-   "checked": 1,
+   "roster": 25,
+   "checked": 0,
    "target": 25,
-   "live": 5,
+   "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
@@ -309,7 +227,7 @@
   {
    "sector": "biotech-pharma",
    "name": "Biotechnology & pharma",
-   "roster": 29,
+   "roster": 26,
    "checked": 0,
    "target": 25,
    "live": 0,

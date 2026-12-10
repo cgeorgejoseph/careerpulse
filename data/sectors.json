@@ -1,31 +1,13 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-10",
  "min_employers_per_sector": 25,
- "note": "Roster rebuilt 6 Dec 2026: listed firms first; every NSE symbol checked against NSE's equity list of that day (three BSE-only firms carry their BSE code); every website's domain checked. The daily scan records each employer's careers page as it verifies it.",
+ "note": "Roster updated 10 Dec 2026: government employers (PSUs, ISRO, DRDO, labs, railways, port authorities) removed and replaced with private and listed firms. Listed firms first; NSE symbols checked against NSE's equity list; websites checked. The daily scan records each employer's careers page as it verifies it.",
  "sectors": [
   {
    "id": "defence",
    "name": "Defence manufacturing",
    "blurb": "Missiles, electronics, vehicles, munitions and the DRDO labs.",
    "employers": [
-    {
-     "name": "Bharat Electronics (BEL)",
-     "url": "https://bel-india.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: BEL",
-     "careers_url": null
-    },
-    {
-     "name": "Bharat Dynamics (BDL)",
-     "url": "https://bdl-india.in",
-     "base": "Hyderabad",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: BDL",
-     "careers_url": null
-    },
     {
      "name": "Solar Industries India",
      "url": "https://solargroup.com",
@@ -42,15 +24,6 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BHARATFORG",
-     "careers_url": null
-    },
-    {
-     "name": "BEML",
-     "url": "https://www.bemlindia.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: BEML",
      "careers_url": null
     },
     {
@@ -78,15 +51,6 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: PARAS",
-     "careers_url": null
-    },
-    {
-     "name": "Mishra Dhatu Nigam (MIDHANI)",
-     "url": "https://midhani-india.in",
-     "base": "Hyderabad",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: MIDHANI",
      "careers_url": null
     },
     {
@@ -198,40 +162,32 @@
      "careers_url": null
     },
     {
-     "name": "Keltron (Kerala State Electronics Development Corp.)",
-     "url": "https://www.keltron.org",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Tonbo Imaging",
+     "url": "https://www.tonboimaging.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: TONBO",
      "careers_url": null
     },
     {
-     "name": "DRDO (labs incl. NPOL Kochi)",
-     "url": "https://www.drdo.gov.in",
-     "base": "New Delhi; NPOL Kochi",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Munitions India",
-     "url": "https://munitionsindia.in",
+     "name": "NIBE",
+     "url": "https://www.nibelimited.com",
      "base": "Pune",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: NIBE",
      "careers_url": null
     },
     {
-     "name": "Armoured Vehicles Nigam (AVNL)",
-     "url": "https://avnl.co.in",
-     "base": "Chennai",
+     "name": "Sigma Advanced Systems",
+     "url": "https://sigmaadvsys.com",
+     "base": "Hyderabad",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
+     "type": "listed",
+     "listing": "NSE: SIGMAADV",
+     "careers_url": null,
+     "note": "Formerly Megasoft Ltd"
     },
     {
      "name": "Tata Advanced Systems",
@@ -250,6 +206,33 @@
      "type": "private",
      "listing": "Private (not listed)",
      "careers_url": null
+    },
+    {
+     "name": "Mistral Solutions",
+     "url": "https://mistralsolutions.com",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "MKU",
+     "url": "https://www.mku.com",
+     "base": "Kanpur",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Sagar Defence Engineering",
+     "url": "https://www.sagardefence.com",
+     "base": "Pune",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
     }
    ]
   },
@@ -258,15 +241,6 @@
    "name": "Aerospace & aviation",
    "blurb": "Aircraft, engines, MRO, airports and aero-engineering services.",
    "employers": [
-    {
-     "name": "Hindustan Aeronautics (HAL)",
-     "url": "https://hal-india.co.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: HAL",
-     "careers_url": null
-    },
     {
      "name": "Azad Engineering",
      "url": "https://www.azad.in",
@@ -376,42 +350,6 @@
      "careers_url": null
     },
     {
-     "name": "Airports Authority of India",
-     "url": "https://www.aai.aero",
-     "base": "New Delhi; Thiruvananthapuram, Kozhikode",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "AI Engineering Services (AIESL)",
-     "url": "https://www.aiesl.in",
-     "base": "Mumbai; MRO Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "CSIR-National Aerospace Laboratories",
-     "url": "https://www.nal.res.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Aeronautical Development Agency",
-     "url": "https://www.ada.gov.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
      "name": "Airbus India",
      "url": "https://www.airbus.com",
      "base": "Bengaluru",
@@ -457,6 +395,24 @@
      "careers_url": null
     },
     {
+     "name": "Collins Aerospace India",
+     "url": "https://www.rtx.com/collinsaerospace",
+     "base": "Bengaluru / Hyderabad",
+     "kerala": false,
+     "type": "foreign",
+     "listing": "Parent listed abroad (NYSE: RTX)",
+     "careers_url": null
+    },
+    {
+     "name": "Thales India",
+     "url": "https://www.thalesgroup.com/en/countries/asia/india",
+     "base": "Noida / Bengaluru",
+     "kerala": false,
+     "type": "foreign",
+     "listing": "Parent listed abroad (Euronext: HO)",
+     "careers_url": null
+    },
+    {
      "name": "Cochin International Airport (CIAL)",
      "url": "https://www.cial.aero",
      "base": "Kochi",
@@ -491,6 +447,25 @@
      "type": "private",
      "listing": "Private (not listed)",
      "careers_url": null
+    },
+    {
+     "name": "Akasa Air",
+     "url": "https://www.akasaair.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Adani Airport Holdings (runs Thiruvananthapuram airport)",
+     "url": "https://www.adaniairports.com",
+     "base": "Ahmedabad; Thiruvananthapuram airport",
+     "kerala": true,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null,
+     "note": "Subsidiary of Adani Enterprises (NSE: ADANIENT)"
     }
    ]
   },
@@ -564,114 +539,6 @@
      "careers_url": null
     },
     {
-     "name": "ISRO",
-     "url": "https://www.isro.gov.in",
-     "base": "Bengaluru (HQ)",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Vikram Sarabhai Space Centre (VSSC)",
-     "url": "https://www.vssc.gov.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Liquid Propulsion Systems Centre (LPSC)",
-     "url": "https://www.lpsc.gov.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Indian Institute of Space Science & Technology",
-     "url": "https://www.iist.ac.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "U R Rao Satellite Centre (URSC)",
-     "url": "https://www.ursc.gov.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Space Applications Centre (SAC)",
-     "url": "https://www.sac.gov.in",
-     "base": "Ahmedabad",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Satish Dhawan Space Centre SHAR",
-     "url": "https://www.shar.gov.in",
-     "base": "Sriharikota",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "National Remote Sensing Centre",
-     "url": "https://www.nrsc.gov.in",
-     "base": "Hyderabad",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "ISRO Propulsion Complex (IPRC)",
-     "url": "https://www.iprc.gov.in",
-     "base": "Mahendragiri",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "NewSpace India Ltd (NSIL)",
-     "url": "https://www.nsilindia.co.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "IN-SPACe",
-     "url": "https://www.inspace.gov.in",
-     "base": "Ahmedabad",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Physical Research Laboratory",
-     "url": "https://www.prl.res.in",
-     "base": "Ahmedabad",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
      "name": "Godrej Enterprises (Aerospace)",
      "url": "https://www.godrej.com",
      "base": "Mumbai",
@@ -684,6 +551,24 @@
      "name": "Ananth Technologies",
      "url": "https://www.ananthtech.com",
      "base": "Hyderabad",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Azista Industries (Azista BST Aerospace)",
+     "url": "https://www.azistaindustries.com",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Alpha Design Technologies",
+     "url": "https://www.adtl.co.in",
+     "base": "Bengaluru",
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
@@ -760,6 +645,69 @@
      "type": "startup",
      "listing": "Startup (not listed)",
      "careers_url": null
+    },
+    {
+     "name": "Hex20",
+     "url": "https://hex20.space",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Kawa Space",
+     "url": "https://www.kawaspace.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Astrome Technologies",
+     "url": "https://astrome.co",
+     "base": "Bengaluru",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Manastu Space",
+     "url": "https://manastuspace.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "TakeMe2Space",
+     "url": "https://www.tm2.space",
+     "base": "Hyderabad",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "PierSight Space",
+     "url": "https://piersight.space",
+     "base": "Ahmedabad",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Sisir Radar",
+     "url": "https://www.sisirradar.com",
+     "base": "Kolkata",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
     }
    ]
   },
@@ -769,48 +717,12 @@
    "blurb": "Shipyards, ports, ship management and inland water transport.",
    "employers": [
     {
-     "name": "Cochin Shipyard",
-     "url": "https://cochinshipyard.in",
-     "base": "Kochi",
-     "kerala": true,
-     "type": "listed",
-     "listing": "NSE: COCHINSHIP",
-     "careers_url": null
-    },
-    {
-     "name": "Mazagon Dock Shipbuilders",
-     "url": "https://mazagondock.in",
-     "base": "Mumbai",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: MAZDOCK",
-     "careers_url": null
-    },
-    {
-     "name": "Garden Reach Shipbuilders & Engineers (GRSE)",
-     "url": "https://grse.in",
-     "base": "Kolkata",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: GRSE",
-     "careers_url": null
-    },
-    {
      "name": "Swan Defence & Heavy Industries",
      "url": "https://sdhi.co.in",
      "base": "Pipavav, Gujarat",
      "kerala": false,
      "type": "listed",
      "listing": "NSE: SWANDEF",
-     "careers_url": null
-    },
-    {
-     "name": "Shipping Corporation of India",
-     "url": "https://www.shipindia.com",
-     "base": "Mumbai",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: SCI",
      "careers_url": null
     },
     {
@@ -850,15 +762,6 @@
      "careers_url": null
     },
     {
-     "name": "Dredging Corporation of India",
-     "url": "https://www.dredge-india.com",
-     "base": "Visakhapatnam",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: DREDGECORP",
-     "careers_url": null
-    },
-    {
      "name": "SEAMEC",
      "url": "https://www.seamec.in",
      "base": "Mumbai",
@@ -877,66 +780,84 @@
      "careers_url": null
     },
     {
-     "name": "Goa Shipyard",
-     "url": "https://goashipyard.in",
-     "base": "Vasco da Gama",
+     "name": "Dolphin Offshore Enterprises",
+     "url": "https://dolphinoffshore.com",
+     "base": "Mumbai",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: DOLPHIN",
      "careers_url": null
     },
     {
-     "name": "Hindustan Shipyard",
-     "url": "https://www.hslvizag.in",
-     "base": "Visakhapatnam",
+     "name": "Aegis Vopak Terminals",
+     "url": "https://www.aegisvopak.com",
+     "base": "Mumbai",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: AEGISVOPAK",
      "careers_url": null
     },
     {
-     "name": "Cochin Port Authority",
-     "url": "https://www.cochinport.gov.in",
-     "base": "Kochi",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Aegis Logistics",
+     "url": "https://aegisindia.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: AEGISLOG",
      "careers_url": null
     },
     {
-     "name": "Vizhinjam International Seaport Ltd",
-     "url": "https://www.vizhinjamport.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Jindal Drilling & Industries",
+     "url": "https://www.jindal.com/jdil/",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: JINDRILL",
      "careers_url": null
     },
     {
-     "name": "Kochi Water Metro",
-     "url": "https://watermetro.co.in",
-     "base": "Kochi",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Marine Electricals (India)",
+     "url": "https://www.marineelectricals.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: MARINE",
      "careers_url": null
     },
     {
-     "name": "Indian Maritime University",
-     "url": "https://www.imu.edu.in",
-     "base": "Chennai; Kochi campus",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Transworld Shipping Lines (formerly Shreyas Shipping)",
+     "url": "https://www.transworld.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: TRANSWORLD",
      "careers_url": null
     },
     {
-     "name": "Inland Waterways Authority of India",
-     "url": "https://iwai.nic.in",
-     "base": "Noida; Kochi office",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Shreeji Shipping Global",
+     "url": "https://www.shreejishipping.in",
+     "base": "Jamnagar",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: SHREEJISPG",
+     "careers_url": null
+    },
+    {
+     "name": "ABS Marine Services",
+     "url": "https://absmarine.com",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE SME: ABSMARINE",
+     "careers_url": null
+    },
+    {
+     "name": "Larsen & Toubro (L&T Shipbuilding, Kattupalli)",
+     "url": "https://www.larsentoubro.com",
+     "base": "Kattupalli, Chennai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: LT",
      "careers_url": null
     },
     {
@@ -963,7 +884,7 @@
      "base": "Kochi",
      "kerala": true,
      "type": "private",
-     "listing": "Private (not listed; owned by the Dubai government)",
+     "listing": "Private (not listed) — Nasdaq Dubai: delisted (Dubai govt-owned)",
      "careers_url": null
     },
     {
@@ -1001,6 +922,25 @@
      "type": "private",
      "listing": "Private (not listed)",
      "careers_url": null
+    },
+    {
+     "name": "Chowgule & Company (shipyard)",
+     "url": "https://www.chowgule.co.in",
+     "base": "Goa",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Navalt Solar & Electric Boats",
+     "url": "https://navaltboats.com",
+     "base": "Kalamassery, Kochi",
+     "kerala": true,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null,
+     "note": "Builds solar ferries for the Kerala State Water Transport Department"
     }
    ]
   },
@@ -1155,24 +1095,6 @@
      "careers_url": null
     },
     {
-     "name": "Semi-Conductor Laboratory (SCL)",
-     "url": "https://www.scl.gov.in",
-     "base": "Mohali",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "C-DAC",
-     "url": "https://www.cdac.in",
-     "base": "Pune; Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
      "name": "Micron India",
      "url": "https://www.micron.com",
      "base": "Sanand / Hyderabad",
@@ -1243,6 +1165,24 @@
      "type": "private",
      "listing": "Private (not listed)",
      "careers_url": null
+    },
+    {
+     "name": "Netrasemi",
+     "url": "https://www.netrasemi.com",
+     "base": "Thiruvananthapuram",
+     "kerala": true,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Mindgrove Technologies",
+     "url": "https://www.mindgrovetech.in",
+     "base": "Chennai",
+     "kerala": false,
+     "type": "startup",
+     "listing": "Startup (not listed)",
+     "careers_url": null
     }
    ]
   },
@@ -1251,42 +1191,6 @@
    "name": "Renewable energy",
    "blurb": "Solar, wind, storage, green hydrogen and power utilities.",
    "employers": [
-    {
-     "name": "NTPC Green Energy",
-     "url": "https://ngel.in",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: NTPCGREEN",
-     "careers_url": null
-    },
-    {
-     "name": "SJVN",
-     "url": "https://sjvn.nic.in",
-     "base": "Shimla",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: SJVN",
-     "careers_url": null
-    },
-    {
-     "name": "NHPC",
-     "url": "https://www.nhpcindia.com",
-     "base": "Faridabad",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: NHPC",
-     "careers_url": null
-    },
-    {
-     "name": "IREDA",
-     "url": "https://www.ireda.in",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: IREDA",
-     "careers_url": null
-    },
     {
      "name": "Adani Green Energy",
      "url": "https://www.adanigreenenergy.com",
@@ -1459,21 +1363,39 @@
      "careers_url": null
     },
     {
-     "name": "Kerala State Electricity Board (KSEB)",
-     "url": "https://kseb.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Clean Max Enviro Energy Solutions",
+     "url": "https://www.cleanmax.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: CLEANMAX",
      "careers_url": null
     },
     {
-     "name": "ANERT (Agency for New & Renewable Energy, Kerala)",
-     "url": "https://www.anert.gov.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Shakti Pumps (India)",
+     "url": "https://shaktipumps.com",
+     "base": "Pithampur, Indore",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: SHAKTIPUMP",
+     "careers_url": null
+    },
+    {
+     "name": "Insolation Energy",
+     "url": "https://insolationenergy.in",
+     "base": "Jaipur",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: INA",
+     "careers_url": null
+    },
+    {
+     "name": "Oriana Power",
+     "url": "https://orianapower.com",
+     "base": "Noida",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE SME: ORIANA",
      "careers_url": null
     },
     {
@@ -1493,6 +1415,15 @@
      "type": "private",
      "listing": "Private (not listed)",
      "careers_url": null
+    },
+    {
+     "name": "Hero Future Energies",
+     "url": "https://www.herofutureenergies.com",
+     "base": "New Delhi",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
     }
    ]
   },
@@ -1501,60 +1432,6 @@
    "name": "Rail & metro",
    "blurb": "Metro corporations, rail PSUs, high-speed and rolling-stock makers.",
    "employers": [
-    {
-     "name": "Rail Vikas Nigam (RVNL)",
-     "url": "https://rvnl.org",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: RVNL",
-     "careers_url": null
-    },
-    {
-     "name": "IRCON International",
-     "url": "https://www.ircon.org",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: IRCON",
-     "careers_url": null
-    },
-    {
-     "name": "RITES",
-     "url": "https://www.rites.com",
-     "base": "Gurugram",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: RITES",
-     "careers_url": null
-    },
-    {
-     "name": "IRCTC",
-     "url": "https://www.irctc.com",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: IRCTC",
-     "careers_url": null
-    },
-    {
-     "name": "RailTel Corporation",
-     "url": "https://www.railtel.in",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: RAILTEL",
-     "careers_url": null
-    },
-    {
-     "name": "Indian Railway Finance Corp. (IRFC)",
-     "url": "https://irfc.co.in",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: IRFC",
-     "careers_url": null
-    },
     {
      "name": "Titagarh Rail Systems",
      "url": "https://titagarh.in",
@@ -1610,121 +1487,122 @@
      "careers_url": null
     },
     {
-     "name": "Kochi Metro Rail (KMRL)",
-     "url": "https://kochimetro.org",
-     "base": "Kochi",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Delhi Metro Rail Corporation",
-     "url": "https://www.delhimetrorail.com",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Bangalore Metro Rail (BMRCL)",
-     "url": "https://www.bmrc.co.in",
-     "base": "Bengaluru",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Chennai Metro Rail",
-     "url": "https://chennaimetrorail.org",
-     "base": "Chennai",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Mumbai Metro Rail Corporation",
-     "url": "https://www.mmrcl.com",
+     "name": "Afcons Infrastructure",
+     "url": "https://afcons.com",
      "base": "Mumbai",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: AFCONS",
      "careers_url": null
     },
     {
-     "name": "Maharashtra Metro (Maha-Metro)",
-     "url": "https://www.mahametro.org",
-     "base": "Nagpur / Pune",
+     "name": "J. Kumar Infraprojects",
+     "url": "https://www.jkumar.com",
+     "base": "Mumbai",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: JKIL",
      "careers_url": null
     },
     {
-     "name": "NCRTC (Namo Bharat)",
-     "url": "https://ncrtc.in",
-     "base": "New Delhi",
+     "name": "KEC International",
+     "url": "https://www.kecrpg.com",
+     "base": "Mumbai",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: KEC",
      "careers_url": null
     },
     {
-     "name": "NHSRCL (High-speed rail)",
-     "url": "https://www.nhsrcl.in",
-     "base": "New Delhi",
+     "name": "Kalpataru Projects International",
+     "url": "https://www.kalpataruprojects.com",
+     "base": "Mumbai",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: KPIL",
      "careers_url": null
     },
     {
-     "name": "Dedicated Freight Corridor (DFCCIL)",
-     "url": "https://dfccil.com",
-     "base": "New Delhi",
+     "name": "H.G. Infra Engineering",
+     "url": "https://www.hginfra.com",
+     "base": "Jaipur",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: HGINFRA",
      "careers_url": null
     },
     {
-     "name": "Centre for Railway Information Systems (CRIS)",
-     "url": "https://cris.org.in",
-     "base": "New Delhi",
+     "name": "GPT Infraprojects",
+     "url": "https://www.gptinfra.in",
+     "base": "Kolkata",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: GPTINFRA",
      "careers_url": null
     },
     {
-     "name": "Konkan Railway",
-     "url": "https://konkanrailway.com",
-     "base": "Navi Mumbai",
+     "name": "Dilip Buildcon",
+     "url": "https://dilipbuildcon.com",
+     "base": "Bhopal",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: DBL",
      "careers_url": null
     },
     {
-     "name": "Southern Railway (Thiruvananthapuram & Palakkad divisions)",
-     "url": "https://sr.indianrailways.gov.in",
-     "base": "Chennai; Kerala divisions",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Patel Engineering",
+     "url": "https://www.pateleng.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: PATELENG",
      "careers_url": null
     },
     {
-     "name": "Kerala Rail Development Corp. (K-Rail)",
-     "url": "https://keralarail.com",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "name": "Oriental Rail Infrastructure",
+     "url": "https://www.orientalrail.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: ORIRAIL",
      "careers_url": null
+    },
+    {
+     "name": "Siemens Ltd (Mobility)",
+     "url": "https://www.siemens.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: SIEMENS",
+     "careers_url": null
+    },
+    {
+     "name": "NCC",
+     "url": "https://ncclimited.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: NCC",
+     "careers_url": null
+    },
+    {
+     "name": "Hirect (Hind Rectifiers)",
+     "url": "https://hirect.com",
+     "base": "Mumbai",
+     "kerala": false,
+     "type": "listed",
+     "listing": "NSE: HIRECT",
+     "careers_url": null
+    },
+    {
+     "name": "Concord Control Systems",
+     "url": "https://www.concordgroup.in",
+     "base": "Lucknow",
+     "kerala": false,
+     "type": "listed",
+     "listing": "BSE: 543619",
+     "careers_url": null,
+     "note": "BSE SME platform"
     },
     {
      "name": "Alstom India",
@@ -1745,8 +1623,35 @@
      "careers_url": null
     },
     {
+     "name": "Wabtec India",
+     "url": "https://www.wabteccorp.com",
+     "base": "Several sites in India",
+     "kerala": false,
+     "type": "foreign",
+     "listing": "Parent listed abroad (NYSE: WAB)",
+     "careers_url": null
+    },
+    {
+     "name": "Knorr-Bremse India",
+     "url": "https://www.knorr-bremse.co.in",
+     "base": "Faridabad",
+     "kerala": false,
+     "type": "foreign",
+     "listing": "Parent listed abroad (Xetra: KBX)",
+     "careers_url": null
+    },
+    {
      "name": "Medha Servo Drives",
      "url": "https://www.medha.com",
+     "base": "Hyderabad",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Tata Projects",
+     "url": "https://tataprojects.com",
      "base": "Hyderabad",
      "kerala": false,
      "type": "private",
@@ -2227,33 +2132,6 @@
      "careers_url": null
     },
     {
-     "name": "HLL Lifecare",
-     "url": "https://www.lifecarehll.com",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Rajiv Gandhi Centre for Biotechnology",
-     "url": "https://rgcb.res.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Sree Chitra Tirunal Institute (SCTIMST)",
-     "url": "https://www.sctimst.ac.in",
-     "base": "Thiruvananthapuram",
-     "kerala": true,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
      "name": "Agappe Diagnostics",
      "url": "https://www.agappe.com",
      "base": "Kochi",
@@ -2294,15 +2172,6 @@
      "kerala": false,
      "type": "listed",
      "listing": "NSE: BLUEDART",
-     "careers_url": null
-    },
-    {
-     "name": "Container Corporation of India (CONCOR)",
-     "url": "https://concorindia.co.in",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "listed",
-     "listing": "NSE: CONCOR",
      "careers_url": null
     },
     {
@@ -2432,21 +2301,12 @@
      "careers_url": null
     },
     {
-     "name": "India Post",
-     "url": "https://www.indiapost.gov.in",
-     "base": "Pan-India",
+     "name": "Navkar Corporation",
+     "url": "https://www.navkarcorp.com",
+     "base": "Navi Mumbai",
      "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
-     "careers_url": null
-    },
-    {
-     "name": "Central Warehousing Corporation",
-     "url": "https://cewacor.nic.in",
-     "base": "New Delhi",
-     "kerala": false,
-     "type": "govt",
-     "listing": "Govt / PSU (not listed)",
+     "type": "listed",
+     "listing": "NSE: NAVKARCORP",
      "careers_url": null
     },
     {
@@ -2495,9 +2355,27 @@
      "careers_url": null
     },
     {
+     "name": "DSV India",
+     "url": "https://www.dsv.com/en/countries/india",
+     "base": "Several cities in India",
+     "kerala": false,
+     "type": "foreign",
+     "listing": "Parent listed abroad (Copenhagen: DSV)",
+     "careers_url": null
+    },
+    {
      "name": "Flipkart (supply chain)",
      "url": "https://www.flipkartcareers.com",
      "base": "Bengaluru",
+     "kerala": false,
+     "type": "private",
+     "listing": "Private (not listed)",
+     "careers_url": null
+    },
+    {
+     "name": "Safexpress",
+     "url": "https://www.safexpress.com",
+     "base": "New Delhi",
      "kerala": false,
      "type": "private",
      "listing": "Private (not listed)",
@@ -2732,7 +2610,7 @@
      "base": "Kochi; Thiruvananthapuram",
      "kerala": true,
      "type": "private",
-     "listing": "Private partnership (not listed)",
+     "listing": "Private (not listed) — Partnership (not listed)",
      "careers_url": null
     },
     {

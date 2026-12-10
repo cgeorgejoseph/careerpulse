@@ -4,19 +4,11 @@
  "sector": "space",
  "source_name": "Official career pages",
  "scanned_at": "2026-12-03T12:30+05:30",
- "employers_checked": [
-  "ISRO"
- ],
- "sources_checked": [
-  {
-   "name": "ISRO careers",
-   "url": "https://www.isro.gov.in/Careers.html",
-   "status": "no-openings",
-   "openings_found": 0
-  }
- ],
+ "employers_checked": [],
+ "sources_checked": [],
  "notes": [
-  "ISRO's latest notice (URSC:04:2026) closed on 20 Nov 2026."
+  "10 Dec 2026: government employers were removed from the roster, and every listing and check in this file was from one, so they were cleared. This sector has not yet been scanned against the new roster."
  ],
- "opportunities": []
+ "opportunities": [],
+ "careers_urls": []
 }
