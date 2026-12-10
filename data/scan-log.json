@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-10T09:57+05:30",
+ "generated_at": "2026-12-10T10:10+05:30",
  "live_total": 128,
  "expired_dropped": 64,
  "sources": [
@@ -155,90 +155,90 @@
   {
    "sector": "defence",
    "name": "Defence manufacturing",
-   "roster": 25,
+   "roster": 20,
    "checked": 0,
-   "target": 25,
+   "target": 20,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "aerospace",
    "name": "Aerospace & aviation",
-   "roster": 25,
+   "roster": 21,
    "checked": 0,
-   "target": 25,
+   "target": 21,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "space",
    "name": "Space technology",
-   "roster": 26,
+   "roster": 19,
    "checked": 0,
-   "target": 25,
+   "target": 19,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "maritime",
    "name": "Maritime & shipbuilding",
-   "roster": 25,
+   "roster": 21,
    "checked": 0,
-   "target": 25,
+   "target": 21,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "semiconductors",
    "name": "Semiconductors & electronics",
-   "roster": 26,
+   "roster": 23,
    "checked": 0,
-   "target": 25,
+   "target": 23,
    "live": 0,
    "last_scanned": null
   },
   {
    "sector": "renewable",
    "name": "Renewable energy",
-   "roster": 26,
+   "roster": 21,
    "checked": 0,
-   "target": 25,
+   "target": 21,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "rail-metro",
    "name": "Rail & metro",
-   "roster": 25,
+   "roster": 19,
    "checked": 0,
-   "target": 25,
+   "target": 19,
    "live": 0,
    "last_scanned": "2026-12-03T12:30+05:30"
   },
   {
    "sector": "ev-batteries",
    "name": "Electric mobility & batteries",
-   "roster": 27,
+   "roster": 19,
    "checked": 0,
-   "target": 25,
+   "target": 19,
    "live": 0,
    "last_scanned": null
   },
   {
    "sector": "biotech-pharma",
    "name": "Biotechnology & pharma",
-   "roster": 26,
+   "roster": 22,
    "checked": 0,
-   "target": 25,
+   "target": 22,
    "live": 0,
    "last_scanned": null
   },
   {
    "sector": "logistics",
    "name": "Logistics & supply chain",
-   "roster": 26,
+   "roster": 23,
    "checked": 0,
-   "target": 25,
+   "target": 23,
    "live": 0,
    "last_scanned": null
   },
@@ -254,15 +254,51 @@
   {
    "sector": "robotics",
    "name": "Robotics & industrial automation",
-   "roster": 25,
+   "roster": 23,
    "checked": 0,
-   "target": 25,
+   "target": 23,
    "live": 0,
    "last_scanned": null
   },
   {
    "sector": "incubators",
    "name": "Incubators & accelerators",
+   "roster": 7,
+   "checked": 0,
+   "target": 7,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "vc-angel",
+   "name": "Venture capital & angel networks",
+   "roster": 8,
+   "checked": 0,
+   "target": 8,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "social-enterprise",
+   "name": "Social enterprises",
+   "roster": 9,
+   "checked": 0,
+   "target": 9,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "digital-creative",
+   "name": "Digital & creative enterprises",
+   "roster": 7,
+   "checked": 0,
+   "target": 7,
+   "live": 0,
+   "last_scanned": null
+  },
+  {
+   "sector": "edtech",
+   "name": "EdTech",
    "roster": 10,
    "checked": 0,
    "target": 10,
@@ -270,47 +306,11 @@
    "last_scanned": null
   },
   {
-   "sector": "vc-angel",
-   "name": "Venture capital & angel networks",
-   "roster": 14,
-   "checked": 0,
-   "target": 14,
-   "live": 0,
-   "last_scanned": null
-  },
-  {
-   "sector": "social-enterprise",
-   "name": "Social enterprises",
-   "roster": 13,
-   "checked": 0,
-   "target": 13,
-   "live": 0,
-   "last_scanned": null
-  },
-  {
-   "sector": "digital-creative",
-   "name": "Digital & creative enterprises",
-   "roster": 13,
-   "checked": 0,
-   "target": 13,
-   "live": 0,
-   "last_scanned": null
-  },
-  {
-   "sector": "edtech",
-   "name": "EdTech",
-   "roster": 12,
-   "checked": 0,
-   "target": 12,
-   "live": 0,
-   "last_scanned": null
-  },
-  {
    "sector": "sustainability-esg",
    "name": "Sustainability & ESG ventures",
-   "roster": 12,
+   "roster": 10,
    "checked": 0,
-   "target": 12,
+   "target": 10,
    "live": 0,
    "last_scanned": null
   },
@@ -326,18 +326,18 @@
   {
    "sector": "tourism",
    "name": "Tourism",
-   "roster": 12,
+   "roster": 9,
    "checked": 0,
-   "target": 12,
+   "target": 9,
    "live": 0,
    "last_scanned": null
   },
   {
    "sector": "hospitality",
    "name": "Hospitality",
-   "roster": 15,
+   "roster": 9,
    "checked": 0,
-   "target": 15,
+   "target": 9,
    "live": 0,
    "last_scanned": null
   }

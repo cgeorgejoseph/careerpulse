@@ -355,7 +355,7 @@
         <p>CareerPulse is a free employment-opportunity search engine for organised industrial ecosystems. It brings together two kinds of discovery:</p>
         <ul>
           <li><strong>Clusters</strong> — where you want to work: Infopark, Technopark, Cyberpark and Kerala's startup network.</li>
-          <li><strong>Specialist sectors</strong> — which industry you want: defence, aerospace, space, maritime, semiconductors, renewables, rail and metro, electric mobility, biotech, logistics, global capability centres, robotics, incubators and accelerators, venture capital, social enterprises, digital and creative firms, EdTech, sustainability, family business, tourism and hospitality, with 10 to 27 employers tracked in each.</li>
+          <li><strong>Specialist sectors</strong> — which industry you want: defence, aerospace, space, maritime, semiconductors, renewables, rail and metro, electric mobility, biotech, logistics, global capability centres, robotics, incubators and accelerators, venture capital, social enterprises, digital and creative firms, EdTech, sustainability, family business, tourism and hospitality, with 7 to 25 employers tracked in each, every one with a working careers page.</li>
         </ul>
         <h2>Ground rules</h2>
         <ul>
