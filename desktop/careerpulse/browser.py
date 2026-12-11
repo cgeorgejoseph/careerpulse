@@ -111,6 +111,8 @@ class Browser:
                 msg = str(x).splitlines()[0][:140] if str(x) else type(x).__name__
                 if "Timeout" in msg or "timeout" in msg:
                     msg = "The page took too long to load"
+                elif "navigating" in msg:
+                    msg = "The page kept reloading while it was being read"
                 return {"html": "", "frames": [], "text": "", "error": msg}
             finally:
                 try:

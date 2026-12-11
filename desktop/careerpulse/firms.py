@@ -69,7 +69,7 @@ def looks_like_title(text: str) -> bool:
     words = text.split()
     if len(words) > 14:
         return False
-    if text.count(".") > 2 or text.endswith("?") or text.endswith(":"):
+    if text.count(".") > 2 or text.count(",") > 2 or text.endswith("?") or text.endswith(":"):
         return False
     if NOT_TITLE.search(text):
         return False
@@ -92,6 +92,8 @@ def extract_titles(html: str, base_url: str):
         text = re.sub(r"\s*[|•·]\s*(apply|view|details|actively hiring|new|urgent|hot job).*$", "", text,
                       flags=re.I)
         text = re.sub(r"^(new|hot|urgent(?: hiring)?|actively hiring|hiring)\s*[|•·:-]\s*", "", text, flags=re.I).strip(" |-–•")
+        text = re.sub(r"\s+posted\s+(\d+\+?\s+\w+\s+ago|today|yesterday|on\b).*$", "", text, flags=re.I)
+        text = re.sub(r"^(full[- ]time|part[- ]time)\s+", "", text, flags=re.I).strip()
         if not looks_like_title(text):
             continue
         key = text.lower()
@@ -302,7 +304,7 @@ def portal_jobs(employer, url, stop=lambda: False):
     jobs, seen = [], set()
     for title, link, posted, loc in rows:
         title = clean(title)
-        if not title or title.lower() in seen or not _india_ok(loc):
+        if not title or title.lower() in seen or not _india_ok(loc) or FOREIGN.search(title):
             continue
         seen.add(title.lower())
         d = parse_iso(posted) if posted and posted[:4].isdigit() else None
