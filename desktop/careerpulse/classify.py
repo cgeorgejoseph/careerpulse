@@ -23,7 +23,7 @@ FUNCTIONS = {
     "Finance & accounts": (
         r"financ|account(ant|ants|s|ing)\b|audit|\btax|treasury|fp&a|invest(ment|or)|credit|payroll|"
         r"billing (executive|associate|specialist)|accounts? (payable|receivable)|controller|"
-        r"\bca\b|chartered|\bcma\b|costing|cost accountant|book ?keep|equity research|valuation|"
+        r"\bca\b|chartered|\bcma\b|costing|cost accountant|book ?keep|equity research|\bvaluation|"
         r"\bgst\b|compliance (executive|officer|associate)|underwrit"
     ),
     "HR": (
@@ -62,7 +62,10 @@ TECH = re.compile(
     r"functional consultant|graphic|video edit|animator|\b3d\b|\bgis\b|scrum|devops|"
     r"\bit (operations|infrastructure)|automation (engineer|tester)|"
     r"medical coder|clinical|nurse|doctor|pharmacist|lab (assistant|technician)|"
-    r"\bseo developer|data entry",
+    r"\bseo developer|data entry|\btest\b|mechanic|machinist|welder|fitter|\boperator\b|electrician|"
+    r"plumber|driver|housekeep|security guard|\bcook\b|\bchef\b|steward|helper|\bpeon\b|"
+    r"delivery (boy|executive|associate|partner)|\brider\b|pilot|cabin crew|mariner|seafarer|"
+    r"deck cadet|engine cadet|\bai/ml|robotic",
     re.I,
 )
 
@@ -84,14 +87,14 @@ INTERN = re.compile(r"\bintern\b|\binterns\b|internship|summer (intern|associate
 FRESHER = re.compile(r"\btrainee|\bfreshers?\b|graduate (trainee|program|programme|engineer)|"
                      r"\bapprentice|entry[- ]level|\bjunior\b|\bjr\.?\b|campus|"
                      r"management trainee|\bmt\b", re.I)
-SENIOR = re.compile(r"\bsenior\b|\bsr\.?\b|\blead\b|\bleader\b|\bhead\b|\bmanager\b|\bdirector\b|"
+SENIOR = re.compile(r"\bsenior\b|\bsr\.?\b|\blead\b(?!\s*(?:gen|qualif))|\bleader\b|\bhead\b|\bmanager\b|\bdirector\b|"
                     r"\bvp\b|vice president|\bchief\b|\bprincipal\b|\bavp\b|\bgm\b|"
                     r"general manager|\bsupervisor\b|\bexpert\b|\bcontroller\b|"
                     r"\bcfo\b|\bcoo\b|\bceo\b|\bcmo\b|\bchro\b|\bpresident\b|"
                     r"\b(ii|iii|iv)\b", re.I)
 
-LEVELS = ("Internship", "Fresher", "Up to 2 years", "Not stated", "Experienced")
-ENTRY_LEVELS = ("Internship", "Fresher", "Up to 2 years", "Not stated")
+LEVELS = ("Internship", "Fresher", "1-2 years", "Not stated", "Experienced")
+ENTRY_LEVELS = ("Internship", "Fresher", "1-2 years", "Not stated")
 
 
 def level_from_title(title: str):
@@ -116,25 +119,32 @@ FRESH_TEXT = re.compile(r"\bfreshers?\b|\bno (prior )?experience\b|\bentry[- ]le
 EXP_WORD = re.compile(r"experience|\bexp\b|\bexp\.|\byrs?\b|\byears?\b", re.I)
 
 
-def min_years_short(text: str):
-    """Minimum years asked for, from a short experience string such as '1 - 3 Years'."""
+def _years_match(text: str):
+    """(minimum years, (start, end) of the matching words) or (None, None)."""
     if not text:
-        return None
+        return None, None
     m = RANGE.search(text)
     if m:
-        return float(m.group(1))
-    if FRESH_TEXT.search(text):
-        return 0.0
+        return float(m.group(1)), m.span()
+    m = FRESH_TEXT.search(text)
+    if m:
+        return 0.0, m.span()
     m = SINGLE.search(text)
     if m:
-        return float(m.group(1))
-    if MONTHS.search(text):
-        return 0.0
-    return None
+        return float(m.group(1)), m.span()
+    m = MONTHS.search(text)
+    if m:
+        return 0.0, m.span()
+    return None, None
+
+
+def min_years_short(text: str):
+    """Minimum years asked for, from a short experience string such as '1 - 3 Years'."""
+    return _years_match(text)[0]
 
 
 def min_years_from_page(text: str):
-    """Look only at lines that talk about experience, and return the first answer."""
+    """Look only at lines that talk about experience, and return the first answer with its words."""
     if not text:
         return None, ""
     lines = [l.strip() for l in text.splitlines() if l.strip()]
@@ -143,11 +153,11 @@ def min_years_from_page(text: str):
             continue
         # The value is often on the same line ("Experience: 2-4 Years") or the next one.
         for cand in (line, " ".join(lines[i:i + 2])):
-            if len(cand) > 400:
-                cand = cand[:400]
-            y = min_years_short(cand)
+            cand = cand[:400]
+            y, span = _years_match(cand)
             if y is not None:
-                return y, cand[:120]
+                a, b = span
+                return y, cand[max(0, a - 20):b + 15].strip(" ,;:-•●*")
     return None, ""
 
 
@@ -157,5 +167,5 @@ def level_from_years(years):
     if years <= 0:
         return "Fresher"
     if years <= 2:
-        return "Up to 2 years"
+        return "1-2 years"
     return "Experienced"

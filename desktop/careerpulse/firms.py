@@ -28,7 +28,19 @@ NOT_TITLE = re.compile(
     r"life at|why join|join us|join our|benefits|culture|testimonial|blog|news|press|"
     r"investor|annual report|board of directors|contact us|about us|follow us|"
     r"we are hiring|current openings|job openings|open positions|careers? at|search jobs|"
-    r"no (current )?openings|send (your )?(cv|resume)", re.I)
+    r"no (current )?openings|send (your )?(cv|resume)|^meet\b|\bmeet [A-Z]|"
+    r"^(coordinate|manage|support|assist|ensure|prepare|maintain|handle|develop|work|build|drive|"
+    r"conduct|monitor|track|oversee|liaise|collaborate|identify|create|provide|perform|review|"
+    r"analy[sz]e|generate|execute|plan|responsible|knowledge|experience|ability|strong|excellent|"
+    r"good|proven|bachelor|master|degree|minimum|must|should|we|you|our|the|this|a|an)\b", re.I)
+# Firm career pages of global groups list jobs abroad; v1 keeps India.
+FOREIGN = re.compile(
+    r"\b(usa|u\.s\.|united states|united kingdom|\buk\b|london|germany|hamburg|munich|berlin|france|paris|"
+    r"toulouse|spain|madrid|italy|netherlands|amsterdam|belgium|poland|cyprus|lemesos|limassol|greece|"
+    r"singapore|malaysia|philippines|manila|china|shanghai|japan|tokyo|korea|australia|canada|mexico|"
+    r"brazil|dubai|abu dhabi|qatar|doha|saudi|riyadh|oman|bahrain|kuwait|egypt|south africa|"
+    r"switzerland|austria|sweden|norway|denmark|finland|ireland|portugal|romania|hungary|czech|"
+    r"vietnam|thailand|indonesia|hong kong|taiwan)\b|\bh/f\b|m/w/d|m/f/d|\(f/m\)|\bvie 20", re.I)
 TITLE_TAGS = "a, h1, h2, h3, h4, h5, h6, strong, b, td, li, dt, button"
 TITLE_CLASS = re.compile(r"title|job|position|role|designation|vacanc|opening|posting|career", re.I)
 
@@ -37,6 +49,9 @@ ATS_HOSTS = re.compile(
     r"smartrecruiters\.com|successfactors|darwinbox|keka\.com|zohorecruit|freshteam|"
     r"ashbyhq|workable|icims|taleo|phenompeople|eightfold|avature|naukri|linkedin\.com/jobs|"
     r"jobvite|recruitee|bamboohr|turbohire|kekahire|hirist|instahyre", re.I)
+
+API_PORTALS = re.compile(r"myworkdayjobs\.com|oraclecloud\.com/hcmUI/CandidateExperience|greenhouse\.io|"
+                         r"jobs\.lever\.co|smartrecruiters\.com", re.I)
 
 
 def load_employers():
@@ -74,7 +89,9 @@ def extract_titles(html: str, base_url: str):
         if el.name in ("li", "td", "div") and len(el.get_text(" ", strip=True)) > 110:
             continue
         text = clean(el.get_text(" "))
-        text = re.sub(r"\s*[|•·]\s*(apply|view|details).*$", "", text, flags=re.I)
+        text = re.sub(r"\s*[|•·]\s*(apply|view|details|actively hiring|new|urgent|hot job).*$", "", text,
+                      flags=re.I)
+        text = re.sub(r"^(new|hot|urgent(?: hiring)?|actively hiring|hiring)\s*[|•·:-]\s*", "", text, flags=re.I).strip(" |-–•")
         if not looks_like_title(text):
             continue
         key = text.lower()
@@ -107,6 +124,37 @@ def ats_links(html: str, base_url: str):
             seen.add(k)
             out.append(u)
     return out[:3]
+
+
+FOLLOW_TEXT = re.compile(
+    r"current openings|job openings|open positions|open roles|openings|vacanc|"
+    r"(view|see|search|browse|explore|find) (all |our |current |open )?(jobs|openings|positions|roles|"
+    r"opportunities|vacancies)|job search|search jobs|apply (here|now|online)|job board|"
+    r"career opportunities|work with us|join (us|our team)", re.I)
+SKIP_FOLLOW = re.compile(r"linkedin\.com|facebook\.com|twitter\.com|x\.com/|instagram\.com|youtube\.com|"
+                         r"naukri\.com|indeed\.|glassdoor\.|mailto:|javascript:|\.pdf($|\?)", re.I)
+
+
+def follow_link(html: str, base_url: str):
+    """The one link most likely to lead to the openings: a hiring portal, else an 'openings' link."""
+    soup = soup_of(html)
+    base_host = urlparse(base_url).netloc.split(":")[0]
+    root = ".".join(base_host.split(".")[-2:])
+    best = None
+    for a in soup.select("a[href]"):
+        href = a.get("href", "").strip()
+        if not href or href.startswith("#") or SKIP_FOLLOW.search(href):
+            continue
+        url = urljoin(base_url, href)
+        if url.split("#")[0].rstrip("/") == base_url.split("#")[0].rstrip("/"):
+            continue
+        if ATS_HOSTS.search(url):
+            return url
+        text = clean(a.get_text(" ")) or a.get("title", "") or a.get("aria-label", "")
+        host = urlparse(url).netloc.split(":")[0]
+        if best is None and FOLLOW_TEXT.search(text) and (host.endswith(root) or not host):
+            best = url
+    return best
 
 
 def thin_reason(html: str, frames_text_words: int = 0):
@@ -269,7 +317,7 @@ def page_jobs(employer, html, base_url, frames=()):
         titles += extract_titles(fh, base_url)
     jobs, seen = [], set()
     for title, link in titles:
-        if title.lower() in seen:
+        if title.lower() in seen or FOREIGN.search(title):
             continue
         seen.add(title.lower())
         jobs.append(Job(title=title, company=employer["name"], source=FIRM_SOURCE,

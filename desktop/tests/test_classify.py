@@ -70,6 +70,23 @@ def test_min_years_from_page():
 
 def test_level_from_years():
     assert level_from_years(0) == "Fresher"
-    assert level_from_years(2) == "Up to 2 years"
+    assert level_from_years(2) == "1-2 years"
     assert level_from_years(3) == "Experienced"
     assert level_from_years(None) is None
+
+
+def test_round_three_rules():
+    from careerpulse.classify import level_from_title
+    assert level_from_title("Lead Generation Executive") is None
+    assert level_from_title("Team Lead - Sales") == "Experienced"
+    assert classify_function("Test & Evaluation Intern") is None
+    assert min_years_short("HR Executive (3+ yrs)") == 3
+
+
+def test_firm_title_rules():
+    from careerpulse.firms import FOREIGN, NOT_TITLE
+    assert NOT_TITLE.search("Meet Nathan: Sales Executive")
+    assert NOT_TITLE.search("Coordinate with Roster Coordinator for tickets")
+    assert not NOT_TITLE.search("Sales Executive")
+    assert FOREIGN.search("Marketing Executive Lemesos")
+    assert not FOREIGN.search("Marketing Executive, Kochi")

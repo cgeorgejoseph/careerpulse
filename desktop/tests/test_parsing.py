@@ -77,3 +77,11 @@ def test_roster_loads():
     emps = firms.load_employers()
     assert len(emps) == 338
     assert all(e["careers_url"].startswith("http") for e in emps)
+
+
+def test_follow_link():
+    html = ('<a href="/about">About</a><a href="https://www.linkedin.com/company/x/jobs">LinkedIn</a>'
+            '<a href="/careers/openings">View current openings</a>')
+    assert firms.follow_link(html, "https://www.acme.com/careers") == "https://www.acme.com/careers/openings"
+    html2 = '<a href="/x">Jobs</a><a href="https://acme.darwinbox.in/ms/candidate/careers">Search</a>'
+    assert firms.follow_link(html2, "https://acme.com/careers") == "https://acme.darwinbox.in/ms/candidate/careers"

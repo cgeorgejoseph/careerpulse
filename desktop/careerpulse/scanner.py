@@ -4,7 +4,7 @@ import concurrent.futures as cf
 import logging
 import threading
 import time
-from datetime import date
+from datetime import date, timedelta
 
 from . import classify, firms, net, parks
 from .browser import Browser
@@ -120,30 +120,47 @@ class Scanner:
         if self.stop():
             return
 
-        # 3. Large employers: search their hiring portal with function words.
+        # 3. Pages with no job titles: follow the one link that most likely leads to the openings.
+        for st in firm_state.values():
+            st["jobs"] = []
+            if st["words"] >= firms.THIN_WORDS:
+                st["jobs"] = firms.page_jobs(st["employer"], st["html"], st["final_url"], st["frames"])
+        follow = []
+        for st in firm_state.values():
+            if st["words"] >= firms.THIN_WORDS and not st["jobs"]:
+                link = firms.follow_link(st["html"], st["final_url"])
+                for fh in st["frames"]:
+                    link = link or firms.follow_link(fh, st["final_url"])
+                if link and not firms.API_PORTALS.search(link):
+                    st["follow"] = link
+                    follow.append(st)
+        if follow and not self.stop():
+            self._emit(stage=f"Following {len(follow)} links to openings pages", frac=0.62)
+            asyncio.run(self._follow_pass(follow))
+        if self.stop():
+            return
+
+        # 4. Large employers: search their hiring portal with function words.
         with_portal = [st for st in firm_state.values() if st["ats"]]
-        self._emit(stage=f"Searching {len(with_portal)} hiring portals", frac=0.66)
+        self._emit(stage=f"Searching {len(with_portal)} hiring portals", frac=0.68)
         with cf.ThreadPoolExecutor(4) as ex:
             futs = {ex.submit(self._portal, st): st for st in with_portal}
             for i, f in enumerate(cf.as_completed(futs), 1):
                 self._emit(stage=f"Searching hiring portals ({i} of {len(with_portal)})",
-                           frac=0.66 + 0.09 * i / max(1, len(with_portal)))
+                           frac=0.68 + 0.07 * i / max(1, len(with_portal)))
         if self.stop():
             return
 
-        # 4. Job titles from each firm page, or a reason it could not be read.
+        # Firm results, or a reason the firm could not be read.
         firm_jobs: list[Job] = []
         for st in firm_state.values():
             e = st["employer"]
-            jobs = []
-            if st["words"] >= firms.THIN_WORDS:
-                jobs = firms.page_jobs(e, st["html"], st["final_url"], st["frames"])
-            jobs += st.get("portal_jobs", [])
+            jobs = st["jobs"] + st.get("portal_jobs", [])
             if st["words"] >= firms.THIN_WORDS or st.get("portal_ok"):
                 self.res.stats.firms_read += 1
                 if not jobs:
                     self.res.unread.append(Unread(
-                        e["name"], e["sector"], e["careers_url"],
+                        e["name"], e["sector"], st.get("follow") or e["careers_url"],
                         "No job titles found on the page (it may have changed, or list no openings)"))
             else:
                 self.res.stats.firms_unread += 1
@@ -153,16 +170,21 @@ class Scanner:
 
         # 5. Keep business roles; settle the level from the title, the card, or the detail page.
         today = date.today().isoformat()
+        # Park boards keep old posts with no closing date; older than 90 days is almost always filled.
+        stale = (date.today() - timedelta(days=90)).isoformat()
         jobs = []
         for j in park_jobs + firm_jobs:
             if j.closing and j.closing < today:
+                continue
+            if j.posted and not j.closing and j.posted < stale:
                 continue
             fn = classify.classify_function(j.title)
             if not fn:
                 continue
             j.function = fn
-            j.level = classify.level_from_title(j.title) or classify.level_from_years(
-                classify.min_years_short(j.experience)) or ""
+            j.level = (classify.level_from_title(j.title)
+                       or classify.level_from_years(classify.min_years_short(j.title))
+                       or classify.level_from_years(classify.min_years_short(j.experience)) or "")
             if not j.detail_link and j.source != FIRM_SOURCE:
                 j.detail_link = j.link
             jobs.append(j)
@@ -251,6 +273,31 @@ class Scanner:
                         f"The site refused to show the page (HTTP {st['status']})" if st["status"] and st["status"] >= 400
                         else "Very little text on the page, and the hidden browser could not start")
         return tp_jobs, tp_err, name
+
+    async def _follow_pass(self, follow):
+        async with Browser(tabs=4) as b:
+            if not b.ok:
+                return
+            done = 0
+
+            async def one(st):
+                nonlocal done
+                if self.stop():
+                    return
+                r = await b.read(st["follow"], wait_ms=3000)
+                html = r["html"]
+                if html:
+                    jobs = firms.page_jobs(st["employer"], html, r.get("final_url") or st["follow"], r["frames"])
+                    st["jobs"] = jobs
+                    extra = firms.ats_links(html, r.get("final_url") or st["follow"])
+                    for fh in r["frames"]:
+                        extra += firms.ats_links(fh, st["follow"])
+                    st["ats"] = list(dict.fromkeys(st["ats"] + extra))[:3]
+                done += 1
+                self._emit(stage=f"Following links to openings pages ({done} of {len(follow)})",
+                           frac=0.62 + 0.06 * done / max(1, len(follow)))
+
+            await asyncio.gather(*[one(st) for st in follow])
 
     def _portal(self, st):
         for url in st["ats"]:
