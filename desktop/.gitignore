@@ -1,0 +1,6 @@
+build/
+dist/
+dist-installer/
+__pycache__/
+*.spec
+.pytest_cache/

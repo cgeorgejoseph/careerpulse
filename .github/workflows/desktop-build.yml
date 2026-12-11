@@ -1,0 +1,130 @@
+# Builds the CareerPulse Windows desktop app (desktop/) and its installer.
+# Runs only for changes under desktop/ (or this file), for desktop-v* tags, or by hand.
+# It does not touch the website or its daily scan.
+name: Desktop app (Windows)
+
+on:
+  push:
+    branches: [main]
+    paths: ["desktop/**", ".github/workflows/desktop-build.yml"]
+    tags: ["desktop-v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: desktop-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 75
+    defaults:
+      run:
+        shell: pwsh
+        working-directory: desktop
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: desktop/requirements*.txt
+
+      - name: Install Python packages
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt -r requirements-build.txt
+
+      - name: Unit tests
+        env:
+          QT_QPA_PLATFORM: offscreen
+        run: python -m pytest -q tests
+
+      - name: Read version
+        id: ver
+        run: |
+          $v = (Select-String -Path careerpulse/__init__.py -Pattern '__version__ = "(.+)"').Matches[0].Groups[1].Value
+          "version=$v" >> $env:GITHUB_OUTPUT
+          if ($env:GITHUB_REF -like "refs/tags/desktop-v*") {
+            $tag = $env:GITHUB_REF -replace "refs/tags/desktop-v", ""
+            if ($tag -ne $v) { throw "Tag desktop-v$tag does not match app version $v" }
+          }
+
+      - name: Build CareerPulse.exe (PyInstaller)
+        run: |
+          pyinstaller --noconfirm --clean --windowed --name CareerPulse `
+            --icon installer/careerpulse.ico `
+            --add-data "../data/sectors.json;data" `
+            --add-data "../data/clusters.json;data" `
+            --add-data "installer/careerpulse.ico;data" `
+            --exclude-module tkinter `
+            CareerPulse.py
+          Get-ChildItem dist/CareerPulse | Select-Object -First 20
+
+      - name: Check the window opens
+        run: |
+          $env:CAREERPULSE_DATA_DIR = "$env:RUNNER_TEMP\cp-gui"
+          $p = Start-Process -FilePath "dist\CareerPulse\CareerPulse.exe" -PassThru
+          Start-Sleep -Seconds 20
+          if ($p.HasExited) { throw "CareerPulse.exe closed by itself (exit code $($p.ExitCode))" }
+          Stop-Process -Id $p.Id -Force
+          Write-Host "Window stayed open for 20 seconds."
+
+      - name: Full scan with the built app (Edge on Windows)
+        timeout-minutes: 30
+        continue-on-error: true
+        run: |
+          $env:CAREERPULSE_DATA_DIR = "$env:RUNNER_TEMP\cp-scan"
+          $out = "$env:RUNNER_TEMP\selftest"
+          $p = Start-Process -FilePath "dist\CareerPulse\CareerPulse.exe" -ArgumentList "--selftest", $out -PassThru -Wait
+          Write-Host "exit code $($p.ExitCode)"
+          if (-not (Test-Path "$out\summary.json")) {
+            Get-Content "$env:RUNNER_TEMP\cp-scan\logs\careerpulse.log" -Tail 80 -ErrorAction SilentlyContinue
+            throw "The scan did not finish"
+          }
+          Get-Content "$out\summary.json"
+          python tools/ci_notes.py $out
+
+      - name: Install Inno Setup if missing
+        run: |
+          if (-not (Test-Path "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe")) { choco install innosetup -y --no-progress }
+
+      - name: Build the installer
+        run: |
+          & "${env:ProgramFiles(x86)}\Inno Setup 6\ISCC.exe" "/DAppVersion=${{ steps.ver.outputs.version }}" installer\CareerPulse.iss
+          Get-ChildItem dist-installer
+
+      - name: Check the installer installs without admin rights
+        run: |
+          $setup = Get-ChildItem dist-installer\CareerPulse-Setup-*.exe | Select-Object -First 1
+          $p = Start-Process -FilePath $setup.FullName -ArgumentList "/VERYSILENT", "/SUPPRESSMSGBOXES", "/NORESTART", "/CURRENTUSER" -PassThru -Wait
+          $exe = "$env:LOCALAPPDATA\Programs\CareerPulse\CareerPulse.exe"
+          if (-not (Test-Path $exe)) { throw "Installer did not put CareerPulse.exe in $exe" }
+          Get-Process CareerPulse -ErrorAction SilentlyContinue | Stop-Process -Force
+          Write-Host "Installed to $exe"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CareerPulse-installer
+          path: desktop/dist-installer/*.exe
+
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: selftest-results
+          path: ${{ runner.temp }}/selftest
+          if-no-files-found: ignore
+
+      - name: Publish GitHub Release
+        if: startsWith(github.ref, 'refs/tags/desktop-v')
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $setup = Get-ChildItem dist-installer\CareerPulse-Setup-*.exe | Select-Object -First 1
+          gh release create $env:GITHUB_REF_NAME $setup.FullName `
+            --title "CareerPulse desktop ${{ steps.ver.outputs.version }}" `
+            --notes-file installer/RELEASE_NOTES.md
