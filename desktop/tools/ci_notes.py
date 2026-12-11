@@ -3,6 +3,7 @@ import json
 import sys
 from pathlib import Path
 
+sys.stdout.reconfigure(encoding="utf-8")
 out = Path(sys.argv[1])
 s = json.loads((out / "summary.json").read_text(encoding="utf-8"))
 jobs = json.loads((out / "jobs.json").read_text(encoding="utf-8"))
@@ -29,4 +30,11 @@ for src in ("Infopark", "Technopark", "Cyberpark", "Firm pages"):
     notice(f"Sample {src} ({len(rows)})", "\n".join(rows[:45]))
 exp = [f"{j['title']} | {j['company']} | {j['experience'][:40]}" for j in jobs if j["level"] == "Experienced"]
 notice(f"Experienced, hidden ({len(exp)})", "\n".join(exp[:40]))
-notice("Unread sample", "\n".join(f"{u['name']} | {u['reason']}" for u in unread[:60]))
+notice("Unread sample", "\n".join(f"{u['name']} | {u['reason'][:30]} | {u['link']}" for u in unread[:70]))
+firm_counts = {}
+for j in entry:
+    if j["source"] == "Firm pages":
+        firm_counts[j["company"]] = firm_counts.get(j["company"], 0) + 1
+top = sorted(firm_counts.items(), key=lambda x: -x[1])[:25]
+ns = [f"{j['source'][:4]} | {j['title']} | {j['link']}" for j in entry if j["level"] == "Not stated"]
+notice("Firms with most rows; Not stated sample", json.dumps(top) + "\n---\n" + "\n".join(ns[:35]))
