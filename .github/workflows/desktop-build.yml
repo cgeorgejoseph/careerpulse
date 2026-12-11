@@ -1,5 +1,6 @@
 # Builds the CareerPulse Windows desktop app (desktop/) and its installer.
 # Runs only for changes under desktop/ (or this file), for desktop-v* tags, or by hand.
+# Run by hand with "publish" ticked to build and publish the GitHub Release desktop-v<version>.
 # It does not touch the website or its daily scan.
 name: Desktop app (Windows)
 
@@ -9,6 +10,11 @@ on:
     paths: ["desktop/**", ".github/workflows/desktop-build.yml"]
     tags: ["desktop-v*"]
   workflow_dispatch:
+    inputs:
+      publish:
+        description: "Publish a GitHub Release (desktop-v<version>) with the installer"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -120,11 +126,12 @@ jobs:
           if-no-files-found: ignore
 
       - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/desktop-v')
+        if: startsWith(github.ref, 'refs/tags/desktop-v') || (github.event_name == 'workflow_dispatch' && inputs.publish)
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           $setup = Get-ChildItem dist-installer\CareerPulse-Setup-*.exe | Select-Object -First 1
-          gh release create $env:GITHUB_REF_NAME $setup.FullName `
+          $tag = "desktop-v${{ steps.ver.outputs.version }}"
+          gh release create $tag $setup.FullName --target $env:GITHUB_SHA --repo $env:GITHUB_REPOSITORY `
             --title "CareerPulse desktop ${{ steps.ver.outputs.version }}" `
             --notes-file installer/RELEASE_NOTES.md
