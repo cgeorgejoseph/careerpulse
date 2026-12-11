@@ -8,7 +8,7 @@ Live site: https://cgeorgejoseph.github.io/careerpulse/
 
 | Engine | Coverage |
 |---|---|
-| **Clusters** (where to work) | Infopark (Kochi · Koratty · Cherthala) live feed; Technopark and Cyberpark via portal links; Kerala Startup Mission planned |
+| **Clusters** (where to work) | Only the three IT parks whose shared job portals can be read: Infopark (Kochi · Koratty · Cherthala), Technopark and Cyberpark. Parks without a shared job board (SmartCity Kochi, CSEZ, KINFRA, KSUM, Digital Science Park, UL Cyberpark) are left out |
 | **Specialist sectors** (what industry) | Defence, aerospace, space, maritime, semiconductors, renewables, rail & metro, EV & batteries, biotech & pharma, logistics, global capability centres, robotics — plus nine Cluster D sectors (incubators, VC and angel networks, social enterprises, digital and creative, EdTech, sustainability and ESG, family business, tourism, hospitality); 338 employers in total, 7 to 25 per sector, each with a working careers page, no government employers |
 
 ## How it stays current

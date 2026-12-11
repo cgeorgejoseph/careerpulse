@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-10T10:10+05:30",
- "live_total": 128,
- "expired_dropped": 64,
+ "generated_at": "2026-12-11T09:15+05:30",
+ "live_total": 124,
+ "expired_dropped": 68,
  "sources": [
   {
    "source_id": "cyberpark",
@@ -40,7 +40,7 @@
    ],
    "employers_checked": [],
    "listed": 192,
-   "live": 128,
+   "live": 124,
    "notes": [
     "Pages 1–12 of the portal read; older pages hold postings whose last dates have mostly passed."
    ]
